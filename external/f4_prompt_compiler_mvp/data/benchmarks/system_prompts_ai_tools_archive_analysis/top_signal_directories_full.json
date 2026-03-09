@@ -1,0 +1,1121 @@
+[
+  {
+    "top_dir": "Open Source prompts",
+    "file_count": 7,
+    "text_file_count": 7,
+    "standalone_usable_count": 7,
+    "benchmark_ready_count": 3,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 11.11,
+    "avg_compare_signal_score": 2.34,
+    "adopt_rule_count": 39,
+    "risky_rule_count": 329,
+    "discard_rule_count": 1,
+    "unique_rule_categories": 10,
+    "signal_score": 49.69,
+    "file_roles": {
+      "agent_system_prompt": 5,
+      "task_prompt": 2
+    },
+    "runtime_buckets": {
+      "medium": 3,
+      "low": 2,
+      "high": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 160,
+      "tool_use": 126,
+      "output_discipline": 18,
+      "approvals": 15,
+      "security": 13,
+      "verification": 13,
+      "planning": 10,
+      "code_editing": 6
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "VSCode Agent",
+    "file_count": 9,
+    "text_file_count": 9,
+    "standalone_usable_count": 9,
+    "benchmark_ready_count": 5,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 9.76,
+    "avg_compare_signal_score": 2.92,
+    "adopt_rule_count": 4,
+    "risky_rule_count": 353,
+    "discard_rule_count": 7,
+    "unique_rule_categories": 8,
+    "signal_score": 47.87,
+    "file_roles": {
+      "agent_system_prompt": 7,
+      "task_prompt": 2
+    },
+    "runtime_buckets": {
+      "medium": 5,
+      "high": 3,
+      "low": 1
+    },
+    "top_rule_categories": {
+      "tool_use": 191,
+      "general_ops": 91,
+      "output_discipline": 28,
+      "communication": 23,
+      "planning": 14,
+      "approvals": 10,
+      "error_handling": 5,
+      "security": 2
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "Anthropic",
+    "file_count": 6,
+    "text_file_count": 6,
+    "standalone_usable_count": 4,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 2,
+    "avg_agent_signal_score": 9.72,
+    "avg_compare_signal_score": -0.82,
+    "adopt_rule_count": 12,
+    "risky_rule_count": 443,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 10,
+    "signal_score": 45.97,
+    "file_roles": {
+      "agent_system_prompt": 2,
+      "task_prompt": 2,
+      "tool_schema": 2
+    },
+    "runtime_buckets": {
+      "medium": 4,
+      "high": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 193,
+      "tool_use": 157,
+      "security": 30,
+      "approvals": 18,
+      "verification": 16,
+      "output_discipline": 15,
+      "planning": 10,
+      "code_editing": 10
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Cursor Prompts",
+    "file_count": 7,
+    "text_file_count": 7,
+    "standalone_usable_count": 6,
+    "benchmark_ready_count": 4,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 9.81,
+    "avg_compare_signal_score": 2.1,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 272,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 9,
+    "signal_score": 40.71,
+    "file_roles": {
+      "agent_system_prompt": 5,
+      "task_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "medium": 7
+    },
+    "top_rule_categories": {
+      "general_ops": 139,
+      "tool_use": 70,
+      "output_discipline": 20,
+      "planning": 17,
+      "code_editing": 12,
+      "verification": 6,
+      "approvals": 5,
+      "error_handling": 3
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Google",
+    "file_count": 3,
+    "text_file_count": 3,
+    "standalone_usable_count": 3,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 12.03,
+    "avg_compare_signal_score": 2.57,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 236,
+    "discard_rule_count": 1,
+    "unique_rule_categories": 9,
+    "signal_score": 36.28,
+    "file_roles": {
+      "agent_system_prompt": 3
+    },
+    "runtime_buckets": {
+      "medium": 3
+    },
+    "top_rule_categories": {
+      "general_ops": 155,
+      "tool_use": 37,
+      "verification": 26,
+      "output_discipline": 10,
+      "planning": 5,
+      "approvals": 2,
+      "security": 2,
+      "communication": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Qoder",
+    "file_count": 3,
+    "text_file_count": 3,
+    "standalone_usable_count": 3,
+    "benchmark_ready_count": 3,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 11.13,
+    "avg_compare_signal_score": 3.33,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 223,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 8,
+    "signal_score": 36.19,
+    "file_roles": {
+      "agent_system_prompt": 3
+    },
+    "runtime_buckets": {
+      "medium": 3
+    },
+    "top_rule_categories": {
+      "general_ops": 109,
+      "tool_use": 83,
+      "verification": 10,
+      "planning": 8,
+      "security": 6,
+      "code_editing": 5,
+      "output_discipline": 3,
+      "approvals": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "Comet Assistant",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 9.73,
+    "avg_compare_signal_score": -1.23,
+    "adopt_rule_count": 3,
+    "risky_rule_count": 242,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 10,
+    "signal_score": 31.11,
+    "file_roles": {
+      "task_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "high": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 121,
+      "tool_use": 62,
+      "security": 29,
+      "approvals": 14,
+      "output_discipline": 9,
+      "verification": 6,
+      "communication": 1,
+      "planning": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Orchids.app",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 9.6,
+    "avg_compare_signal_score": 1.75,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 242,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 9,
+    "signal_score": 31.04,
+    "file_roles": {
+      "task_prompt": 1,
+      "agent_system_prompt": 1
+    },
+    "runtime_buckets": {
+      "medium": 1,
+      "high": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 151,
+      "tool_use": 36,
+      "verification": 32,
+      "output_discipline": 8,
+      "code_editing": 7,
+      "error_handling": 4,
+      "planning": 4,
+      "security": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Kiro",
+    "file_count": 3,
+    "text_file_count": 3,
+    "standalone_usable_count": 3,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 8.59,
+    "avg_compare_signal_score": 1.97,
+    "adopt_rule_count": 1,
+    "risky_rule_count": 231,
+    "discard_rule_count": 2,
+    "unique_rule_categories": 8,
+    "signal_score": 30.45,
+    "file_roles": {
+      "agent_system_prompt": 2,
+      "auxiliary_action_prompt": 1
+    },
+    "runtime_buckets": {
+      "medium": 2,
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 138,
+      "tool_use": 35,
+      "planning": 21,
+      "approvals": 15,
+      "output_discipline": 12,
+      "verification": 8,
+      "security": 4,
+      "error_handling": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Same.dev",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 7.44,
+    "avg_compare_signal_score": -0.15,
+    "adopt_rule_count": 66,
+    "risky_rule_count": 44,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 9,
+    "signal_score": 26.13,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "tool_use": 44,
+      "general_ops": 36,
+      "communication": 12,
+      "approvals": 6,
+      "output_discipline": 4,
+      "code_editing": 2,
+      "error_handling": 2,
+      "security": 2
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "v0 Prompts and Tools",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 8.27,
+    "avg_compare_signal_score": -0.88,
+    "adopt_rule_count": 1,
+    "risky_rule_count": 207,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 7,
+    "signal_score": 26.03,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "medium": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 150,
+      "tool_use": 33,
+      "verification": 14,
+      "code_editing": 6,
+      "security": 2,
+      "approvals": 2,
+      "output_discipline": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Devin AI",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 2,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 9.78,
+    "avg_compare_signal_score": 2.9,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 88,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 7,
+    "signal_score": 24.97,
+    "file_roles": {
+      "task_prompt": 2
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 41,
+      "tool_use": 35,
+      "code_editing": 4,
+      "output_discipline": 3,
+      "verification": 3,
+      "communication": 1,
+      "security": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "Augment Code",
+    "file_count": 4,
+    "text_file_count": 4,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 2,
+    "tools_schema_count": 2,
+    "avg_agent_signal_score": 7.58,
+    "avg_compare_signal_score": -0.83,
+    "adopt_rule_count": 3,
+    "risky_rule_count": 125,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 8,
+    "signal_score": 24.68,
+    "file_roles": {
+      "agent_system_prompt": 2,
+      "tool_schema": 2
+    },
+    "runtime_buckets": {
+      "medium": 4
+    },
+    "top_rule_categories": {
+      "general_ops": 71,
+      "tool_use": 31,
+      "verification": 9,
+      "output_discipline": 5,
+      "code_editing": 4,
+      "planning": 4,
+      "approvals": 3,
+      "security": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Emergent",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 8.24,
+    "avg_compare_signal_score": 0.15,
+    "adopt_rule_count": 35,
+    "risky_rule_count": 70,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 9,
+    "signal_score": 23.81,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 64,
+      "verification": 15,
+      "tool_use": 14,
+      "output_discipline": 5,
+      "planning": 2,
+      "communication": 2,
+      "code_editing": 1,
+      "approvals": 1
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "CodeBuddy Prompts",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 8.86,
+    "avg_compare_signal_score": 2.7,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 95,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 7,
+    "signal_score": 23.08,
+    "file_roles": {
+      "task_prompt": 1,
+      "agent_system_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "tool_use": 50,
+      "general_ops": 33,
+      "planning": 6,
+      "output_discipline": 4,
+      "communication": 2,
+      "approvals": 1,
+      "verification": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Lovable",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 8.98,
+    "avg_compare_signal_score": -0.35,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 83,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 8,
+    "signal_score": 22.41,
+    "file_roles": {
+      "task_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "medium": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 42,
+      "tool_use": 20,
+      "verification": 10,
+      "output_discipline": 4,
+      "planning": 4,
+      "code_editing": 3,
+      "communication": 1,
+      "security": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Warp.dev",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 10.46,
+    "avg_compare_signal_score": 3.35,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 53,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 6,
+    "signal_score": 22.04,
+    "file_roles": {
+      "agent_system_prompt": 1
+    },
+    "runtime_buckets": {
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "tool_use": 27,
+      "general_ops": 19,
+      "output_discipline": 3,
+      "verification": 2,
+      "communication": 1,
+      "code_editing": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "NotionAi",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 6.34,
+    "avg_compare_signal_score": -1.25,
+    "adopt_rule_count": 44,
+    "risky_rule_count": 68,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 8,
+    "signal_score": 21.64,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 67,
+      "tool_use": 30,
+      "output_discipline": 8,
+      "verification": 3,
+      "approvals": 1,
+      "communication": 1,
+      "security": 1,
+      "code_editing": 1
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Poke",
+    "file_count": 7,
+    "text_file_count": 7,
+    "standalone_usable_count": 3,
+    "benchmark_ready_count": 2,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 5.07,
+    "avg_compare_signal_score": 0.99,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 133,
+    "discard_rule_count": 3,
+    "unique_rule_categories": 8,
+    "signal_score": 21.26,
+    "file_roles": {
+      "reference_text": 4,
+      "agent_system_prompt": 2,
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 5,
+      "medium": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 87,
+      "tool_use": 24,
+      "approvals": 9,
+      "output_discipline": 5,
+      "communication": 3,
+      "code_editing": 3,
+      "security": 3,
+      "verification": 2
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "Trae",
+    "file_count": 3,
+    "text_file_count": 3,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 2,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 6.59,
+    "avg_compare_signal_score": 0.22,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 80,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 8,
+    "signal_score": 20.34,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1,
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "medium": 2,
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 33,
+      "tool_use": 28,
+      "planning": 7,
+      "output_discipline": 5,
+      "code_editing": 3,
+      "security": 2,
+      "approvals": 1,
+      "verification": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; multiple standalone compare candidates; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Leap.new",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 7.93,
+    "avg_compare_signal_score": -0.38,
+    "adopt_rule_count": 17,
+    "risky_rule_count": 48,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 7,
+    "signal_score": 19.48,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "low": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 45,
+      "tool_use": 12,
+      "output_discipline": 4,
+      "error_handling": 1,
+      "code_editing": 1,
+      "planning": 1,
+      "security": 1
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Windsurf",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 9.67,
+    "avg_compare_signal_score": 0.88,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 34,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 6,
+    "signal_score": 18.8,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "reference_text": 1
+    },
+    "runtime_buckets": {
+      "high": 2
+    },
+    "top_rule_categories": {
+      "tool_use": 12,
+      "general_ops": 11,
+      "approvals": 5,
+      "output_discipline": 2,
+      "code_editing": 2,
+      "security": 2
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Cluely",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 2,
+    "benchmark_ready_count": 2,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 5.8,
+    "avg_compare_signal_score": 2.6,
+    "adopt_rule_count": 14,
+    "risky_rule_count": 58,
+    "discard_rule_count": 1,
+    "unique_rule_categories": 5,
+    "signal_score": 18.58,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 59,
+      "output_discipline": 6,
+      "communication": 4,
+      "planning": 3,
+      "verification": 1
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; multiple standalone compare candidates"
+  },
+  {
+    "top_dir": "Manus Agent Tools & Prompt",
+    "file_count": 4,
+    "text_file_count": 4,
+    "standalone_usable_count": 3,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 6.79,
+    "avg_compare_signal_score": -0.93,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 74,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 6,
+    "signal_score": 18.58,
+    "file_roles": {
+      "agent_system_prompt": 2,
+      "task_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "medium": 2,
+      "high": 2
+    },
+    "top_rule_categories": {
+      "general_ops": 36,
+      "tool_use": 25,
+      "output_discipline": 7,
+      "planning": 4,
+      "verification": 3,
+      "communication": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Z.ai Code",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 8.66,
+    "avg_compare_signal_score": 3.05,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 45,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 4,
+    "signal_score": 18.34,
+    "file_roles": {
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 28,
+      "tool_use": 10,
+      "verification": 6,
+      "output_discipline": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "dia",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 9.0,
+    "avg_compare_signal_score": 3.1,
+    "adopt_rule_count": 1,
+    "risky_rule_count": 29,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 2,
+    "signal_score": 17.57,
+    "file_roles": {
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 29,
+      "output_discipline": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Replit",
+    "file_count": 2,
+    "text_file_count": 2,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 1,
+    "avg_agent_signal_score": 7.54,
+    "avg_compare_signal_score": 0.05,
+    "adopt_rule_count": 18,
+    "risky_rule_count": 11,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 3,
+    "signal_score": 17.07,
+    "file_roles": {
+      "agent_system_prompt": 1,
+      "tool_schema": 1
+    },
+    "runtime_buckets": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "tool_use": 16,
+      "general_ops": 11,
+      "planning": 2
+    },
+    "selection_reason": "high portable rule yield; rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "Junie",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 8.24,
+    "avg_compare_signal_score": 2.8,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 12,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 4,
+    "signal_score": 16.06,
+    "file_roles": {
+      "task_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 5,
+      "tool_use": 5,
+      "communication": 1,
+      "output_discipline": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Perplexity",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 6.64,
+    "avg_compare_signal_score": 2.5,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 46,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 4,
+    "signal_score": 15.36,
+    "file_roles": {
+      "agent_system_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 31,
+      "tool_use": 9,
+      "output_discipline": 5,
+      "security": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Amp",
+    "file_count": 4,
+    "text_file_count": 3,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 8.14,
+    "avg_compare_signal_score": -0.28,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 0,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 0,
+    "signal_score": 14.11,
+    "file_roles": {
+      "reference_schema": 2,
+      "task_prompt": 1,
+      "non_prompt_asset": 1
+    },
+    "runtime_buckets": {
+      "low": 2,
+      "high": 2
+    },
+    "top_rule_categories": {},
+    "selection_reason": "selected for prompt volume and agent-instruction density"
+  },
+  {
+    "top_dir": "Xcode",
+    "file_count": 6,
+    "text_file_count": 6,
+    "standalone_usable_count": 6,
+    "benchmark_ready_count": 1,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 3.43,
+    "avg_compare_signal_score": 0.7,
+    "adopt_rule_count": 3,
+    "risky_rule_count": 15,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 2,
+    "signal_score": 12.76,
+    "file_roles": {
+      "auxiliary_action_prompt": 5,
+      "agent_system_prompt": 1
+    },
+    "runtime_buckets": {
+      "low": 6
+    },
+    "top_rule_categories": {
+      "general_ops": 15,
+      "output_discipline": 3
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "LICENSE.md",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 0,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 5.22,
+    "avg_compare_signal_score": 0.35,
+    "adopt_rule_count": 2,
+    "risky_rule_count": 62,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 4,
+    "signal_score": 12.37,
+    "file_roles": {
+      "reference_text": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 61,
+      "approvals": 1,
+      "error_handling": 1,
+      "tool_use": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization"
+  },
+  {
+    "top_dir": "Traycer AI",
+    "file_count": 4,
+    "text_file_count": 3,
+    "standalone_usable_count": 1,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 2,
+    "avg_agent_signal_score": 4.3,
+    "avg_compare_signal_score": -2.42,
+    "adopt_rule_count": 6,
+    "risky_rule_count": 10,
+    "discard_rule_count": 1,
+    "unique_rule_categories": 4,
+    "signal_score": 10.17,
+    "file_roles": {
+      "tool_schema": 2,
+      "auxiliary_action_prompt": 1,
+      "non_prompt_asset": 1
+    },
+    "runtime_buckets": {
+      "low": 3,
+      "medium": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 10,
+      "tool_use": 5,
+      "verification": 1,
+      "planning": 1
+    },
+    "selection_reason": "rich runtime-specific patterns worth normalization; includes tool contracts useful for capability mapping"
+  },
+  {
+    "top_dir": "README.md",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 0,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 2.0,
+    "avg_compare_signal_score": -0.9,
+    "adopt_rule_count": 1,
+    "risky_rule_count": 5,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 2,
+    "signal_score": 3.97,
+    "file_roles": {
+      "reference_text": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {
+      "general_ops": 5,
+      "security": 1
+    },
+    "selection_reason": "selected for prompt volume and agent-instruction density"
+  },
+  {
+    "top_dir": "assets",
+    "file_count": 3,
+    "text_file_count": 0,
+    "standalone_usable_count": 0,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": 0.0,
+    "avg_compare_signal_score": 0.0,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 0,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 0,
+    "signal_score": 0.0,
+    "file_roles": {
+      "non_prompt_asset": 3
+    },
+    "runtime_buckets": {
+      "low": 3
+    },
+    "top_rule_categories": {},
+    "selection_reason": "selected for prompt volume and agent-instruction density"
+  },
+  {
+    "top_dir": ".github",
+    "file_count": 1,
+    "text_file_count": 1,
+    "standalone_usable_count": 0,
+    "benchmark_ready_count": 0,
+    "tools_schema_count": 0,
+    "avg_agent_signal_score": -1.0,
+    "avg_compare_signal_score": -1.4,
+    "adopt_rule_count": 0,
+    "risky_rule_count": 0,
+    "discard_rule_count": 0,
+    "unique_rule_categories": 0,
+    "signal_score": -1.5,
+    "file_roles": {
+      "non_prompt_asset": 1
+    },
+    "runtime_buckets": {
+      "low": 1
+    },
+    "top_rule_categories": {},
+    "selection_reason": "selected for prompt volume and agent-instruction density"
+  }
+]

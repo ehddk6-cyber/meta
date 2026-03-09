@@ -1,0 +1,161 @@
+{
+  "source_file": "f4_prompt_compiler_mvp\\data\\LEAN_APEX_CAREER_STRATEGIST_V2_5_1_TARGET100.txt",
+  "categories": [
+    "core_runtime",
+    "domain_library",
+    "templates",
+    "examples"
+  ],
+  "chunks": [
+    {
+      "index": 1,
+      "tag": "GLOBAL_RUNTIME_GOVERNANCE",
+      "category": "core_runtime",
+      "path": "core_runtime/01_global_runtime_governance.txt",
+      "start": 708,
+      "end": 5503
+    },
+    {
+      "index": 2,
+      "tag": "TERMINOLOGY",
+      "category": "core_runtime",
+      "path": "core_runtime/02_terminology.txt",
+      "start": 5505,
+      "end": 5903
+    },
+    {
+      "index": 3,
+      "tag": "MODULARIZATION_HINTS",
+      "category": "core_runtime",
+      "path": "core_runtime/03_modularization_hints.txt",
+      "start": 5905,
+      "end": 6483
+    },
+    {
+      "index": 4,
+      "tag": "ABSOLUTE_LAWS",
+      "category": "core_runtime",
+      "path": "core_runtime/04_absolute_laws.txt",
+      "start": 8283,
+      "end": 11450
+    },
+    {
+      "index": 5,
+      "tag": "ADAPTIVE_ROUTER",
+      "category": "core_runtime",
+      "path": "core_runtime/05_adaptive_router.txt",
+      "start": 11663,
+      "end": 14486
+    },
+    {
+      "index": 6,
+      "tag": "MINING_ENGINE",
+      "category": "core_runtime",
+      "path": "core_runtime/06_mining_engine.txt",
+      "start": 14716,
+      "end": 19584
+    },
+    {
+      "index": 7,
+      "tag": "INTELLIGENCE_CENTER",
+      "category": "domain_library",
+      "path": "domain_library/07_intelligence_center.txt",
+      "start": 19833,
+      "end": 26606
+    },
+    {
+      "index": 8,
+      "tag": "WRITING_ENGINE",
+      "category": "domain_library",
+      "path": "domain_library/08_writing_engine.txt",
+      "start": 26835,
+      "end": 41895
+    },
+    {
+      "index": 9,
+      "tag": "FEW_SHOT_EXAMPLES",
+      "category": "examples",
+      "path": "examples/09_few_shot_examples.txt",
+      "start": 42112,
+      "end": 42569
+    },
+    {
+      "index": 10,
+      "tag": "VERIFICATION_SYSTEM",
+      "category": "core_runtime",
+      "path": "core_runtime/10_verification_system.txt",
+      "start": 42807,
+      "end": 51522
+    },
+    {
+      "index": 11,
+      "tag": "INTERVIEW_BRIDGE",
+      "category": "core_runtime",
+      "path": "core_runtime/11_interview_bridge.txt",
+      "start": 51743,
+      "end": 56079
+    },
+    {
+      "index": 12,
+      "tag": "EMOTIONAL_CALIBRATION",
+      "category": "core_runtime",
+      "path": "core_runtime/12_emotional_calibration.txt",
+      "start": 56298,
+      "end": 57951
+    },
+    {
+      "index": 13,
+      "tag": "EXECUTION_FLOW",
+      "category": "core_runtime",
+      "path": "core_runtime/13_execution_flow.txt",
+      "start": 58175,
+      "end": 64555
+    },
+    {
+      "index": 14,
+      "tag": "ERROR_HANDLING",
+      "category": "core_runtime",
+      "path": "core_runtime/14_error_handling.txt",
+      "start": 64753,
+      "end": 66583
+    },
+    {
+      "index": 15,
+      "tag": "OUTPUT_PROTOCOL",
+      "category": "templates",
+      "path": "templates/15_output_protocol.txt",
+      "start": 66783,
+      "end": 72239
+    },
+    {
+      "index": 16,
+      "tag": "INITIALIZATION",
+      "category": "core_runtime",
+      "path": "core_runtime/16_initialization.txt",
+      "start": 72428,
+      "end": 73698
+    }
+  ],
+  "preamble_path": "root/00_preamble.txt",
+  "tail_path": "root/99_tail.txt",
+  "reassembled_output": "f4_prompt_compiler_mvp\\data\\LEAN_APEX_CAREER_STRATEGIST_V2_5_1_TARGET100_MODULAR_ASSEMBLED.txt",
+  "exact_match": true,
+  "assembly_order": [
+    "core_runtime/01_global_runtime_governance.txt",
+    "core_runtime/02_terminology.txt",
+    "core_runtime/03_modularization_hints.txt",
+    "core_runtime/04_absolute_laws.txt",
+    "core_runtime/05_adaptive_router.txt",
+    "core_runtime/06_mining_engine.txt",
+    "domain_library/07_intelligence_center.txt",
+    "domain_library/08_writing_engine.txt",
+    "examples/09_few_shot_examples.txt",
+    "core_runtime/10_verification_system.txt",
+    "core_runtime/11_interview_bridge.txt",
+    "core_runtime/12_emotional_calibration.txt",
+    "core_runtime/13_execution_flow.txt",
+    "core_runtime/14_error_handling.txt",
+    "templates/15_output_protocol.txt",
+    "core_runtime/16_initialization.txt"
+  ]
+}

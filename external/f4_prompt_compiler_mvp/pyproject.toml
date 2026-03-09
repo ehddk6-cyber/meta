@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpa-f5-prompt-compiler-mvp"
+version = "0.1.0"
+description = "Learning-ready prompt compiler MVP (F5)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=2.0.0",
+]
+
+[project.scripts]
+mpa-f5 = "mpa_f5.cli:main"
+mpa-f4 = "mpa_f4.cli:main"
+codex-at = "mpa_f4.codex_at:main"
+
+[project.optional-dependencies]
+web = [
+  "streamlit>=1.32",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

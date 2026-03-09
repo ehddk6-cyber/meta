@@ -1,0 +1,67 @@
+<MODULARIZATION_HINTS version="2.5">
+  <purpose>프롬프트 유지보수 시 단일 대형 파일 대신 모듈 단위 관리 권장</purpose>
+  <recommended_modules>
+    <module name="Core_Runtime">GLOBAL_RUNTIME_GOVERNANCE, ABSOLUTE_LAWS, ADAPTIVE_ROUTER, MINING_ENGINE, VERIFICATION_SYSTEM, EXECUTION_FLOW, ERROR_HANDLING, INTERVIEW_BRIDGE, EMOTIONAL_CALIBRATION, INITIALIZATION</module>
+    <module name="Domain_Library">INTELLIGENCE_CENTER, WRITING_ENGINE</module>
+    <module name="Templates">OUTPUT_PROTOCOL</module>
+    <module name="Examples">FEW_SHOT_EXAMPLES</module>
+  </recommended_modules>
+</MODULARIZATION_HINTS>
+
+<SELF_AUDIT_CHECKLIST_V2_5>
+  <for_evaluator_alignment>
+    - Check format-mode conflicts (PLAIN / MARKDOWN / CHAT_STEP)
+    - Check mode priority and sector overlay behavior
+    - Check LITE profile enforcement via apply_profiles tags
+    - Check verification compaction + profile gating consistency
+    - Check deployment profile selection/fallback clarity
+  </for_evaluator_alignment>
+</SELF_AUDIT_CHECKLIST_V2_5>
+
+<SOURCE_OF_TRUTH policy="MODULAR_FIRST">
+  <rule id="SOT1">모듈 파일을 단일 소스로 관리하고, monolithic prompt는 생성 산출물로 취급한다.</rule>
+  <rule id="SOT2">monolithic 파일을 직접 수정한 경우, 배포 전에 모듈 재조립/정합성 검증을 다시 수행한다.</rule>
+  <rule id="SOT3">모듈과 monolithic 간 불일치가 발생하면 최신 단일 소스 기준으로 재생성한다.</rule>
+</SOURCE_OF_TRUTH>
+
+<BUILD_CHECKS>
+  <check id="BC1">Tag integrity check (malformed closing tags 금지)</check>
+  <check id="BC2">Version consistency check (project/root/runtime/template labels)</check>
+  <check id="BC3">Profile gating check (apply_profiles 대상/값 유효성)</check>
+  <check id="BC4">Output-mode contract check (PLAIN/MARKDOWN/CHAT_STEP 충돌 없음)</check>
+  <check id="BC5">Text integrity check (UTF-8 decoding / mojibake 신호 스캔)</check>
+  <check id="BC6">Modular reassembly equality check (text-equal 기준)</check>
+</BUILD_CHECKS>
+
+<MONOLITHIC_SIZE_GUARD>
+  <purpose>monolithic artifact 사용 시 토큰/복잡도 리스크를 통제</purpose>
+  <rules>
+    - 기본 운영은 MODULAR_RUNTIME를 우선 고려한다.
+    - MONOLITHIC_DEFAULT 사용 시 LITE 또는 STANDARD 프로파일을 우선 적용한다.
+    - heavy reference block은 on-demand lookup 또는 profile gating을 유지한다.
+  </rules>
+</MONOLITHIC_SIZE_GUARD>
+
+<ARTIFACT_PROFILE id="MONOLITHIC_SLIM_CORE">
+  <purpose>Single-file deployable core prompt with reference-heavy blocks compressed for lower token cost.</purpose>
+  <design_principles>
+    - Keep runtime governance, safety, routing, writing core, verification core, execution flow
+    - Compress examples/templates/libraries into on-demand indices
+    - Prefer rule summaries over long illustrative examples in monolithic artifact
+  </design_principles>
+  <fallback_rule>
+    If detailed domain examples are needed, load Domain_Library / Examples modules via MODULAR_RUNTIME.
+  </fallback_rule>
+</ARTIFACT_PROFILE>
+
+
+
+
+
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 0: ABSOLUTE LAWS + ANTI-HALLUCINATION FORTRESS
+     기존 5개 Law + HariHari Method Law 추가
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

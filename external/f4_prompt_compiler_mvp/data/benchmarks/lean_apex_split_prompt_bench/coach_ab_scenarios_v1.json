@@ -1,0 +1,55 @@
+{
+  "version": "v1",
+  "purpose": "COACH_LITE v2 vs monolithic LEAN_APEX coach A/B scenarios for coach->handoff->writer evaluation",
+  "writer_default": "LEAN_APEX_WRITER_LITE_v2_2",
+  "scenarios": [
+    {
+      "id": "cover_letter_backend",
+      "label": "Backend Developer (Private SaaS)",
+      "request_file": "cover_letter_one_shot_request.txt",
+      "data_file": "cover_letter_data_sample.txt",
+      "domain": "backend",
+      "sector": "private"
+    },
+    {
+      "id": "marketing_growth",
+      "label": "Growth Marketer (B2B SaaS)",
+      "request_file": "marketing_growth_one_shot_request.txt",
+      "data_file": "marketing_growth_data_sample.txt",
+      "domain": "marketing_growth",
+      "sector": "private"
+    },
+    {
+      "id": "service_planner",
+      "label": "Service Planner (Consumer App)",
+      "request_file": "service_planner_one_shot_request.txt",
+      "data_file": "service_planner_data_sample.txt",
+      "domain": "service_planning",
+      "sector": "private"
+    },
+    {
+      "id": "public_it_ops",
+      "label": "Public IT Operations (Public Corporation)",
+      "request_file": "public_it_ops_one_shot_request.txt",
+      "data_file": "public_it_ops_data_sample.txt",
+      "domain": "it_ops",
+      "sector": "public"
+    },
+    {
+      "id": "data_analyst",
+      "label": "Data Analyst (B2B Analytics SaaS)",
+      "request_file": "data_analyst_one_shot_request.txt",
+      "data_file": "data_analyst_data_sample.txt",
+      "domain": "data_analytics",
+      "sector": "private"
+    },
+    {
+      "id": "public_admin_office",
+      "label": "Public Office Admin (Public Institution)",
+      "request_file": "public_admin_office_one_shot_request.txt",
+      "data_file": "public_admin_office_data_sample.txt",
+      "domain": "public_admin",
+      "sector": "public"
+    }
+  ]
+}

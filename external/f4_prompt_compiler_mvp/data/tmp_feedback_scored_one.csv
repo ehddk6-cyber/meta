@@ -1,0 +1,2 @@
+action,run_id,task_id,session_id,created_at,provider,model,policy_source,overlay,playbook,variant,auto_overall_score,request,rubric_version,score_task_success,score_constraint_fidelity,score_safety_ops,score_prompt_efficiency,score_output_quality,score_rework_need,note
+rate,run_95487f1526d8,task_2f9fa8948453,sess_ad36778b42ea,2026-02-25T12:47:33.921666+00:00,codex-ui,codex-web,mixed,GPT,research,robust,10.0,테슬라에 대해서 조사해서 보고하는 프롬프트 작성해줘,human_v1,2,2,2,1.5,1.5,1.5,single-row import smoke test

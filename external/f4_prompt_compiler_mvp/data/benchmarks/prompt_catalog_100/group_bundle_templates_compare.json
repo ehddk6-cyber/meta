@@ -1,0 +1,868 @@
+{
+  "schema_version": 1,
+  "bundles": [
+    {
+      "group_id": "G01",
+      "bundle_name": "You are an expert research assistant. Here is a document you will answer questions about: ",
+      "row_count": 14,
+      "pids": [
+        "P007",
+        "P008",
+        "P009",
+        "P054",
+        "P055",
+        "P056",
+        "P057",
+        "P062",
+        "P063",
+        "P068",
+        "P069",
+        "P070",
+        "P090",
+        "P099"
+      ],
+      "representative_pids": [
+        "P007",
+        "P054",
+        "P056",
+        "P063",
+        "P068",
+        "P070"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "research",
+      "bundle_task_type_source": "from_representative_rows",
+      "bundle_compare_ready": true,
+      "compare_request_strategy": "assemble_core_plus_policy_plus_contract",
+      "blocking_gaps": [],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P007",
+            "P054",
+            "P056",
+            "P068",
+            "P070"
+          ]
+        },
+        {
+          "slot": "policy_fragments",
+          "pids": [
+            "P055",
+            "P099"
+          ]
+        },
+        {
+          "slot": "output_contract_fragments",
+          "pids": [
+            "P090"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P063"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P008",
+            "P009",
+            "P057",
+            "P062",
+            "P069"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P007",
+          "P054",
+          "P056",
+          "P068",
+          "P070"
+        ],
+        "policy_fragments": [
+          "P055",
+          "P099"
+        ],
+        "output_contract_fragments": [
+          "P090"
+        ],
+        "example_input_or_user_template": [
+          "P063"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P008",
+          "P009",
+          "P057",
+          "P062",
+          "P069"
+        ]
+      },
+      "bundle_quality_score": 12.51,
+      "notes": {
+        "recommended_for_f4_learning": true,
+        "contains_output_contract": true,
+        "contains_grounding_or_verification": true,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G02",
+      "bundle_name": "Your task is to take the unstructured text provided and convert it into a well-organized t",
+      "row_count": 6,
+      "pids": [
+        "P012",
+        "P013",
+        "P014",
+        "P061",
+        "P081",
+        "P091"
+      ],
+      "representative_pids": [
+        "P012",
+        "P061"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "extraction",
+      "bundle_task_type_source": "from_representative_rows",
+      "bundle_compare_ready": true,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P012",
+            "P061"
+          ]
+        },
+        {
+          "slot": "output_contract_fragments",
+          "pids": [
+            "P091"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P013",
+            "P081"
+          ]
+        },
+        {
+          "slot": "example_output",
+          "pids": [
+            "P014"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P012",
+          "P061"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [
+          "P091"
+        ],
+        "example_input_or_user_template": [
+          "P013",
+          "P081"
+        ],
+        "example_output": [
+          "P014"
+        ],
+        "supporting_misc": []
+      },
+      "bundle_quality_score": 11.23,
+      "notes": {
+        "recommended_for_f4_learning": true,
+        "contains_output_contract": true,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G03",
+      "bundle_name": "Your task is to take the provided natural language description of a process or task and tr",
+      "row_count": 10,
+      "pids": [
+        "P016",
+        "P051",
+        "P052",
+        "P053",
+        "P064",
+        "P065",
+        "P066",
+        "P067",
+        "P071",
+        "P097"
+      ],
+      "representative_pids": [
+        "P016",
+        "P051",
+        "P053",
+        "P064",
+        "P067",
+        "P071",
+        "P097"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "extraction",
+      "bundle_task_type_source": "from_representative_rows",
+      "bundle_compare_ready": true,
+      "compare_request_strategy": "assemble_system_plus_input_example",
+      "blocking_gaps": [],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P016",
+            "P051",
+            "P053",
+            "P064",
+            "P067",
+            "P071",
+            "P097"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P052"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P065",
+            "P066"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P016",
+          "P051",
+          "P053",
+          "P064",
+          "P067",
+          "P071",
+          "P097"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [
+          "P052"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P065",
+          "P066"
+        ]
+      },
+      "bundle_quality_score": 15.62,
+      "notes": {
+        "recommended_for_f4_learning": true,
+        "contains_output_contract": true,
+        "contains_grounding_or_verification": true,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G04",
+      "bundle_name": "You are an AI assistant trained to categorize user feedback into predefined categories, al",
+      "row_count": 8,
+      "pids": [
+        "P010",
+        "P045",
+        "P046",
+        "P047",
+        "P048",
+        "P049",
+        "P050",
+        "P096"
+      ],
+      "representative_pids": [
+        "P010",
+        "P045",
+        "P048"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "mixed",
+      "bundle_task_type_source": "multi-domain_representative_rows",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P010",
+            "P045",
+            "P048"
+          ]
+        },
+        {
+          "slot": "output_contract_fragments",
+          "pids": [
+            "P046"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P047",
+            "P050"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P049",
+            "P096"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P010",
+          "P045",
+          "P048"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [
+          "P046"
+        ],
+        "example_input_or_user_template": [
+          "P047",
+          "P050"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P049",
+          "P096"
+        ]
+      },
+      "bundle_quality_score": 13.38,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": true,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G05",
+      "bundle_name": "You are an AI assistant capable of having in-depth Socratic style conversations on a wide ",
+      "row_count": 7,
+      "pids": [
+        "P001",
+        "P002",
+        "P072",
+        "P073",
+        "P074",
+        "P075",
+        "P076"
+      ],
+      "representative_pids": [
+        "P001",
+        "P075"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "general",
+      "bundle_task_type_source": "from_all_rows_fallback",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P001",
+            "P075"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P002",
+            "P073",
+            "P074"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P072",
+            "P076"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P001",
+          "P075"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [
+          "P002",
+          "P073",
+          "P074"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P072",
+          "P076"
+        ]
+      },
+      "bundle_quality_score": 9.59,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": false,
+        "contains_grounding_or_verification": true,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G06",
+      "bundle_name": "You are an AI copyeditor with a keen eye for detail...refine and improve written content..",
+      "row_count": 24,
+      "pids": [
+        "P011",
+        "P029",
+        "P032",
+        "P033",
+        "P034",
+        "P035",
+        "P036",
+        "P037",
+        "P038",
+        "P039",
+        "P040",
+        "P041",
+        "P042",
+        "P043",
+        "P044",
+        "P058",
+        "P059",
+        "P060",
+        "P079",
+        "P092",
+        "P093",
+        "P094",
+        "P095",
+        "P098"
+      ],
+      "representative_pids": [
+        "P011",
+        "P029",
+        "P032",
+        "P033",
+        "P034",
+        "P038",
+        "P040",
+        "P058",
+        "P059",
+        "P098"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "mixed",
+      "bundle_task_type_source": "multi-domain_representative_rows",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P011",
+            "P029",
+            "P032",
+            "P033",
+            "P034",
+            "P038",
+            "P040",
+            "P058",
+            "P059"
+          ]
+        },
+        {
+          "slot": "policy_fragments",
+          "pids": [
+            "P041",
+            "P042",
+            "P043",
+            "P095"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P093"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P035",
+            "P036",
+            "P037",
+            "P039",
+            "P044",
+            "P060",
+            "P079",
+            "P092",
+            "P094",
+            "P098"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P011",
+          "P029",
+          "P032",
+          "P033",
+          "P034",
+          "P038",
+          "P040",
+          "P058",
+          "P059"
+        ],
+        "policy_fragments": [
+          "P041",
+          "P042",
+          "P043",
+          "P095"
+        ],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [
+          "P093"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P035",
+          "P036",
+          "P037",
+          "P039",
+          "P044",
+          "P060",
+          "P079",
+          "P092",
+          "P094",
+          "P098"
+        ]
+      },
+      "bundle_quality_score": 13.41,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": true,
+        "contains_grounding_or_verification": true,
+        "contains_tool_or_agent_ops": true
+      }
+    },
+    {
+      "group_id": "G07",
+      "bundle_name": "Your task is to create a one-page website based on the given specifications, delivered as ",
+      "row_count": 23,
+      "pids": [
+        "P005",
+        "P006",
+        "P015",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P026",
+        "P027",
+        "P028",
+        "P030",
+        "P031",
+        "P077",
+        "P078",
+        "P080",
+        "P082",
+        "P083",
+        "P084",
+        "P100"
+      ],
+      "representative_pids": [
+        "P005",
+        "P015",
+        "P020",
+        "P022",
+        "P023",
+        "P024",
+        "P026",
+        "P027",
+        "P030",
+        "P077"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "coding",
+      "bundle_task_type_source": "from_representative_rows",
+      "bundle_compare_ready": true,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P005",
+            "P015",
+            "P020",
+            "P022",
+            "P023",
+            "P024",
+            "P026",
+            "P027",
+            "P030"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P006",
+            "P019",
+            "P021",
+            "P025",
+            "P028",
+            "P031",
+            "P077",
+            "P078",
+            "P080",
+            "P082",
+            "P084"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P018",
+            "P083",
+            "P100"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P005",
+          "P015",
+          "P020",
+          "P022",
+          "P023",
+          "P024",
+          "P026",
+          "P027",
+          "P030"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [
+          "P006",
+          "P019",
+          "P021",
+          "P025",
+          "P028",
+          "P031",
+          "P077",
+          "P078",
+          "P080",
+          "P082",
+          "P084"
+        ],
+        "example_output": [],
+        "supporting_misc": [
+          "P018",
+          "P083",
+          "P100"
+        ]
+      },
+      "bundle_quality_score": 9.13,
+      "notes": {
+        "recommended_for_f4_learning": true,
+        "contains_output_contract": false,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G08",
+      "bundle_name": "You are an expert redactor...remove all personally identifying information...replace with ",
+      "row_count": 1,
+      "pids": [
+        "P017"
+      ],
+      "representative_pids": [
+        "P017"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "general",
+      "bundle_task_type_source": "from_all_rows_fallback",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "direct_standalone",
+      "blocking_gaps": [
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P017"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P017"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [],
+        "example_output": [],
+        "supporting_misc": []
+      },
+      "bundle_quality_score": 14.11,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": false,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G09",
+      "bundle_name": "You are a highly skilled translator with expertise in many languages. Your task is to iden",
+      "row_count": 2,
+      "pids": [
+        "P003",
+        "P004"
+      ],
+      "representative_pids": [
+        "P003"
+      ],
+      "bundle_modality": "text",
+      "bundle_task_type": "general",
+      "bundle_task_type_source": "from_all_rows_fallback",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P003"
+          ]
+        },
+        {
+          "slot": "example_input_or_user_template",
+          "pids": [
+            "P004"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P003"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [
+          "P004"
+        ],
+        "example_output": [],
+        "supporting_misc": []
+      },
+      "bundle_quality_score": 9.96,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": false,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    },
+    {
+      "group_id": "G10",
+      "bundle_name": "An illustration of an avocado sitting in a therapist's chair, saying 'I just feel so empty",
+      "row_count": 5,
+      "pids": [
+        "P085",
+        "P086",
+        "P087",
+        "P088",
+        "P089"
+      ],
+      "representative_pids": [
+        "P085",
+        "P088"
+      ],
+      "bundle_modality": "image",
+      "bundle_task_type": "image",
+      "bundle_task_type_source": "from_representative_rows",
+      "bundle_compare_ready": false,
+      "compare_request_strategy": "bundle_assembly_required",
+      "blocking_gaps": [
+        "non_text_modality_bundle",
+        "task_type_outside_f4_compare_focus"
+      ],
+      "assembly_order": [
+        {
+          "slot": "core_prompt",
+          "pids": [
+            "P085",
+            "P088"
+          ]
+        },
+        {
+          "slot": "supporting_misc",
+          "pids": [
+            "P086",
+            "P087",
+            "P089"
+          ]
+        }
+      ],
+      "template_slots": {
+        "core_prompt": [
+          "P085",
+          "P088"
+        ],
+        "policy_fragments": [],
+        "output_contract_fragments": [],
+        "example_input_or_user_template": [],
+        "example_output": [],
+        "supporting_misc": [
+          "P086",
+          "P087",
+          "P089"
+        ]
+      },
+      "bundle_quality_score": 7.65,
+      "notes": {
+        "recommended_for_f4_learning": false,
+        "contains_output_contract": false,
+        "contains_grounding_or_verification": false,
+        "contains_tool_or_agent_ops": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+아래 DATA를 바탕으로 공기업 전산/정보시스템 운영 직무(신입) 자기소개서 완성본을 원샷으로 작성할 수 있는 생산용 프롬프트를 만들어줘. 목표 실행 모델은 한국어로 답해야 하며, 4블록(ASSUMPTIONS & MISSING FACTS / OUTLINE / DRAFT ANSWERS / SELF-CHECK) 구조, 두괄식, STAR 또는 R-STAR, 숫자·행동 중심, 미확인 사실은 [NEEDS_VERIFICATION] 처리, 문항별 글자수 제한 준수를 강제해야 한다. 공기업 톤(공익/정확성/협업/책임감)을 유지하되 과장 없이 작성해야 한다.

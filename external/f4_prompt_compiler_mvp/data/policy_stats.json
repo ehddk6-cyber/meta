@@ -1,0 +1,1503 @@
+{
+  "schema_version": 3,
+  "trained_at": "2026-03-05T01:41:57.007671+00:00",
+  "calibration": {
+    "mode": "human_mixed_auto_bias_correction_v1",
+    "paired_runs": 6,
+    "global_auto_to_human_delta": -0.197,
+    "context_bias_contexts": 3,
+    "rubric_bias": {
+      "auto_v1": -0.1424,
+      "auto_v2": -0.47
+    },
+    "source_weights": {
+      "human": 1.0,
+      "dspy_auto_v1": 0.75,
+      "auto_v2": 0.6,
+      "auto_v1": 0.4,
+      "auto_other": 0.5
+    }
+  },
+  "contexts": {
+    "GPT|ANALYSIS|research|r:low|c:low|u:low": {
+      "count": 21,
+      "effective_weight": 10.8,
+      "avg_reward": 0.9129629629629629,
+      "human_count": 4,
+      "auto_count": 17,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 17,
+      "variant": {
+        "robust": {
+          "count": 21,
+          "effective_weight": 10.8,
+          "avg_reward": 0.9129629629629629,
+          "human_count": 4,
+          "auto_count": 17,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "RAW_PROMPT": {
+          "count": 21,
+          "effective_weight": 10.8,
+          "avg_reward": 0.9129629629629629,
+          "human_count": 4,
+          "auto_count": 17,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 21,
+          "effective_weight": 10.8,
+          "avg_reward": 0.9129629629629629,
+          "human_count": 4,
+          "auto_count": 17,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 21,
+          "effective_weight": 10.8,
+          "avg_reward": 0.9129629629629629,
+          "human_count": 4,
+          "auto_count": 17,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 20,
+          "effective_weight": 10.4,
+          "avg_reward": 0.9134615384615384,
+          "human_count": 4,
+          "auto_count": 16,
+          "dspy_auto_count": 0
+        },
+        "10": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.9,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 20,
+          "effective_weight": 10.4,
+          "avg_reward": 0.9134615384615384,
+          "human_count": 4,
+          "auto_count": 16,
+          "dspy_auto_count": 0
+        },
+        "5": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.9,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "on": {
+          "count": 21,
+          "effective_weight": 10.8,
+          "avg_reward": 0.9129629629629629,
+          "human_count": 4,
+          "auto_count": 17,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GPT|OTHER|general|r:low|c:low|u:low": {
+      "count": 18,
+      "effective_weight": 7.8,
+      "avg_reward": 0.7259743589743591,
+      "human_count": 0,
+      "auto_count": 18,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 18,
+      "variant": {
+        "robust": {
+          "count": 18,
+          "effective_weight": 7.8,
+          "avg_reward": 0.7259743589743591,
+          "human_count": 0,
+          "auto_count": 18,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "RAW_PROMPT": {
+          "count": 16,
+          "effective_weight": 6.6,
+          "avg_reward": 0.7952424242424244,
+          "human_count": 0,
+          "auto_count": 16,
+          "dspy_auto_count": 0
+        },
+        "STRUCTURED_4BLOCK": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.3450000000000001,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 16,
+          "effective_weight": 6.6,
+          "avg_reward": 0.7952424242424244,
+          "human_count": 0,
+          "auto_count": 16,
+          "dspy_auto_count": 0
+        },
+        "strict": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.3450000000000001,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 15,
+          "effective_weight": 6.0,
+          "avg_reward": 0.8242666666666668,
+          "human_count": 0,
+          "auto_count": 15,
+          "dspy_auto_count": 0
+        },
+        "ASSUME_AND_PROCEED": {
+          "count": 3,
+          "effective_weight": 1.8,
+          "avg_reward": 0.39833333333333343,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 18,
+          "effective_weight": 7.8,
+          "avg_reward": 0.7259743589743591,
+          "human_count": 0,
+          "auto_count": 18,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 18,
+          "effective_weight": 7.8,
+          "avg_reward": 0.7259743589743591,
+          "human_count": 0,
+          "auto_count": 18,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 18,
+          "effective_weight": 7.8,
+          "avg_reward": 0.7259743589743591,
+          "human_count": 0,
+          "auto_count": 18,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GPT|CODING|coding|r:low|c:low|u:med": {
+      "count": 16,
+      "effective_weight": 7.75,
+      "avg_reward": 0.6334129032258067,
+      "human_count": 0,
+      "auto_count": 16,
+      "dspy_auto_count": 1,
+      "calibrated_auto_count": 16,
+      "variant": {
+        "robust": {
+          "count": 14,
+          "effective_weight": 6.55,
+          "avg_reward": 0.714465648854962,
+          "human_count": 0,
+          "auto_count": 14,
+          "dspy_auto_count": 1
+        },
+        "h4_structured": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.19100000000000003,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "RAW_PROMPT": {
+          "count": 10,
+          "effective_weight": 4.0,
+          "avg_reward": 0.8576000000000003,
+          "human_count": 0,
+          "auto_count": 10,
+          "dspy_auto_count": 0
+        },
+        "STRUCTURED_4BLOCK": {
+          "count": 6,
+          "effective_weight": 3.75,
+          "avg_reward": 0.39428,
+          "human_count": 0,
+          "auto_count": 6,
+          "dspy_auto_count": 1
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 12,
+          "effective_weight": 5.2,
+          "avg_reward": 0.7037692307692309,
+          "human_count": 0,
+          "auto_count": 12,
+          "dspy_auto_count": 0
+        },
+        "strict": {
+          "count": 4,
+          "effective_weight": 2.55,
+          "avg_reward": 0.48994117647058827,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 10,
+          "effective_weight": 4.0,
+          "avg_reward": 0.8576000000000003,
+          "human_count": 0,
+          "auto_count": 10,
+          "dspy_auto_count": 0
+        },
+        "ASSUME_AND_PROCEED": {
+          "count": 4,
+          "effective_weight": 2.55,
+          "avg_reward": 0.48994117647058827,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 1
+        },
+        "STOP_AND_ASK": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.19100000000000003,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 16,
+          "effective_weight": 7.75,
+          "avg_reward": 0.6334129032258067,
+          "human_count": 0,
+          "auto_count": 16,
+          "dspy_auto_count": 1
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 14,
+          "effective_weight": 6.55,
+          "avg_reward": 0.714465648854962,
+          "human_count": 0,
+          "auto_count": 14,
+          "dspy_auto_count": 1
+        },
+        "4": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.19100000000000003,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 16,
+          "effective_weight": 7.75,
+          "avg_reward": 0.6334129032258067,
+          "human_count": 0,
+          "auto_count": 16,
+          "dspy_auto_count": 1
+        }
+      }
+    },
+    "GPT|CODING|coding|r:low|c:low|u:low": {
+      "count": 7,
+      "effective_weight": 3.35,
+      "avg_reward": 0.7014925373134329,
+      "human_count": 0,
+      "auto_count": 7,
+      "dspy_auto_count": 1,
+      "calibrated_auto_count": 7,
+      "variant": {
+        "robust": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        },
+        "model_fit_lean": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.4702222222222222,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "output_mode": {
+        "RAW_PROMPT": {
+          "count": 6,
+          "effective_weight": 2.6,
+          "avg_reward": 0.8380769230769232,
+          "human_count": 0,
+          "auto_count": 6,
+          "dspy_auto_count": 0
+        },
+        "STRUCTURED_4BLOCK": {
+          "count": 1,
+          "effective_weight": 0.75,
+          "avg_reward": 0.228,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 1
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 6,
+          "effective_weight": 2.6,
+          "avg_reward": 0.8380769230769232,
+          "human_count": 0,
+          "auto_count": 6,
+          "dspy_auto_count": 0
+        },
+        "strict": {
+          "count": 1,
+          "effective_weight": 0.75,
+          "avg_reward": 0.228,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        },
+        "ASSUME_AND_PROCEED": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.4702222222222222,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 6,
+          "effective_weight": 2.75,
+          "avg_reward": 0.6858909090909091,
+          "human_count": 0,
+          "auto_count": 6,
+          "dspy_auto_count": 1
+        },
+        "2": {
+          "count": 1,
+          "effective_weight": 0.6,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 6,
+          "effective_weight": 2.75,
+          "avg_reward": 0.6858909090909091,
+          "human_count": 0,
+          "auto_count": 6,
+          "dspy_auto_count": 1
+        },
+        "1": {
+          "count": 1,
+          "effective_weight": 0.6,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 7,
+          "effective_weight": 3.35,
+          "avg_reward": 0.7014925373134329,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 1
+        }
+      }
+    },
+    "GEMINI|ANALYSIS|research|r:low|c:low|u:low": {
+      "count": 5,
+      "effective_weight": 2.0,
+      "avg_reward": 0.8576,
+      "human_count": 0,
+      "auto_count": 5,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 5,
+      "variant": {
+        "robust": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "on": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "CLAUDE|OTHER|general|r:low|c:low|u:low": {
+      "count": 5,
+      "effective_weight": 2.0,
+      "avg_reward": 0.8576,
+      "human_count": 0,
+      "auto_count": 5,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 5,
+      "variant": {
+        "robust": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 5,
+          "effective_weight": 2.0,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GENERAL|CODING|coding|r:low|c:low|u:med": {
+      "count": 4,
+      "effective_weight": 2.2,
+      "avg_reward": 0.5549272727272727,
+      "human_count": 0,
+      "auto_count": 4,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 4,
+      "variant": {
+        "robust": {
+          "count": 4,
+          "effective_weight": 2.2,
+          "avg_reward": 0.5549272727272727,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 4,
+          "effective_weight": 2.2,
+          "avg_reward": 0.5549272727272727,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        },
+        "strict": {
+          "count": 3,
+          "effective_weight": 1.8,
+          "avg_reward": 0.4876666666666668,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        },
+        "ASSUME_AND_PROCEED": {
+          "count": 3,
+          "effective_weight": 1.8,
+          "avg_reward": 0.4876666666666668,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 4,
+          "effective_weight": 2.2,
+          "avg_reward": 0.5549272727272727,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 4,
+          "effective_weight": 2.2,
+          "avg_reward": 0.5549272727272727,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 4,
+          "effective_weight": 2.2,
+          "avg_reward": 0.5549272727272727,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GPT|SUMMARY|general|r:low|c:low|u:low": {
+      "count": 2,
+      "effective_weight": 0.8,
+      "avg_reward": 0.8576,
+      "human_count": 0,
+      "auto_count": 2,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 2,
+      "variant": {
+        "robust": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "RAW_PROMPT": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        },
+        "3": {
+          "count": 1,
+          "effective_weight": 0.4,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 2,
+          "effective_weight": 0.8,
+          "avg_reward": 0.8576,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GENERAL|ANALYSIS|research|r:low|c:low|u:low": {
+      "count": 1,
+      "effective_weight": 1.0,
+      "avg_reward": 0.588,
+      "human_count": 1,
+      "auto_count": 0,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 0,
+      "variant": {
+        "robust": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "AUTO": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "4": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "on": {
+          "count": 1,
+          "effective_weight": 1.0,
+          "avg_reward": 0.588,
+          "human_count": 1,
+          "auto_count": 0,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GENERAL|OTHER|general|r:low|c:low|u:low": {
+      "count": 11,
+      "effective_weight": 7.75,
+      "avg_reward": 0.34529677419354843,
+      "human_count": 1,
+      "auto_count": 10,
+      "dspy_auto_count": 5,
+      "calibrated_auto_count": 10,
+      "variant": {
+        "robust": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      },
+      "contract_strictness": {
+        "balanced": {
+          "count": 6,
+          "effective_weight": 4.6,
+          "avg_reward": 0.3213695652173914,
+          "human_count": 1,
+          "auto_count": 5,
+          "dspy_auto_count": 4
+        },
+        "strict": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.38023809523809526,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 11,
+          "effective_weight": 7.75,
+          "avg_reward": 0.34529677419354843,
+          "human_count": 1,
+          "auto_count": 10,
+          "dspy_auto_count": 5
+        }
+      }
+    },
+    "GPT|FACTCHECK|coding|r:low|c:low|u:med": {
+      "count": 2,
+      "effective_weight": 1.2,
+      "avg_reward": 0.773,
+      "human_count": 0,
+      "auto_count": 2,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 2,
+      "variant": {
+        "minimal": {
+          "count": 1,
+          "effective_weight": 0.6,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        },
+        "robust": {
+          "count": 1,
+          "effective_weight": 0.6,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      }
+    },
+    "GEMINI|OTHER|general|r:low|c:low|u:low": {
+      "count": 7,
+      "effective_weight": 4.65,
+      "avg_reward": 0.295,
+      "human_count": 0,
+      "auto_count": 7,
+      "dspy_auto_count": 3,
+      "calibrated_auto_count": 7,
+      "variant": {
+        "robust": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 7,
+          "effective_weight": 4.65,
+          "avg_reward": 0.295,
+          "human_count": 0,
+          "auto_count": 7,
+          "dspy_auto_count": 3
+        }
+      }
+    },
+    "GEMINI|OTHER|extraction|r:low|c:low|u:low": {
+      "count": 3,
+      "effective_weight": 1.95,
+      "avg_reward": 0.5826153846153845,
+      "human_count": 0,
+      "auto_count": 3,
+      "dspy_auto_count": 1,
+      "calibrated_auto_count": 3,
+      "variant": {
+        "robust": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.5826153846153845,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        }
+      }
+    },
+    "GEMINI|OTHER|research|r:low|c:low|u:low": {
+      "count": 2,
+      "effective_weight": 1.35,
+      "avg_reward": 0.6507777777777778,
+      "human_count": 0,
+      "auto_count": 2,
+      "dspy_auto_count": 1,
+      "calibrated_auto_count": 2,
+      "variant": {
+        "robust": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      },
+      "citation_enforcement": {
+        "on": {
+          "count": 2,
+          "effective_weight": 1.35,
+          "avg_reward": 0.6507777777777778,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 1
+        }
+      }
+    },
+    "GEMINI|FACTCHECK|research|r:low|c:low|u:low": {
+      "count": 5,
+      "effective_weight": 3.15,
+      "avg_reward": 0.643,
+      "human_count": 0,
+      "auto_count": 5,
+      "dspy_auto_count": 1,
+      "calibrated_auto_count": 5,
+      "variant": {
+        "robust": {
+          "count": 3,
+          "effective_weight": 1.95,
+          "avg_reward": 0.563,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 1
+        },
+        "minimal": {
+          "count": 2,
+          "effective_weight": 1.2,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 2,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.643,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.643,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.643,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      },
+      "procedure_depth": {
+        "4": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.643,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 4,
+          "effective_weight": 2.55,
+          "avg_reward": 0.6124117647058823,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 1
+        },
+        "4": {
+          "count": 1,
+          "effective_weight": 0.6,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 1,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "on": {
+          "count": 5,
+          "effective_weight": 3.15,
+          "avg_reward": 0.643,
+          "human_count": 0,
+          "auto_count": 5,
+          "dspy_auto_count": 1
+        }
+      }
+    },
+    "GEMINI|CAREER|career|r:low|c:low|u:low": {
+      "count": 12,
+      "effective_weight": 7.2,
+      "avg_reward": 0.7730000000000001,
+      "human_count": 0,
+      "auto_count": 12,
+      "dspy_auto_count": 0,
+      "calibrated_auto_count": 12,
+      "variant": {
+        "minimal": {
+          "count": 8,
+          "effective_weight": 4.8,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 8,
+          "dspy_auto_count": 0
+        },
+        "robust": {
+          "count": 4,
+          "effective_weight": 2.4,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 4,
+          "dspy_auto_count": 0
+        }
+      },
+      "output_mode": {
+        "STRUCTURED_4BLOCK": {
+          "count": 12,
+          "effective_weight": 7.2,
+          "avg_reward": 0.7730000000000001,
+          "human_count": 0,
+          "auto_count": 12,
+          "dspy_auto_count": 0
+        }
+      },
+      "contract_strictness": {
+        "strict": {
+          "count": 12,
+          "effective_weight": 7.2,
+          "avg_reward": 0.7730000000000001,
+          "human_count": 0,
+          "auto_count": 12,
+          "dspy_auto_count": 0
+        }
+      },
+      "question_mode": {
+        "ASSUME_AND_PROCEED": {
+          "count": 12,
+          "effective_weight": 7.2,
+          "avg_reward": 0.7730000000000001,
+          "human_count": 0,
+          "auto_count": 12,
+          "dspy_auto_count": 0
+        }
+      },
+      "procedure_depth": {
+        "3": {
+          "count": 9,
+          "effective_weight": 5.4,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 9,
+          "dspy_auto_count": 0
+        },
+        "4": {
+          "count": 3,
+          "effective_weight": 1.8,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 0
+        }
+      },
+      "exceptions_count": {
+        "3": {
+          "count": 12,
+          "effective_weight": 7.2,
+          "avg_reward": 0.7730000000000001,
+          "human_count": 0,
+          "auto_count": 12,
+          "dspy_auto_count": 0
+        }
+      },
+      "citation_enforcement": {
+        "auto": {
+          "count": 9,
+          "effective_weight": 5.4,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 9,
+          "dspy_auto_count": 0
+        },
+        "on": {
+          "count": 3,
+          "effective_weight": 1.8,
+          "avg_reward": 0.773,
+          "human_count": 0,
+          "auto_count": 3,
+          "dspy_auto_count": 0
+        }
+      }
+    }
+  }
+}

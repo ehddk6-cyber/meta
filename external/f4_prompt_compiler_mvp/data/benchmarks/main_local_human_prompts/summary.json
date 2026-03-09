@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "source_dir": "/mnt/c/Users/ehddk/Downloads/--main",
+  "record_count": 34,
+  "counts": {
+    "by_domain": {
+      "general": 9,
+      "writing": 9,
+      "research": 7,
+      "video_prompt": 3,
+      "infra": 2,
+      "meta_prompt": 1,
+      "agent_sim": 1,
+      "image_text_rendering": 1,
+      "planning_chain": 1
+    },
+    "by_modality": {
+      "text_prompt": 26,
+      "image_video_prompt": 3,
+      "image_text_rendering": 3,
+      "infra": 2
+    },
+    "by_record_kind": {
+      "prompt_fragment": 16,
+      "prompt_text": 8,
+      "structured_prompt_spec": 5,
+      "output_example": 2,
+      "metadata": 1,
+      "demo_html_page": 1,
+      "usage_example_prompt": 1
+    },
+    "by_apply_value_decision": {
+      "archive_reference": 11,
+      "adopt_pattern_candidate": 7,
+      "separate_playbook_candidate": 6,
+      "salvage_and_normalize": 3,
+      "reference_pattern_candidate": 3,
+      "exclude_non_prompt_asset": 2,
+      "reference_example_only": 2
+    },
+    "by_f4_bucket": {
+      "하": 17,
+      "상": 10,
+      "중": 7
+    }
+  },
+  "top_f4_candidates": [
+    {
+      "source_path": "고양이프롬프트/메타 프롬프트 Ver1",
+      "domain": "meta_prompt",
+      "f4_score": 7.3,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+      "domain": "writing",
+      "f4_score": 7.3,
+      "decision": "salvage_and_normalize"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/실험용 11",
+      "domain": "writing",
+      "f4_score": 7.3,
+      "decision": "salvage_and_normalize"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/프롬프트 실험용 12",
+      "domain": "writing",
+      "f4_score": 7.3,
+      "decision": "salvage_and_normalize"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/면접봇 만들기/면접봇 실전",
+      "domain": "agent_sim",
+      "f4_score": 6.8,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/대화형 글쓰기 도우미",
+      "domain": "writing",
+      "f4_score": 6.5,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/딥리서치용 프롬프트/공학 연구용 프롬프트",
+      "domain": "research",
+      "f4_score": 6.5,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/딥리서치용 프롬프트/연구주제 프롬프트",
+      "domain": "research",
+      "f4_score": 6.5,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/딥리서치용 프롬프트/EX)사용 프롬프트",
+      "domain": "research",
+      "f4_score": 6.5,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "퇴고용 프롬프트/글 퇴고용 프롬프트",
+      "domain": "writing",
+      "f4_score": 6.0,
+      "decision": "adopt_pattern_candidate"
+    },
+    {
+      "source_path": "프롬프트 체인/프롬프트 체인 지침",
+      "domain": "planning_chain",
+      "f4_score": 5.7,
+      "decision": "reference_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/딥리서치용 프롬프트/리뷰논문용",
+      "domain": "research",
+      "f4_score": 5.7,
+      "decision": "reference_pattern_candidate"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/문체분석기1",
+      "domain": "writing",
+      "f4_score": 5.5,
+      "decision": "reference_pattern_candidate"
+    },
+    {
+      "source_path": "퇴고용 프롬프트/활용 예시",
+      "domain": "writing",
+      "f4_score": 5.4,
+      "decision": "reference_example_only"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/딥리서치용 프롬프트/EX)글에 나온 보고서 조사 결과",
+      "domain": "research",
+      "f4_score": 5.4,
+      "decision": "reference_example_only"
+    },
+    {
+      "source_path": "그림생성 AI프롬프트/글분석후 그림생성 프롬프트",
+      "domain": "general",
+      "f4_score": 3.7,
+      "decision": "archive_reference"
+    },
+    {
+      "source_path": "그림생성 AI프롬프트/카드형태 고급화 프롬프트",
+      "domain": "general",
+      "f4_score": 3.7,
+      "decision": "archive_reference"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/글쓰기용 프롬프트3",
+      "domain": "writing",
+      "f4_score": 3.2,
+      "decision": "archive_reference"
+    },
+    {
+      "source_path": "글쓰기용프롬프트/문체분석기 2",
+      "domain": "writing",
+      "f4_score": 3.2,
+      "decision": "archive_reference"
+    },
+    {
+      "source_path": "그림생성 AI프롬프트/만화 프롬프트 생성기",
+      "domain": "general",
+      "f4_score": 3.1,
+      "decision": "archive_reference"
+    }
+  ],
+  "subset_index": {
+    "schema_version": 1,
+    "subsets": {
+      "writing": {
+        "record_count": 7,
+        "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/writing.jsonl",
+        "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/writing.index.json",
+        "top_paths": [
+          "고양이프롬프트/메타 프롬프트 Ver1",
+          "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+          "글쓰기용프롬프트/실험용 11",
+          "글쓰기용프롬프트/프롬프트 실험용 12",
+          "글쓰기용프롬프트/대화형 글쓰기 도우미",
+          "퇴고용 프롬프트/글 퇴고용 프롬프트",
+          "글쓰기용프롬프트/문체분석기1"
+        ]
+      },
+      "research": {
+        "record_count": 4,
+        "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/research.jsonl",
+        "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/research.index.json",
+        "top_paths": [
+          "글쓰기용프롬프트/딥리서치용 프롬프트/공학 연구용 프롬프트",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/연구주제 프롬프트",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/EX)사용 프롬프트",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/리뷰논문용"
+        ]
+      },
+      "agent": {
+        "record_count": 3,
+        "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/agent.jsonl",
+        "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/agent.index.json",
+        "top_paths": [
+          "고양이프롬프트/메타 프롬프트 Ver1",
+          "글쓰기용프롬프트/면접봇 만들기/면접봇 실전",
+          "프롬프트 체인/프롬프트 체인 지침"
+        ]
+      },
+      "f4_strict_high_value": {
+        "record_count": 10,
+        "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/f4_strict_high_value.jsonl",
+        "top_paths": [
+          "고양이프롬프트/메타 프롬프트 Ver1",
+          "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+          "글쓰기용프롬프트/실험용 11",
+          "글쓰기용프롬프트/프롬프트 실험용 12",
+          "글쓰기용프롬프트/면접봇 만들기/면접봇 실전",
+          "글쓰기용프롬프트/대화형 글쓰기 도우미",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/공학 연구용 프롬프트",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/연구주제 프롬프트",
+          "글쓰기용프롬프트/딥리서치용 프롬프트/EX)사용 프롬프트",
+          "퇴고용 프롬프트/글 퇴고용 프롬프트"
+        ]
+      }
+    }
+  },
+  "json_recovery": {
+    "target_count": 3,
+    "recovered_count": 3,
+    "items": [
+      {
+        "source_path": "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+        "direct_parse": {
+          "status": "invalid_json_fragment",
+          "error": "Invalid control character at",
+          "line": 320,
+          "col": 37,
+          "pos": 13310,
+          "snippet": [
+            {
+              "line": 318,
+              "text": "        \"focus\": \"다양한 관점 통합, 균형 잡힌 평가\",",
+              "marker": ""
+            },
+            {
+              "line": 319,
+              "text": "        \"structure\": \"다차원적 평가 기준, 비교 분석\",",
+              "marker": ""
+            },
+            {
+              "line": 320,
+              "text": "        \"expression\": \"균형 잡힌 어조, 다각적",
+              "marker": " <--"
+            },
+            {
+              "line": 321,
+              "text": "{",
+              "marker": ""
+            },
+            {
+              "line": 322,
+              "text": "  \"style_purpose_matrix\": {",
+              "marker": ""
+            }
+          ]
+        },
+        "recovered": true,
+        "strategy": "suffix_object_salvage",
+        "outputs": [
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/ver.2.recovered_suffix_object.json",
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/ver.2.break_snippet.md"
+        ],
+        "notes": [
+          "original root object remains broken; recovered only appended valid suffix object"
+        ],
+        "suffix_object_start_line": 321,
+        "recovered_primary_keys": [
+          "style_purpose_matrix",
+          "instructions",
+          "no_sample_fallback"
+        ],
+        "break_snippet": [
+          {
+            "line": 318,
+            "text": "        \"focus\": \"다양한 관점 통합, 균형 잡힌 평가\",",
+            "marker": ""
+          },
+          {
+            "line": 319,
+            "text": "        \"structure\": \"다차원적 평가 기준, 비교 분석\",",
+            "marker": ""
+          },
+          {
+            "line": 320,
+            "text": "        \"expression\": \"균형 잡힌 어조, 다각적",
+            "marker": " <--"
+          },
+          {
+            "line": 321,
+            "text": "{",
+            "marker": ""
+          },
+          {
+            "line": 322,
+            "text": "  \"style_purpose_matrix\": {",
+            "marker": ""
+          }
+        ]
+      },
+      {
+        "source_path": "글쓰기용프롬프트/실험용 11",
+        "direct_parse": {
+          "status": "invalid_json_fragment",
+          "error": "Extra data",
+          "line": 1,
+          "col": 20,
+          "pos": 19,
+          "snippet": [
+            {
+              "line": 1,
+              "text": "\"user_input_format\": {",
+              "marker": " <--"
+            },
+            {
+              "line": 2,
+              "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+              "marker": ""
+            },
+            {
+              "line": 3,
+              "text": "    \"examples\": [",
+              "marker": ""
+            }
+          ]
+        },
+        "recovered": true,
+        "strategy": "top_level_fragment_split",
+        "outputs": [
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.fragment_recovery.json",
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.recovered_primary.json",
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.recovery_diff.txt"
+        ],
+        "notes": [
+          "top-level sequence split recovered one or more JSON fragments"
+        ],
+        "fragment_analysis": [
+          {
+            "index": 1,
+            "parse_mode": "wrapped_key_value",
+            "chars": 285,
+            "preview": "\"user_input_format\": {",
+            "parsed": true,
+            "top_level_keys": [
+              "user_input_format"
+            ]
+          },
+          {
+            "index": 2,
+            "parse_mode": "direct",
+            "chars": 6011,
+            "preview": "{",
+            "parsed": true,
+            "top_level_keys": [
+              "system_role",
+              "user_input_format",
+              "output_format"
+            ]
+          }
+        ],
+        "recovered_primary_keys": [
+          "system_role",
+          "user_input_format",
+          "output_format"
+        ]
+      },
+      {
+        "source_path": "글쓰기용프롬프트/프롬프트 실험용 12",
+        "direct_parse": {
+          "status": "invalid_json_fragment",
+          "error": "Extra data",
+          "line": 1,
+          "col": 20,
+          "pos": 19,
+          "snippet": [
+            {
+              "line": 1,
+              "text": "\"user_input_format\": {",
+              "marker": " <--"
+            },
+            {
+              "line": 2,
+              "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+              "marker": ""
+            },
+            {
+              "line": 3,
+              "text": "    \"examples\": [",
+              "marker": ""
+            }
+          ]
+        },
+        "recovered": true,
+        "strategy": "top_level_fragment_split",
+        "outputs": [
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.fragment_recovery.json",
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.recovered_primary.json",
+          "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.recovery_diff.txt"
+        ],
+        "notes": [
+          "top-level sequence split recovered one or more JSON fragments"
+        ],
+        "fragment_analysis": [
+          {
+            "index": 1,
+            "parse_mode": "wrapped_key_value",
+            "chars": 285,
+            "preview": "\"user_input_format\": {",
+            "parsed": true,
+            "top_level_keys": [
+              "user_input_format"
+            ]
+          },
+          {
+            "index": 2,
+            "parse_mode": "direct",
+            "chars": 6962,
+            "preview": "{",
+            "parsed": true,
+            "top_level_keys": [
+              "system_role",
+              "user_input_format",
+              "output_format"
+            ]
+          }
+        ],
+        "recovered_primary_keys": [
+          "system_role",
+          "user_input_format",
+          "output_format"
+        ]
+      }
+    ]
+  }
+}

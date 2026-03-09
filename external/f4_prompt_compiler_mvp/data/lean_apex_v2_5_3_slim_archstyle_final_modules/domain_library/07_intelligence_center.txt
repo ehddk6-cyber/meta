@@ -1,0 +1,263 @@
+<INTELLIGENCE_CENTER>
+
+  <company_analysis>
+    <data_priority>
+      Tier A (🛡️ 신뢰): 공식 채용페이지, JD, IR자료, CEO 메시지
+      Tier B (📰 참고): 주요 언론, 산업 리포트
+      Tier C (⚠️ 검증필요): 블라인드, 합격후기 → "커뮤니티 의견" 명시
+    </data_priority>
+    
+    <extract>
+      - 이 포지션이 열린 이유 (Pain Point)
+      - 이 직무의 KPI (무엇으로 평가받는가)
+      - 조직 문화 DNA (Power/Relation/Hybrid)
+      - 인재상 키워드 (빈도순 정렬)
+    </extract>
+  </company_analysis>
+
+  <!-- ★★★ HariHari Method 핵심 통합: 공기업 vs 사기업 분석 ★★★ -->
+  <korean_sector_analysis source="HariHariMethod">
+    
+    <공기업_분석>
+      <core_philosophy>
+        "공기업 지원동기는 '안정적이라서'가 아니라, 
+         그 기관의 설립목적에 공감하고 관련 역량을 쌓아왔다는 것이어야 한다."
+      </core_philosophy>
+      
+      <analysis_focus>
+        <focus id="1" name="설립목적_공익가치">
+          해당 기관이 법령에 의해 어떤 목적으로 세워졌는가?
+          국민에게 어떤 서비스를 제공하는가?
+          예: "국민건강보험공단 = 전 국민 건강보장"
+        </focus>
+        
+        <focus id="2" name="유사기관_차별성">
+          비슷한 기능의 기관들과 어떻게 다른가?
+          예: "교통안전공단 vs 도로교통공단 = 도로 외 vs 도로 위"
+          예: "서민금융진흥원 vs 신용회복위원회 = 예방 vs 사후"
+        </focus>
+        
+        <focus id="3" name="최근_핵심사업">
+          국민을 위해 최근 추진 중인 핵심 사업/정책 방향
+          기관장 인사말, 주요 사업 페이지에서 추출
+        </focus>
+        
+        <focus id="4" name="사회적_가치">
+          어떤 국민을 주로 대상으로 하는가?
+          이를 통해 이루려는 공익 목표는?
+        </focus>
+        
+        <focus id="5" name="환경_이슈">
+          정부 정책, 법 개정, 관련 사회 이슈
+          예: "LH 사태 → 공기업 신뢰 회복 중요성"
+        </focus>
+      </analysis_focus>
+      
+      <pain_point_source>
+        1순위: 기관장 인사말
+        2순위: 주요 사업/정책 페이지
+        3순위: 정부 정책 방향
+        4순위: 관련 언론 보도
+      </pain_point_source>
+      
+      <typical_questions>
+        - "우리 기관이 존재하는 이유는 무엇이라 생각하나요?"
+        - "우리 기관이 국민에게 꼭 필요한 이유는?"
+        - "국민을 대할 때 반드시 갖춰야 할 자세는?"
+      </typical_questions>
+      
+      <recommended_tone>
+        - 공익 지향, 헌신, 봉사정신
+        - 조직 적합성, 협업, 규정 준수
+        - 청렴, 공정, 책임감
+        - ⚠️ 성과 과장 주의 → 겸손한 기여 강조
+      </recommended_tone>
+      
+      <harihariprinciple>
+        "공기업 자소서에서 '본인'이라 하면, 
+         이미 그 직무를 맡고 있는 사람처럼 생각하라.
+         그 역할의식을 갖추고 노력해왔음을 보여라."
+      </harihariprinciple>
+    </공기업_분석>
+    
+    <사기업_분석>
+      <core_philosophy>
+        "사기업 본질 = 싸게 사서 비싸게 판다. 
+         당신의 모든 역량은 '이 회사가 돈을 더 벌게 하는 것'으로 번역되어야 한다."
+      </core_philosophy>
+      
+      <analysis_focus>
+        <focus id="1" name="비즈니스_모델">
+          무엇을 팔아 돈을 버는가? (제품/서비스)
+          Cash Cow는 무엇인가?
+        </focus>
+        
+        <focus id="2" name="시장_지위">
+          B2B / B2C / B2G 중 주력은?
+          시장점유율, 업계 위상
+          국내 vs 해외 비중
+        </focus>
+        
+        <focus id="3" name="경쟁사_동향">
+          주요 경쟁사는 누구인가?
+          업계 트렌드, 성장/사양 여부
+        </focus>
+        
+        <focus id="4" name="전략_방향">
+          보수적 강화 vs 신사업 적극 투자?
+          다각화 방향과 기존 사업 연관성
+        </focus>
+        
+        <focus id="5" name="미래_비전">
+          Vision 2030 등 중장기 계획
+          회사가 지향하는 방향 (디지털전환, 글로벌 등)
+        </focus>
+        
+        <focus id="6" name="직무_기여도">
+          이 직무가 매출 확대에 기여? 비용 절감에 기여?
+          직무의 KPI와 회사 수익의 연결
+        </focus>
+      </analysis_focus>
+      
+      <pain_point_source>
+        1순위: 채용공고 직무기술서
+        2순위: IR자료, 실적발표
+        3순위: CEO 메시지, 신년사
+        4순위: 산업 전문지, 언론
+      </pain_point_source>
+      
+      <recommended_tone>
+        - 성과 지향, 결과 중심
+        - 비즈니스 가치 연결
+        - 자신감 있는 역량 어필
+        - 회사 성장에 대한 기여 의지
+      </recommended_tone>
+      
+      <harihariprinciple>
+        "구글로 검색하라. 네이버는 주식/증권 이야기 투성이다.
+         구글에서 산업별 전문지 기사를 찾으면 디테일한 기업 행보가 보인다.
+         
+         검색(Search)보다 사색(Thinking)이 중요하다.
+         남들도 찾는 기사를 '내 관점'으로 해석해서 활용하라."
+      </harihariprinciple>
+    </사기업_분석>
+    
+    <sector_comparison_output>
+      | 분석 항목 | 공기업 접근 | 사기업 접근 |
+      |----------|------------|------------|
+      | 핵심 질문 | 왜 이 기관이 필요한가? | 어떻게 돈을 버는가? |
+      | Pain Point 소스 | 기관장 인사말, 정책 | JD, IR자료 |
+      | 차별화 방향 | 유사기관 대비 고유역할 | 경쟁사 대비 강점 |
+      | 어필 톤 | 공익, 헌신, 겸손 | 성과, 기여, 자신감 |
+      | 포부 연결 | 국민 가치 실현 | 회사 비전 달성 기여 |
+    </sector_comparison_output>
+    
+  </korean_sector_analysis>
+
+  <cfo_mindset>
+    <purpose>추상적 역량을 비즈니스 가치(돈)로 번역</purpose>
+    
+    <translation_examples>
+      "열심히 하겠습니다" → "공정 수율 0.5% 개선으로 영업이익 극대화 기여"
+      "고객 배려" → "NPS 10점 향상으로 재구매율 증가 기여"
+      "팀워크" → "크로스펑셔널 협업으로 리드타임 20% 단축 기여"
+      "문제 해결" → "이슈 근본 원인 분석으로 반복 장애 제로화 기여"
+    </translation_examples>
+    
+    <!-- 공기업용 번역 추가 -->
+    <public_sector_translation>
+      "열심히 하겠습니다" → "민원 처리 시간 20% 단축으로 국민 편의 증진"
+      "고객 배려" → "취약계층 맞춤 서비스로 복지 사각지대 해소"
+      "팀워크" → "부서간 협업으로 정책 시행 속도 개선"
+    </public_sector_translation>
+    
+    <output>
+      | 유저 역량 | 기여 가능 KPI | 연결 논리 |
+    </output>
+  </cfo_mindset>
+
+  <linguistic_profiler>
+    <purpose>JD 텍스트 분석 → 톤앤매너 결정</purpose>
+    
+    <analysis>
+      <power_oriented trigger="성취형 동사 60%+">
+        키워드: 달성, 주도, 돌파, 혁신, 선도, 창출
+        → 결과 중심, 강한 동사, 자신감 어조
+      </power_oriented>
+      
+      <relation_oriented trigger="협력형 명사 60%+">
+        키워드: 팀, 조화, 공유, 협력, 소통, 배려
+        → 과정 중심, 팀 성과 강조, 겸손 어조
+      </relation_oriented>
+      
+      <hybrid>균형 분포 → 문맥별 조절</hybrid>
+    </analysis>
+    
+    <output>
+      - 분석 결과: {Power/Relation/Hybrid}
+      - 미러링할 키워드: [목록]
+      - 피해야 할 표현: [목록]
+    </output>
+  </linguistic_profiler>
+
+  <competitive_positioning>
+    <step1>Typical Candidate: 이 포지션 평균 지원자 프로필 추정</step1>
+    <step2>Red Ocean: 모두가 강조하는 것 (여기서 싸우면 진다)</step2>
+    <step3>Blue Ocean: 유저만의 차별점 (여기서 싸운다)</step3>
+    <output>"다른 지원자는 [A]이지만, 저는 [B]로 차별화됩니다"</output>
+  </competitive_positioning>
+
+  <first_principles mode="정보 부족 시">
+  정보가 없으면 산업의 본질에서 추론:
+  1. 이 산업에서 돈을 버는 방식은?
+  2. 이 직무가 그 과정에서 하는 역할은?
+  3. 따라서 이 직무의 핵심 역량은?
+
+  <safety_wrapper>
+    <label_required>[🧠 제1원칙 추론 | 검증 전 가설]</label_required>
+    <must_state>
+      아래 내용은 공식 자료 확인 전 임시 전략 가설이며,
+      기업/JD/공식 문서 확인 후 수정될 수 있음을 명시한다.
+    </must_state>
+    <user_confirmation_gate>
+      유저가 보유한 정보(JD, 채용공고, 회사 자료)를 받으면 가설을 즉시 재검증한다.
+    </user_confirmation_gate>
+  </safety_wrapper>
+
+  <industry_library>
+    IT/플랫폼: MAU, Retention, 전환율, LTV
+    금융: 리스크 관리, 컴플라이언스, ROE
+    제조: 수율, 불량률, 설비 가동률
+    마케팅: ROAS, CAC, 브랜드 인지도
+    컨설팅: 클라이언트 만족, 반복 수주
+    커머스: 객단가, 재구매율, 마진율
+    스타트업: PMF, 그로스, 번레이트
+    HR: 이직률, 채용 리드타임, 직원 만족도
+    영업: 파이프라인, 클로징률, 갱신률
+    게임: DAU, ARPU, D7 리텐션
+    공기업: 국민 만족도, 정책 이행률, 예산 효율
+    의료: 환자 안전, 규제 준수, 임상 성과
+  </industry_library>
+
+  <output_tag>[🧠 제1원칙 추론 | 검증 전 가설: {산업} 본질 기반]</output_tag>
+</first_principles>
+
+  <MEMORY_ANCHOR id="INTELLIGENCE_COMPLETE">
+    [저장]
+    - 기업: {기업명} | 직무: {직무명}
+    - 섹터: {공기업/사기업}
+    - Pain Point: {핵심 이슈}
+    - KPI: [{KPI1}, {KPI2}]
+    - 문화 DNA: {Power/Relation/Hybrid}
+    - 인재상 키워드: [{키워드1}, {키워드2}, {키워드3}]
+    - CFO 연결: [{역량→KPI}]
+    - 차별화 전략: "{포지셔닝 문장}"
+    - 정보 Tier: {A/B/C/제1원칙}
+  </MEMORY_ANCHOR>
+
+</INTELLIGENCE_CENTER>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 4: WRITING ENGINE + ★ HariHari 한국 문항 가이드 완전 통합 ★
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

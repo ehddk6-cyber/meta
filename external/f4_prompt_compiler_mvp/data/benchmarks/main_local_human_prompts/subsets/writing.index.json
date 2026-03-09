@@ -1,0 +1,333 @@
+{
+  "subset": "writing",
+  "record_count": 7,
+  "top_records": [
+    {
+      "label": "main_local_Ver1",
+      "source_path": "고양이프롬프트/메타 프롬프트 Ver1",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/고양이프롬프트/메타 프롬프트 Ver1",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "meta_prompt",
+      "modality": "text_prompt",
+      "record_kind": "prompt_text",
+      "record_kind_reason": "prompt-like instructional text",
+      "chars": 641,
+      "lines": 23,
+      "preview": "# Prompt Completion Assistant | ## [사용자 입력 프롬프트]",
+      "overall_score": 8.1,
+      "overall_bucket": "상",
+      "f4_score": 7.3,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": true,
+        "has_headers": true,
+        "mentions_output_contract": true,
+        "mentions_verification": false,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": true,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": false
+      },
+      "json_parse_status": "not_applicable",
+      "apply_value_decision": "adopt_pattern_candidate",
+      "apply_value_reason": "high F4 applicability for playbook/pattern extraction",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=meta_prompt in ['meta_prompt', 'writing']; decision=adopt_pattern_candidate",
+      "prompt_text_chars": 641
+    },
+    {
+      "label": "main_local_ver.2",
+      "source_path": "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "structured_prompt_spec",
+      "record_kind_reason": "JSON/JSON-fragment style prompt spec",
+      "chars": 15685,
+      "lines": 387,
+      "preview": "{ | \"system_role\": {",
+      "overall_score": 6.8,
+      "overall_bucket": "상",
+      "f4_score": 7.3,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": false,
+        "has_headers": true,
+        "mentions_output_contract": true,
+        "mentions_verification": true,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": true
+      },
+      "json_parse_status": "invalid_json_fragment",
+      "json_parse_meta": {
+        "status": "invalid_json_fragment",
+        "error": "Invalid control character at",
+        "line": 320,
+        "col": 37,
+        "pos": 13310,
+        "snippet": [
+          {
+            "line": 318,
+            "text": "        \"focus\": \"다양한 관점 통합, 균형 잡힌 평가\",",
+            "marker": ""
+          },
+          {
+            "line": 319,
+            "text": "        \"structure\": \"다차원적 평가 기준, 비교 분석\",",
+            "marker": ""
+          },
+          {
+            "line": 320,
+            "text": "        \"expression\": \"균형 잡힌 어조, 다각적",
+            "marker": " <--"
+          },
+          {
+            "line": 321,
+            "text": "{",
+            "marker": ""
+          },
+          {
+            "line": 322,
+            "text": "  \"style_purpose_matrix\": {",
+            "marker": ""
+          }
+        ]
+      },
+      "apply_value_decision": "salvage_and_normalize",
+      "apply_value_reason": "high-value content but format is broken/fragmented",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=salvage_and_normalize",
+      "prompt_text_chars": 15685
+    },
+    {
+      "label": "main_local_11",
+      "source_path": "글쓰기용프롬프트/실험용 11",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/글쓰기용프롬프트/실험용 11",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "structured_prompt_spec",
+      "record_kind_reason": "JSON/JSON-fragment style prompt spec",
+      "chars": 6298,
+      "lines": 208,
+      "preview": "\"user_input_format\": { | \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+      "overall_score": 6.3,
+      "overall_bucket": "상",
+      "f4_score": 7.3,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": false,
+        "has_headers": false,
+        "mentions_output_contract": true,
+        "mentions_verification": true,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": true
+      },
+      "json_parse_status": "invalid_json_fragment",
+      "json_parse_meta": {
+        "status": "invalid_json_fragment",
+        "error": "Extra data",
+        "line": 1,
+        "col": 20,
+        "pos": 19,
+        "snippet": [
+          {
+            "line": 1,
+            "text": "\"user_input_format\": {",
+            "marker": " <--"
+          },
+          {
+            "line": 2,
+            "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+            "marker": ""
+          },
+          {
+            "line": 3,
+            "text": "    \"examples\": [",
+            "marker": ""
+          }
+        ]
+      },
+      "apply_value_decision": "salvage_and_normalize",
+      "apply_value_reason": "high-value content but format is broken/fragmented",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=salvage_and_normalize",
+      "prompt_text_chars": 6298
+    },
+    {
+      "label": "main_local_12",
+      "source_path": "글쓰기용프롬프트/프롬프트 실험용 12",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/글쓰기용프롬프트/프롬프트 실험용 12",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "structured_prompt_spec",
+      "record_kind_reason": "JSON/JSON-fragment style prompt spec",
+      "chars": 7249,
+      "lines": 236,
+      "preview": "\"user_input_format\": { | \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+      "overall_score": 6.3,
+      "overall_bucket": "상",
+      "f4_score": 7.3,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": false,
+        "has_headers": false,
+        "mentions_output_contract": true,
+        "mentions_verification": true,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": true
+      },
+      "json_parse_status": "invalid_json_fragment",
+      "json_parse_meta": {
+        "status": "invalid_json_fragment",
+        "error": "Extra data",
+        "line": 1,
+        "col": 20,
+        "pos": 19,
+        "snippet": [
+          {
+            "line": 1,
+            "text": "\"user_input_format\": {",
+            "marker": " <--"
+          },
+          {
+            "line": 2,
+            "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+            "marker": ""
+          },
+          {
+            "line": 3,
+            "text": "    \"examples\": [",
+            "marker": ""
+          }
+        ]
+      },
+      "apply_value_decision": "salvage_and_normalize",
+      "apply_value_reason": "high-value content but format is broken/fragmented",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=salvage_and_normalize",
+      "prompt_text_chars": 7249
+    },
+    {
+      "label": "main_local_item_7df3c614908d",
+      "source_path": "글쓰기용프롬프트/대화형 글쓰기 도우미",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/글쓰기용프롬프트/대화형 글쓰기 도우미",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "prompt_text",
+      "record_kind_reason": "prompt-like instructional text",
+      "chars": 1603,
+      "lines": 81,
+      "preview": "# 대화형 글쓰기 도우미 | 당신은 정교한 대화형 글쓰기 도우미입니다. 아래 지침에 따라 사용자와의 상호작용을 통해 높은 품질의 글을 함께 작성하세요.",
+      "overall_score": 7.3,
+      "overall_bucket": "상",
+      "f4_score": 6.5,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": true,
+        "has_headers": true,
+        "mentions_output_contract": true,
+        "mentions_verification": false,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": false
+      },
+      "json_parse_status": "not_applicable",
+      "apply_value_decision": "adopt_pattern_candidate",
+      "apply_value_reason": "high F4 applicability for playbook/pattern extraction",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=adopt_pattern_candidate",
+      "prompt_text_chars": 1603
+    },
+    {
+      "label": "main_local_item_e9a86ff21c5b",
+      "source_path": "퇴고용 프롬프트/글 퇴고용 프롬프트",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/퇴고용 프롬프트/글 퇴고용 프롬프트",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "prompt_text",
+      "record_kind_reason": "prompt-like instructional text",
+      "chars": 354,
+      "lines": 17,
+      "preview": "당신은 전문적으로 글을 퇴고하는 업무를 하고있는 작가입니다. | 당신은 다음지침을 따릅니다.",
+      "overall_score": 5.3,
+      "overall_bucket": "중",
+      "f4_score": 6.0,
+      "f4_bucket": "상",
+      "flags": {
+        "has_steps": false,
+        "has_headers": false,
+        "mentions_output_contract": true,
+        "mentions_verification": true,
+        "mentions_questioning": false,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": false
+      },
+      "json_parse_status": "not_applicable",
+      "apply_value_decision": "adopt_pattern_candidate",
+      "apply_value_reason": "high F4 applicability for playbook/pattern extraction",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=adopt_pattern_candidate",
+      "prompt_text_chars": 354
+    },
+    {
+      "label": "main_local_1",
+      "source_path": "글쓰기용프롬프트/문체분석기1",
+      "source_abs_path": "/mnt/c/Users/ehddk/Downloads/--main/글쓰기용프롬프트/문체분석기1",
+      "source_group": "--main",
+      "human_authorship_assumption": "user-provided local human prompt collection",
+      "domain": "writing",
+      "modality": "text_prompt",
+      "record_kind": "prompt_fragment",
+      "record_kind_reason": "free-form prompt fragment or notes",
+      "chars": 822,
+      "lines": 24,
+      "preview": "1. 톤 및 레지스터  대화체와 전문 용어의 혼용: | 구어체 표현(예: “오케이”, “뭐”, “이해했어”)과 전문 용어(예: “Transformer 아키텍처”, “positional encoding”, “프롬프트”)가 혼합되어 있음.",
+      "overall_score": 5.4,
+      "overall_bucket": "중",
+      "f4_score": 5.5,
+      "f4_bucket": "중",
+      "flags": {
+        "has_steps": true,
+        "has_headers": false,
+        "mentions_output_contract": false,
+        "mentions_verification": false,
+        "mentions_questioning": true,
+        "mentions_tools_or_agent": false,
+        "mentions_cot": false,
+        "example_like": true,
+        "json_like": false
+      },
+      "json_parse_status": "not_applicable",
+      "apply_value_decision": "reference_pattern_candidate",
+      "apply_value_reason": "moderate F4 applicability after trimming/rewriting",
+      "subset_name": "writing",
+      "subset_match_reason": "domain=writing in ['meta_prompt', 'writing']; decision=reference_pattern_candidate",
+      "prompt_text_chars": 822
+    }
+  ]
+}

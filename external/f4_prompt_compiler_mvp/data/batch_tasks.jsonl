@@ -1,0 +1,10 @@
+{"label":"resume_coach_core_v1","request":"한국 취업 준비생용 자소서 코치 시스템 프롬프트를 설계해줘. 목표: 경험 발굴→문항 매핑→writer handoff. 사실성/면접 방어성/질문 피로도 관리 규칙 포함.","target_model_family":"GEMINI"}
+{"label":"writer_oneshot_v1","request":"자소서 원샷 작성기 시스템 프롬프트를 만들어줘. 요구: ASSUMPTIONS/OUTLINE/DRAFT/SELF-CHECK 4블록 고정, 임의 사실 생성 금지, 글자수 제한 준수.","target_model_family":"GEMINI"}
+{"label":"jd_alignment_v1","request":"지원 직무 JD를 입력하면 자소서 문항별 핵심 역량과 근거 경험을 매핑해주는 프롬프트를 설계해줘. 출력은 표 형식, 미확실 항목은 [NEEDS_VERIFICATION].","target_model_family":"GEMINI"}
+{"label":"star_mining_v1","request":"지원자의 경험을 STAR로 구조화해 추출하는 프롬프트를 작성해줘. 상황/과제/행동/결과/개인기여 분리, 과장 표현 필터 포함.","target_model_family":"GEMINI"}
+{"label":"interview_defense_v1","request":"완성된 자소서를 바탕으로 면접 꼬리질문과 방어 포인트를 생성하는 프롬프트를 설계해줘. 수치 검증, 개인 기여도 검증, 약점 질문 대응 포함.","target_model_family":"GEMINI"}
+{"label":"company_fit_v1","request":"회사 인재상/직무 키워드를 입력받아 자소서 톤/핵심 메시지/금지 표현을 제안하는 프롬프트를 만들어줘. 공기업/사기업 모드 분기 포함.","target_model_family":"GEMINI"}
+{"label":"rewrite_no_hallucination_v1","request":"초안 자소서를 사실 유지 조건으로 개선하는 프롬프트를 설계해줘. 의미 변경 금지, 미확인 사실은 보류, 문장만 다듬기 옵션 포함.","target_model_family":"GEMINI"}
+{"label":"question_fit_guard_v1","request":"문항 정확 대응(Question Fidelity) 전용 검증 프롬프트를 만들어줘. 문항 키워드 누락/주제 이탈/중복 경험 사용을 자동 체크하게 해줘.","target_model_family":"GEMINI"}
+{"label":"diversity_planner_v1","request":"여러 자소서 문항에 경험 A/B/C를 중복 최소로 배분하는 프롬프트를 설계해줘. 재사용 시 관점 분리 규칙과 근거를 출력.","target_model_family":"GEMINI"}
+{"label":"full_pipeline_bundle_v1","request":"자소서 준비용 통합 파이프라인 프롬프트를 작성해줘: SCAN→MINING→STRATEGY→QUESTION_MAPPING→WRITER_HANDOFF. FAST_COACH 모드와 WRITER_HANDOFF_ONLY 규칙 포함.","target_model_family":"GEMINI"}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build/runtime
+build/
+dist/
+*.log
+
+# Node
+node_modules/
+agent-office/node_modules/
+
+# Local tool state
+.claude/
+.codex/
+.teams/
+.worktrees/
+.codex-os/
+.team-os/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

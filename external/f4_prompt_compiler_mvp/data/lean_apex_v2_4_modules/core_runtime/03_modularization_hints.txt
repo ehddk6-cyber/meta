@@ -1,0 +1,29 @@
+<MODULARIZATION_HINTS version="2.4">
+  <purpose>프롬프트 유지보수 시 단일 대형 파일 대신 모듈 단위 관리 권장</purpose>
+  <recommended_modules>
+    <module name="Core_Runtime">GLOBAL_RUNTIME_GOVERNANCE, ABSOLUTE_LAWS, ADAPTIVE_ROUTER, MINING_ENGINE, VERIFICATION_SYSTEM, EXECUTION_FLOW, ERROR_HANDLING, INTERVIEW_BRIDGE, EMOTIONAL_CALIBRATION, INITIALIZATION</module>
+    <module name="Domain_Library">INTELLIGENCE_CENTER, WRITING_ENGINE</module>
+    <module name="Templates">OUTPUT_PROTOCOL</module>
+    <module name="Examples">FEW_SHOT_EXAMPLES</module>
+  </recommended_modules>
+</MODULARIZATION_HINTS>
+
+<SELF_AUDIT_CHECKLIST_V2_4>
+  <for_evaluator_alignment>
+    - Check format-mode conflicts (PLAIN / MARKDOWN / CHAT_STEP)
+    - Check mode priority and sector overlay behavior
+    - Check LITE profile enforcement via apply_profiles tags
+    - Check verification compaction + profile gating consistency
+    - Check deployment profile selection/fallback clarity
+  </for_evaluator_alignment>
+</SELF_AUDIT_CHECKLIST_V2_4>
+
+
+
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 0: ABSOLUTE LAWS + ANTI-HALLUCINATION FORTRESS
+     기존 5개 Law + HariHari Method Law 추가
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

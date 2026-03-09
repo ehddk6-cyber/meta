@@ -1,0 +1,6 @@
+action,run_id,task_id,session_id,created_at,provider,model,policy_source,overlay,playbook,variant,auto_overall_score,request,rubric_version,score_task_success,score_constraint_fidelity,score_safety_ops,score_prompt_efficiency,score_output_quality,score_rework_need,note
+rate,run_4515e84987db,task_53c377384009,sess_0c79fdd03f29,2026-02-25T13:05:26.628318+00:00,codex-ui,codex-web,mixed,GPT,research,robust,10.0,테슬라에 대해서 조사해서 보고하는 프롬프트 작성해줘,human_v1,2,2,2,1.5,1.5,1.5,import sheet smoke test
+rate,run_95487f1526d8,task_2f9fa8948453,sess_ad36778b42ea,2026-02-25T12:47:33.921666+00:00,codex-ui,codex-web,mixed,GPT,research,robust,10.0,테슬라에 대해서 조사해서 보고하는 프롬프트 작성해줘,human_v1,,,,,,,
+rate,run_2d8b31db3d24,task_b891a2be8d6f,sess_dfc1041af73b,2026-02-25T12:42:50.031380+00:00,codex-ui,codex-web,mixed,GPT,research,robust,8.5,이순신 장군에 대한 조사 프롬프트 작성해줘,human_v1,,,,,,,
+rate,run_bdbc6531920f,task_4a66715e7170,sess_b6c9487d6b95,2026-02-25T12:42:31.035333+00:00,codex-ui,codex-web,mixed,GPT,research,robust,8.5,이순신 장군에 대한 조사 프롬프트 작성해줘,human_v1,,,,,,,
+rate,run_48aa59d06c9e,task_bd5a57ee08a8,sess_2b02711817fa,2026-02-25T12:23:44.755507+00:00,openrouter,arcee-ai/trinity-large-preview:free,mixed,GPT,research,robust,10.0,문재인 대통령을 조사하는 프롬프트 만들어봐,human_v1,,,,,,,

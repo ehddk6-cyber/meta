@@ -1,0 +1,34 @@
+{
+  "source_dir": "/mnt/c/Users/ehddk/Downloads/system-prompts-and-models-of-ai-tools-main/system-prompts-and-models-of-ai-tools-main",
+  "output_dir": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/system_prompts_ai_tools_archive_analysis",
+  "file_count": 107,
+  "text_file_count": 102,
+  "standalone_usable_count": 75,
+  "benchmark_ready_count": 39,
+  "raw_rule_count": 4366,
+  "dedup_rule_count": 3529,
+  "rule_action_counts": {
+    "risky": 3281,
+    "discard": 9,
+    "adopt": 239
+  },
+  "file_role_counts": {
+    "non_prompt_asset": 6,
+    "task_prompt": 21,
+    "reference_schema": 2,
+    "agent_system_prompt": 47,
+    "tool_schema": 17,
+    "auxiliary_action_prompt": 7,
+    "reference_text": 7
+  },
+  "top_dirs_selected": [
+    "Manus Agent Tools & Prompt",
+    "Open Source prompts",
+    "VSCode Agent",
+    "Anthropic",
+    "Cursor Prompts",
+    "Google",
+    "Qoder",
+    "Comet Assistant"
+  ]
+}

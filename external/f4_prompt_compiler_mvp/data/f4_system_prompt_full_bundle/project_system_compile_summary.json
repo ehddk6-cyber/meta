@@ -1,0 +1,62 @@
+{
+  "build_id": "build_cedbbf83502f",
+  "decision": {
+    "intent_class": "FACTCHECK",
+    "route": "H2",
+    "domain_playbook": "extraction",
+    "model_overlay": "GPT",
+    "freshness_sensitivity": "none",
+    "failure_cost": "high",
+    "reversibility": "reversible",
+    "approval_requirement": "none",
+    "long_context_flag": false,
+    "missing_critical_input": false,
+    "constraint_conflict_detected": false,
+    "success_criteria_ambiguous": false,
+    "risk_score": 1,
+    "complexity_score": 1,
+    "uncertainty_score": 0,
+    "request_length_chars": 141,
+    "request_length_tokens_est": 47,
+    "detected_terms": {
+      "has_json": false,
+      "has_tool": false,
+      "has_citation_request": false,
+      "has_latest_request": false,
+      "has_creative_request": false,
+      "has_coding_request": false
+    },
+    "assumptions": []
+  },
+  "policy": {
+    "system_version": "F4",
+    "policy_source": "rule_based",
+    "prompting_mode": "MINIMAL_CODEX",
+    "output_mode": "RAW_PROMPT",
+    "contract_strictness": "balanced",
+    "model_overlay": "GPT",
+    "domain_playbook": "extraction",
+    "active_addendums": [
+      "EXTRACTION_SPEC"
+    ],
+    "max_active_addendums": 2,
+    "variant_candidates": [
+      "minimal",
+      "robust",
+      "schema_strict",
+      "model_fit_lean"
+    ],
+    "selected_variant": "model_fit_lean",
+    "auto_downshift_applied": false,
+    "compaction_actions": [],
+    "question_mode": "ASSUME_AND_PROCEED",
+    "procedure_depth": 3,
+    "exceptions_count": 2,
+    "citation_enforcement": "auto",
+    "question_count_asked": 0,
+    "stopped_for_question": false,
+    "assumptions_made": []
+  },
+  "selected_candidate_id": "cand_728284787a96",
+  "final_prompt_chars": 2378
+}

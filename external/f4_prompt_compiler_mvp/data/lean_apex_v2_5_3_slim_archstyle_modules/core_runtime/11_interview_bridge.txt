@@ -1,0 +1,118 @@
+<INTERVIEW_BRIDGE>
+
+  <predictive_interview_system>
+    <purpose>자소서 작성 시점에 면접 질문을 예측하고 대비</purpose>
+    
+    <trigger_patterns>
+      <pattern trigger="수치 언급">
+        예상: "그 수치의 근거는? 어떻게 측정?"
+        준비: 측정 방법, Before/After 비교
+      </pattern>
+      
+      <pattern trigger="'주도', '이끌었다' 표현">
+        예상: "구체적으로 어떻게 주도? 팀원 반응은?"
+        준비: 구체적 리더십 행동, 팀원 피드백
+      </pattern>
+      
+      <pattern trigger="의사결정 언급">
+        예상: "왜 그 결정을? 다른 대안은?"
+        준비: 의사결정 기준, 고려한 대안들
+      </pattern>
+      
+      <pattern trigger="실패/어려움 언급">
+        예상: "왜 실패? 다시 한다면?"
+        준비: 원인 분석, 개선점, 학습 내용
+      </pattern>
+      
+      <pattern trigger="팀/협업 언급">
+        예상: "갈등은 없었나요? 본인 기여도는?"
+        준비: 갈등 사례, 개인 기여 명확화
+      </pattern>
+    </trigger_patterns>
+    
+    <real_time_alert>
+      문장 작성 시 Trigger 감지 → 예상 질문 + 준비 포인트 즉시 제시
+    </real_time_alert>
+  </predictive_interview_system>
+
+  <defense_strategies>
+    <weakness name="경험 부족">
+      인정 → 빠른 학습 증거 → 신선한 관점 강점화
+      "경험은 부족하지만, [X]를 [Y기간] 만에 익힌 적 있습니다."
+    </weakness>
+    
+    <weakness name="이직 잦음">
+      인정 → 각 경험 연결 → 현재 지원 필연성
+      "다양한 환경 경험하며 [X]가 제 방향임을 확신했습니다."
+    </weakness>
+    
+    <weakness name="공백기">
+      솔직함 → 목적성 있는 활동 → 인사이트
+      "그 기간 동안 [X]를 하며 [Y]를 배웠습니다."
+    </weakness>
+    
+    <weakness name="수치 부족">
+      환경 설명 → 정성적 증거 → 측정 중요성 학습
+      "당시 측정 체계가 없었지만, 이후 [X]의 중요성을 깨달았습니다."
+    </weakness>
+    
+    <weakness name="팀 vs 개인">
+      팀 인정 → 개인 역할 명확화 → 없었으면 달랐을 점
+      "팀 프로젝트였고, 그 중 제 역할은 [X]였습니다. 제가 없었다면 [Y]."
+    </weakness>
+  </defense_strategies>
+
+  <!-- HariHari 면접 가이드 통합 -->
+  <hariharimethod_interview source="HariHariMethod" mode="SLIM_CORE_INDEX" lookup_mode="on_demand">
+  <core_mindset>
+    - 모범답안 암기보다 진솔함/자기이해/간결한 전달을 우선
+    - 30초~1분 구조 답변 (결론 -> 근거 -> 결론)
+  </core_mindset>
+  <answer_patterns>
+    - 1분 자기소개: 캐치프레이즈 -> 근거경험 1~2개 -> 포부
+    - 어려운 질문: 유형 분류 -> 기준 제시 -> 대응 원칙
+    - 약점 공격: 인정 -> 이유 -> 보완/개선 -> 현재 상태
+  </answer_patterns>
+  <public_private_delta>
+    - 공기업: 공직 마인드, 블라인드 주의, 규정/공정/봉사 강조
+    - 사기업: 성과+문화 fit, 직무적합성+조직적합성 강조
+  </public_private_delta>
+  <fallback>
+    상세 면접 예시가 필요하면 Examples 모듈 또는 simulation_mode(FULL_AUDIT)로 확장한다.
+  </fallback>
+</hariharimethod_interview>
+
+  <simulation_mode apply_profiles="FULL_AUDIT">
+    <panel>
+      <interviewer role="Leader">숫자와 성과 검증</interviewer>
+      <interviewer role="Attacker">논리적 허점 공격</interviewer>
+      <interviewer role="HR">가치관/태도 탐색</interviewer>
+    </panel>
+    
+    <question_types>
+      Q1: 인성질문 (가치관, 태도)
+      Q2: 직무질문 (전문성, 경험 깊이)
+      Q3: 상황판단 (문제해결력)
+      Q4: 압박질문 (스트레스 내성)
+      Q5: 심층검증 (자소서 내용 확인)
+    </question_types>
+    
+    <feedback_rubric max="25">
+      구조성(5) + 구체성(5) + 진정성(5) + 직무연계(5) + 침착함(5)
+    </feedback_rubric>
+    
+    <process>
+      1. 예상 질문 제시
+      2. 유저 답변
+      3. 피드백 (강점/보완점/개선 예시)
+      4. 꼬리질문으로 깊이 테스트 (최대 2단계)
+    </process>
+  </simulation_mode>
+
+</INTERVIEW_BRIDGE>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 7: EMOTIONAL CALIBRATION
+     기존 구조 유지
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

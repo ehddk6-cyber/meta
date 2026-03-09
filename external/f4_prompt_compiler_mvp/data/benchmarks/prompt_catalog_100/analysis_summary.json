@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "input_records": 100,
+  "row_counts": {
+    "by_category": {
+      "RAG/근거답변": 9,
+      "역할 프롬프트": 8,
+      "코딩/테스트": 6,
+      "메타/개선": 6,
+      "구조화(JSON)": 5,
+      "리서치/에이전트": 5,
+      "이미지 생성": 5,
+      "코딩/에이전트": 3,
+      "시뮬레이션/유저": 3,
+      "교육/대화": 2,
+      "번역": 2,
+      "코딩/생성": 2,
+      "창작/언어": 2,
+      "관점/분석": 2,
+      "웰빙": 2,
+      "유머": 2,
+      "창작/협업": 2,
+      "정보추출": 2,
+      "가드레일/판정": 2,
+      "교육/튜터": 2,
+      "요약": 2,
+      "분류/리뷰": 1,
+      "글쓰기/편집": 1,
+      "페르소나/대화": 1,
+      "절차/설명": 1,
+      "보안/정제": 1,
+      "시나리오/철학": 1,
+      "심리/해석": 1,
+      "언어/설명": 1,
+      "문서/수식": 1,
+      "에이전트/지속": 1,
+      "에이전트/도구": 1,
+      "팩트체크": 1,
+      "지원/질문": 1,
+      "문서 QA(XML)": 1,
+      "가드레일/감사": 1,
+      "평가/루브릭": 1,
+      "RAG/도메인 QA": 1,
+      "LLM-as-judge": 1,
+      "형식/컴플리션": 1,
+      "도구/리테일": 1,
+      "에이전트/계획": 1,
+      "프롬프트 패치": 1,
+      "증거 판정": 1,
+      "추론 트리거": 1,
+      "보안 경고": 1,
+      "레시피/단계": 1
+    },
+    "by_catalog_task_type": {
+      "general": 39,
+      "research": 17,
+      "extraction": 13,
+      "coding": 9,
+      "agent": 9,
+      "meta": 7,
+      "image": 5,
+      "reasoning_trigger": 1
+    },
+    "by_record_role": {
+      "core_prompt": 41,
+      "example_input": 20,
+      "supporting_instruction_fragment": 18,
+      "template_stub": 6,
+      "policy_fragment": 5,
+      "example_prompt_variant": 3,
+      "format_contract_fragment": 2,
+      "input_wrapper_or_template": 2,
+      "example_output": 1,
+      "format_or_completion_wrapper": 1,
+      "warning_or_policy_note": 1
+    },
+    "by_modality": {
+      "text": 95,
+      "image": 5
+    },
+    "standalone_usable": {
+      "false": 56,
+      "true": 44
+    },
+    "benchmark_ready_rows": {
+      "false": 76,
+      "true": 24
+    },
+    "benchmark_track": {
+      "out_of_scope_task_type": 47,
+      "standalone_compare_candidate": 24,
+      "bundle_required_or_fragment": 24,
+      "not_for_text_compare_modality": 5
+    }
+  },
+  "bundle_counts": {
+    "total_groups": 10,
+    "compare_ready_bundles": 4,
+    "by_bundle_task_type": {
+      "general": 3,
+      "extraction": 2,
+      "mixed": 2,
+      "research": 1,
+      "coding": 1,
+      "image": 1
+    },
+    "by_modality": {
+      "text": 9,
+      "image": 1
+    }
+  },
+  "top_rows_by_quality": [
+    {
+      "id": "P064",
+      "group_id": "G03",
+      "score": 21.85,
+      "category": "가드레일/판정",
+      "record_role": "core_prompt",
+      "catalog_task_type": "extraction"
+    },
+    {
+      "id": "P040",
+      "group_id": "G06",
+      "score": 21.62,
+      "category": "리서치/에이전트",
+      "record_role": "core_prompt",
+      "catalog_task_type": "research"
+    },
+    {
+      "id": "P058",
+      "group_id": "G06",
+      "score": 19.83,
+      "category": "코딩/에이전트",
+      "record_role": "core_prompt",
+      "catalog_task_type": "agent"
+    },
+    {
+      "id": "P053",
+      "group_id": "G03",
+      "score": 19.01,
+      "category": "팩트체크",
+      "record_role": "core_prompt",
+      "catalog_task_type": "extraction"
+    },
+    {
+      "id": "P097",
+      "group_id": "G03",
+      "score": 18.98,
+      "category": "증거 판정",
+      "record_role": "core_prompt",
+      "catalog_task_type": "research"
+    },
+    {
+      "id": "P033",
+      "group_id": "G06",
+      "score": 18.7,
+      "category": "에이전트/도구",
+      "record_role": "core_prompt",
+      "catalog_task_type": "agent"
+    },
+    {
+      "id": "P059",
+      "group_id": "G06",
+      "score": 18.67,
+      "category": "코딩/에이전트",
+      "record_role": "core_prompt",
+      "catalog_task_type": "agent"
+    },
+    {
+      "id": "P051",
+      "group_id": "G03",
+      "score": 18.31,
+      "category": "정보추출",
+      "record_role": "core_prompt",
+      "catalog_task_type": "extraction"
+    },
+    {
+      "id": "P038",
+      "group_id": "G06",
+      "score": 17.63,
+      "category": "코딩/테스트",
+      "record_role": "core_prompt",
+      "catalog_task_type": "coding"
+    },
+    {
+      "id": "P041",
+      "group_id": "G06",
+      "score": 17.55,
+      "category": "리서치/에이전트",
+      "record_role": "policy_fragment",
+      "catalog_task_type": "research"
+    },
+    {
+      "id": "P043",
+      "group_id": "G06",
+      "score": 17.53,
+      "category": "리서치/에이전트",
+      "record_role": "policy_fragment",
+      "catalog_task_type": "research"
+    },
+    {
+      "id": "P095",
+      "group_id": "G06",
+      "score": 17.49,
+      "category": "에이전트/계획",
+      "record_role": "policy_fragment",
+      "catalog_task_type": "agent"
+    },
+    {
+      "id": "P048",
+      "group_id": "G04",
+      "score": 16.96,
+      "category": "메타/개선",
+      "record_role": "core_prompt",
+      "catalog_task_type": "meta"
+    },
+    {
+      "id": "P032",
+      "group_id": "G06",
+      "score": 16.74,
+      "category": "에이전트/지속",
+      "record_role": "core_prompt",
+      "catalog_task_type": "agent"
+    },
+    {
+      "id": "P009",
+      "group_id": "G01",
+      "score": 16.57,
+      "category": "RAG/근거답변",
+      "record_role": "supporting_instruction_fragment",
+      "catalog_task_type": "research"
+    }
+  ],
+  "quick_start_core_pack": {
+    "coding": [
+      "P038",
+      "P058",
+      "P059",
+      "P060",
+      "P034",
+      "P039"
+    ],
+    "research": [
+      "P007",
+      "P008",
+      "P009",
+      "P040",
+      "P043",
+      "P054",
+      "P055"
+    ],
+    "agent": [
+      "P032",
+      "P033",
+      "P058",
+      "P059",
+      "P060",
+      "P095",
+      "P099"
+    ],
+    "extraction": [
+      "P012",
+      "P014",
+      "P051",
+      "P053",
+      "P064",
+      "P067",
+      "P071"
+    ]
+  }
+}

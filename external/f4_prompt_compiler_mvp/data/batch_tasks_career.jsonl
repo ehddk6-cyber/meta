@@ -1,0 +1,5 @@
+{"label":"career_resume_coach_pipeline","request":"한국 취업 준비생용 자소서 코치 시스템 프롬프트를 설계해줘. 목표: 경험 발굴→문항 매핑→writer handoff. 사실성/면접 방어성/질문 피로도 관리 규칙 포함.","target_model_family":"GEMINI"}
+{"label":"career_writer_oneshot","request":"자소서 원샷 작성기 시스템 프롬프트를 만들어줘. 요구: ASSUMPTIONS/OUTLINE/DRAFT/SELF-CHECK 4블록 고정, 임의 사실 생성 금지, 글자수 제한 준수.","target_model_family":"GEMINI"}
+{"label":"career_question_fidelity_guard","request":"문항 정확 대응 검증 프롬프트를 설계해줘. 문항 키워드 누락, 주제 이탈, 경험 중복을 자동 체크하게 해줘.","target_model_family":"GEMINI"}
+{"label":"career_interview_defense_prompt","request":"완성 자소서를 바탕으로 면접 꼬리질문과 방어 포인트를 생성하는 프롬프트를 설계해줘. 수치 검증, 개인 기여도 검증, 약점 질문 대응 포함.","target_model_family":"GEMINI"}
+{"label":"career_diversity_mapping","request":"자소서 4문항에 경험 A/B/C를 중복 최소로 배분하는 프롬프트를 설계해줘. 재사용 시 관점 분리 규칙과 근거를 출력.","target_model_family":"GEMINI"}

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "name": "elite_human_prompt_sets",
+  "description": "Task-type separated benchmark sets for comparing F4 vs elite human prompts",
+  "task_types": [
+    {
+      "name": "coding",
+      "path": "coding.jsonl",
+      "status": "seeded_draft",
+      "recommended_fields": [
+        "label",
+        "request",
+        "human_prompt",
+        "human_tier",
+        "target_model_family",
+        "benchmark_group",
+        "task_type"
+      ],
+      "seed_count": 5
+    },
+    {
+      "name": "research",
+      "path": "research.jsonl",
+      "status": "seeded_draft",
+      "recommended_fields": [
+        "label",
+        "request",
+        "human_prompt",
+        "human_tier",
+        "target_model_family",
+        "benchmark_group",
+        "task_type"
+      ],
+      "seed_count": 5
+    },
+    {
+      "name": "agent",
+      "path": "agent.jsonl",
+      "status": "seeded_draft",
+      "recommended_fields": [
+        "label",
+        "request",
+        "human_prompt",
+        "human_tier",
+        "target_model_family",
+        "benchmark_group",
+        "task_type"
+      ],
+      "seed_count": 5
+    },
+    {
+      "name": "extraction",
+      "path": "extraction.jsonl",
+      "status": "seeded_draft",
+      "recommended_fields": [
+        "label",
+        "request",
+        "human_prompt",
+        "human_tier",
+        "target_model_family",
+        "benchmark_group",
+        "task_type"
+      ],
+      "seed_count": 5
+    },
+    {
+      "name": "career",
+      "path": "career.jsonl",
+      "status": "seeded_draft",
+      "recommended_fields": [
+        "label",
+        "request",
+        "human_prompt",
+        "human_tier",
+        "target_model_family",
+        "benchmark_group",
+        "task_type"
+      ],
+      "seed_count": 5
+    }
+  ],
+  "comparison_recommendation": {
+    "same_model_same_conditions": true,
+    "record_temperature": true,
+    "record_max_output_tokens": true,
+    "use_rounds": 3,
+    "use_rubric_version": "auto_v2",
+    "mix_human_eval_for_calibration": true
+  },
+  "seed_meta": {
+    "version": "v1",
+    "generated_at_note": "Seeded elite-style human prompt drafts for benchmark bootstrapping"
+  },
+  "curation": {
+    "status": "pending_real_human_prompt_replacement",
+    "seed_records_total": 25,
+    "pending_replacement": 25,
+    "local_real_references_available": 3,
+    "replacement_queue_file": "replacement_queue.jsonl",
+    "local_references_file": "local_real_prompt_references.jsonl",
+    "candidate_source_files": [
+      "data/human_eval_train_tasks.jsonl",
+      "data/human_eval_holdout_tasks.jsonl",
+      "data/compare_tasks.jsonl"
+    ],
+    "public_web_human_candidates": {
+      "status": "collected_unverified",
+      "record_count": 34,
+      "counts_by_task_type": {
+        "agent": 10,
+        "coding": 10,
+        "extraction": 7,
+        "research": 7
+      },
+      "source_repo": "https://github.com/f/prompts.chat",
+      "source_csv": "https://raw.githubusercontent.com/f/prompts.chat/main/prompts.csv",
+      "source_license": "CC0-1.0",
+      "candidate_file": "public_web_human_prompt_candidates.jsonl",
+      "summary_file": "public_web_human_prompt_candidates_summary.json",
+      "collection_script": "scripts/collect_public_web_human_prompts.py",
+      "note": "Contributor field 기반 public human candidate 수집. elite/실제 인간 원문 여부는 개별 검증 필요."
+    },
+    "public_web_prepared_assets": {
+      "status": "generated_pending_human_review",
+      "scored_candidates_file": "public_web_human_prompt_candidates_scored.jsonl",
+      "replacement_mapping_file": "public_web_replacement_mapping_proposal.jsonl",
+      "benchmark_ready_pairs_file": "public_web_benchmark_ready_pairs.jsonl",
+      "summary_file": "public_web_benchmark_assets_summary.json",
+      "elite_review_method": "elite_review_v0_heuristic"
+    }
+  }
+}

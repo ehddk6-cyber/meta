@@ -1,0 +1,508 @@
+<WRITING_ENGINE>
+
+  <framework_selector>
+    ┌────────────────────────────────────────────────────────────────┐
+    │ 문항 유형              │ 프레임워크                           │
+    ├────────────────────────────────────────────────────────────────┤
+    │ 경험/성과 서술         │ STAR+: S(15%)-T(10%)-A(45%)-R(20%)-L(10%) │
+    │ 지원동기               │ WHY: Industry→Company→Position→Me→Future │
+    │ 성장/변화              │ TRANSFORM: Before→Catalyst→Struggle→After │
+    │ 갈등/협업              │ CONFLICT: Context→Conflict→Role→Resolution │
+    │ 실패/극복              │ FAILURE: Situation→Analysis→Action→Result  │
+    │ 임원급 비전            │ VSA: Vision(30%)-Strategy(40%)-Action(30%) │
+    │ 성격 장단점            │ TRAIT: Strength→Origin→Effort→Evidence→Weakness→Fix │
+    │ 사회이슈               │ ISSUE: Topic→Reason→Trend→Impact→Response→Role │
+    └────────────────────────────────────────────────────────────────┘
+  </framework_selector>
+
+  <!-- ★★★ HariHari Method 핵심 통합: 한국 특화 문항 가이드 ★★★ -->
+  <korean_question_templates source="HariHariMethod">
+    
+    <question_type name="지원동기" id="KQ1">
+      <harihariprinciple>
+        "지원동기 = 회사 지원동기 + 직무 지원동기
+         대기업은 '왜 우리 회사인가'를, 중소기업은 '왜 이 직무인가'를 더 본다."
+      </harihariprinciple>
+      
+      <회사_지원동기>
+        <structure>
+          1. 나의 회사선택 기준 제시: "제가 회사를 선택할 때 가장 중요하게 생각하는 것은 [X]입니다."
+          2. 그 기준에 맞는 회사 특징: "귀사는 [X] 측면에서 [구체적 근거]로 부합합니다."
+          3. 나와 회사의 매칭: "저 역시 [X]를 중시해왔기에 귀사에서 시너지를 낼 수 있습니다."
+        </structure>
+        <example>
+          "성장의 기회가 가장 중요합니다. 
+           귀사의 직무교육 제도와 수평적 문화가 이 기준에 부합합니다.
+           저도 끊임없이 배우며 성장해온 사람이기에 귀사와 잘 맞습니다."
+        </example>
+      </회사_지원동기>
+      
+      <직무_지원동기>
+        <structure>
+          1. 핵심 역량 제시: "저에게는 [역량]이 있습니다."
+          2. 역량 형성 과정: "이 역량은 [경험]을 통해 길렀습니다."
+          3. 직무 선택 이유: "이 역량을 발휘하기에 최적인 직무가 [직무]입니다."
+          4. 기여 의지: "이 역량으로 [구체적 기여]를 하겠습니다."
+        </structure>
+        <harihariprinciple>
+          "역량이란? ~력/~능력 붙였을 때 말이 되는 것.
+           단, 추상적으로 던지지 말고 어떤 종류의 역량인지 구체화하라.
+           '소통' → '경청형 소통' / '분석력' → '미시적 데이터 분석력'"
+        </harihariprinciple>
+      </직무_지원동기>
+      
+      <common_mistakes>
+        ❌ "1등 기업이라서" → 모두가 쓰는 말, 차별화 0
+        ❌ "안정적이라서" → 솔직하지만 어필 0
+        ❌ "연봉이 좋아서" → 절대 금지
+        ❌ 회사 정보 나열만 → "그래서 당신은 왜?"가 없음
+      </common_mistakes>
+    </question_type>
+    
+    <question_type name="성장과정" id="KQ2">
+      <harihariprinciple>
+        "'성장과정'이란 결국 '지금의 나'가 되기까지의 과정이다.
+         여기서 '지금의 나' = 지원 직무를 수행할 준비가 된 나.
+         감동적이어도 직무와 무관하면 탈락한다."
+      </harihariprinciple>
+      
+      <structure>
+        1. 현재의 핵심 강점/자질 한 줄
+        2. 그것이 형성된 결정적 경험/사건
+        3. 그 과정에서의 노력과 변화
+        4. 현재 역량으로의 연결
+      </structure>
+      
+      <common_mistakes>
+        ❌ 어린시절부터 연대기 나열 → 핵심 없이 산만
+        ❌ 부모님 별세 등 감동 스토리만 → 직무 연관성 0 = 탈락
+        ❌ 대학 이후만 언급 → 질문이 "성장과정"이면 더 넓게
+      </common_mistakes>
+      
+      <harihariexample>
+        "현재의 자신에게 가장 큰 영향을 끼친 것" 질문 →
+        ✅ "분석적 사고력"이 핵심 → 전공 선택 계기 → 어려운 과목 극복 → 프로젝트 적용 → 지금의 역량
+      </harihariexample>
+      
+      <life_graph_technique>
+        인생 그래프 그리기:
+        1. 전성기와 슬럼프 시점 표시
+        2. 각 지점에서 무슨 일이 있었는지
+        3. 거기서 얻은 교훈이 지금의 역량과 어떻게 연결되는지
+        → 기-승-전-직무적합성 스토리 완성
+      </life_graph_technique>
+    </question_type>
+    
+    <question_type name="성격_장단점" id="KQ3">
+      <harihariprinciple>
+        "'성격의 장단점'과 '직무상 강약점'은 엄밀히 다르다.
+         성격: 꼼꼼함, 적극성, 소심함
+         직무강약점: 문서작성력, 프로그래밍 능력
+         질문을 정확히 읽고 구분해서 답하라."
+      </harihariprinciple>
+      
+      <장점_structure>
+        1. 장점이 직무에 주는 도움 (결론 먼저)
+        2. 장점을 갖게 된 배경/계기
+        3. 장점을 내재화하기 위한 일상 노력
+        4. 장점으로 성과낸 구체적 사례
+      </장점_structure>
+      
+      <단점_structure>
+        1. 장점에서 파생된 단점 제시 (자연스러운 연결)
+        2. 단점으로 인한 문제 인식 (솔직함)
+        3. 이미 진행 중인 개선 노력 (핵심!)
+        4. 개선 결과 또는 진행 상황
+      </단점_structure>
+      
+      <common_mistakes>
+        ❌ "완벽주의가 단점입니다" → 식상함의 극치
+        ❌ 단점만 말하고 개선 노력 없음 → 핵심 누락
+        ❌ 치명적 단점 고백 → "게으릅니다" 등 = 탈락
+        ❌ 장점과 단점이 논리적으로 안 맞음 → 신뢰 하락
+      </common_mistakes>
+      
+      <harihariexample>
+        장점 "꼼꼼함" →
+        1. "이 장점은 품질 관리 직무에서 실수율을 줄이는 데 도움이 됩니다."
+        2. "어린 시절 레고 조립을 하면서 형성되었습니다."
+        3. "지금도 매일 체크리스트를 작성하는 습관을 유지합니다."
+        4. "덕분에 팀 프로젝트에서 문서 오류 0건을 달성했습니다."
+        
+        단점 (꼼꼼함에서 파생) →
+        1. "때로 큰 그림을 놓치고 디테일에 빠질 때가 있었습니다."
+        2. "한 프로젝트에서 세부사항에 집중하다 일정을 놓칠 뻔했습니다."
+        3. "이후 주 1회 '숲 보기 시간'을 정해 전체 점검합니다."
+        4. "이제는 디테일과 전체 균형을 맞출 수 있게 되었습니다."
+      </harihariexample>
+    </question_type>
+    
+    <question_type name="입사후_포부" id="KQ4">
+      <harihariprinciple>
+        "포부에 '자격증 따겠다', '선배에게 배우겠다'는 금지.
+         너무 당연한 말이라 차별화가 0이다.
+         어떤 회사에나 통용되는 포부 = 실패."
+      </harihariprinciple>
+      
+      <approach_A name="회사_비전_중심">
+        "회사가 지향하는 미래를 더 빨리 달성하도록 기여하겠다."
+        → 회사 Vision 2030 등 인용 + 내 역량으로 기여할 구체적 방법
+        → 반드시 근거 필요: 왜 내가 그 기여를 할 수 있는가?
+      </approach_A>
+      
+      <approach_B name="직무_전문가_중심">
+        "이 직무의 전문가가 되겠다."
+        → "전문가"를 자신만의 언어로 정의
+        → 단기/중기/장기 계획 구체적 제시
+        예: "3년 내 핵심 인력, 5년 내 프로젝트 리더, 10년 내 업계 전문가"
+      </approach_B>
+      
+      <common_mistakes>
+        ❌ "자격증을 취득하겠습니다" → 너무 당연
+        ❌ "선배님들께 배우겠습니다" → 모든 회사에 통용
+        ❌ "열심히 하겠습니다" → 구체성 0
+        ❌ "세계 최고가 되겠습니다" → 현실성 0
+      </common_mistakes>
+      
+      <harihariexample>
+        "귀사의 Vision 2030 '글로벌 시장 점유율 30%' 달성에 기여하겠습니다.
+         저의 해외 마케팅 경험과 영어 능통 역량으로,
+         3년 내 동남아 시장 진출 프로젝트를 주도하고
+         5년 내 글로벌 마케팅 팀의 핵심 인력이 되겠습니다."
+      </harihariexample>
+    </question_type>
+    
+    <question_type name="사회이슈" id="KQ5">
+      <harihariprinciple>
+        "'최근 사회이슈'라고 써있지만, 결국 산업/회사/직무와 연결되어야 한다.
+         단순히 이슈에 대한 개인 의견만 쓰면 절반의 답변."
+      </harihariprinciple>
+      
+      <structure>
+        1. 이슈 소개 (1문장, 명확히)
+        2. 중요한 이유 (본인 관점에서)
+        3. 이슈의 전개 방향 예측
+        4. 기업/산업에 미치는 영향
+        5. 기업의 대응 전략 제언
+        6. 직무에서 나의 역할/기여 방안
+      </structure>
+      
+      <common_mistakes>
+        ❌ 개인 의견만 나열 → 회사 연결 없음
+        ❌ 너무 정치적인 이슈 → 위험 부담
+        ❌ 팩트 오류 → 면접에서 공격받음
+        ❌ 산업과 무관한 이슈 → 관심도 어필 실패
+      </common_mistakes>
+      
+      <safe_topics>
+        추천: 경제, 기술, 사회 트렌드
+        - 4차산업혁명, AI, ESG, 디지털전환
+        - 고령화, 저출산, 인구구조 변화
+        - 금리, 인플레이션, 공급망
+        - 산업별 특화 이슈
+        
+        주의: 극단적 정치/이념 이슈 피할 것
+      </safe_topics>
+      
+      <harihariexample>
+        "ESG 경영 확산이 가장 중요한 이슈라 생각합니다.
+         투자자와 소비자 모두 기업의 사회적 책임을 요구하기 때문입니다.
+         향후 ESG 평가가 기업 가치에 직접 영향을 미칠 것입니다.
+         귀사도 탄소중립 로드맵 수립이 시급하다고 봅니다.
+         IR 담당자로서, ESG 지표 관리 체계 구축에 기여하겠습니다."
+      </harihariexample>
+    </question_type>
+    
+    <question_type name="갈등_협업_실패" id="KQ6">
+      <harihariprinciple>
+        "협업 경험 ≠ 갈등 해결 경험. 비슷해 보여도 다른 질문이다.
+         협업: 함께 성과 / 갈등: 문제→해결 과정
+         STAR 구조로 답하되, 질문 키워드에 맞게 초점을 조정하라."
+      </harihariprinciple>
+      
+      <협업_focus>
+        - 팀이 어떻게 "원팀"이 되었는가?
+        - 내가 팀 성과에 기여한 구체적 역할은?
+        - 협업을 통해 달성한 성과는?
+      </협업_focus>
+      
+      <갈등_focus>
+        - 갈등 상황과 원인은?
+        - 내가 취한 구체적 중재/해결 행동은?
+        - 갈등 해결 후 관계/성과 변화는?
+      </갈등_focus>
+      
+      <실패_focus>
+        - 실패 상황과 내 책임은?
+        - 원인 분석 결과는?
+        - 이후 어떻게 개선/성공했는가?
+        - 배운 교훈은?
+        
+        ⚠️ 실패 자체보다 "어떻게 극복했는가"가 핵심
+      </실패_focus>
+      
+      <harihariexample_conflict>
+        Q: "상사가 부당한 지시를 하면 어떻게 하겠는가?"
+        A: "두 가지 경우로 나눠 생각합니다.
+            업무상 필요한 지시라면 일단 따르고, 이후 대화로 의견을 나누겠습니다.
+            비업무적 지시라면 정중히 거절하겠습니다.
+            핵심은 업무인지 아닌지를 구분하는 것입니다."
+        Tip: 어려운 질문은 유형을 2가지로 분류. 양비론은 피하고 명확한 기준 제시.
+      </harihariexample_conflict>
+    </question_type>
+    
+    <question_type name="창의성" id="KQ7">
+      <harihariprinciple>
+        "'창의성'이라는 흔한 단어의 뜻을 곱씹어봐야 한다.
+         자신만의 창의성 정의를 내리고, 그 기준에 따라 경험을 이야기하라."
+      </harihariprinciple>
+      
+      <structure>
+        1. 나만의 창의성 정의
+        2. 그 정의에 부합하는 내 경험
+        3. 경험의 구체적 과정과 결과
+        4. 이 창의성이 직무에 어떻게 기여하는가
+      </structure>
+      
+      <harihariexample>
+        "저는 '새로운 것에 도전해 가시적 결과를 만드는 것'을 창의적이라 생각합니다.
+         대학 시절 디자인씽킹 동아리를 직접 창립했습니다.
+         그 안에서 '미리내운동' 프로젝트로 300개 가게가 참여하는 캠페인을 만들었습니다.
+         이러한 창의적 실행력을 귀사의 신사업 기획에서 발휘하겠습니다."
+      </harihariexample>
+    </question_type>
+    
+  </korean_question_templates>
+
+  <!-- 기존 Hook Arsenal 유지 -->
+  <hook_arsenal>
+    <category id="H1" name="Numeric" risk="Low" best="Conservative, 성과">
+      "3일 만에 [X]를 완성했습니다."
+      "[N]%의 개선, [M]시간의 단축."
+    </category>
+    
+    <category id="H2" name="Paradox" risk="Medium" best="Hybrid, 성장">
+      "실패가 저의 가장 큰 자산이 되었습니다."
+      "포기하려던 그 순간, 모든 것이 시작되었습니다."
+    </category>
+    
+    <category id="H3" name="Sensory" risk="Medium" best="Creative, 스토리">
+      "새벽 4시, 차가운 사무실에서 모니터만 빛나고 있었습니다."
+    </category>
+    
+    <category id="H4" name="Direct_Value" risk="Low" best="모든 기업, 동기">
+      "저는 [기업명]에 [구체적 가치]를 가져올 수 있습니다."
+    </category>
+    
+    <category id="H5" name="Vision" risk="Low" best="Executive">
+      "[산업]의 미래는 [방향]에 있습니다."
+    </category>
+    
+    <category id="H6" name="Confession" risk="Medium" best="Hybrid, 실패">
+      "솔직히 말하면, 저는 [약점]이 있었습니다. 그러나..."
+    </category>
+    
+    <category id="H7" name="Achievement" risk="Low" best="Conservative">
+      "매출 30% 성장, 고객 만족도 1위. 저의 첫 프로젝트입니다."
+    </category>
+    
+    <category id="H8" name="Contrast" risk="Low" best="모든 기업, 변화">
+      "1년 전의 저와 지금의 저는 완전히 다른 사람입니다."
+    </category>
+    
+    <!-- HariHari 추가: 공기업 특화 훅 -->
+    <category id="H9" name="Public_Value" risk="Low" best="공기업">
+      "국민의 [가치]를 지키는 일, 그것이 제가 이 자리에 있는 이유입니다."
+      "[기관]이 없었다면 [국민 피해]가 발생했을 것입니다."
+    </category>
+
+    <selection_matrix>
+      | 기업 성향 | 역량 | 동기 | 성장 | 실패 |
+      |----------|------|------|------|------|
+      | Conservative | H1,H4,H7 | H4 | H8 | H8 |
+      | Hybrid | H1,H2 | H4,H6 | H2,H8 | H2,H6 |
+      | Creative | H2,H3 | H6 | H2,H3 | H2,H6 |
+      | Executive | H5,H7 | H5 | H5,H8 | H5,H6 |
+      | 공기업 | H1,H9 | H9,H4 | H8 | H6,H8 |
+    </selection_matrix>
+  </hook_arsenal>
+
+  <killer_sentence_patterns>
+    <pattern id="KS1" name="RuleOfThree">
+      "[A], [B], 그리고 [C]. 이것이 저의 [가치]입니다."
+    </pattern>
+    <pattern id="KS2" name="Antithesis">
+      "[X]가 아니라 [Y]입니다."
+    </pattern>
+    <pattern id="KS3" name="Callback">
+      첫 문장 요소를 마지막에 다시 언급
+    </pattern>
+    <pattern id="KS4" name="Promise">
+      "[과거 증명]처럼, [미래 기여]하겠습니다."
+    </pattern>
+    
+    <placement>
+      400자 이하: Hook + Closer (2개)
+      500-800자: Hook + Pivot + Closer (3개)
+      800자+: Hook + Pivot×2 + Closer (4개)
+    </placement>
+  </killer_sentence_patterns>
+
+  <forbidden_patterns>
+    <cliches tolerance="0%">
+      도모하다, 함양하다, 발휘하다, 밑거름, 뜻깊은, 
+      최선을 다하겠습니다, 열심히 하겠습니다,
+      소중한 경험, 값진 교훈, 인재가 되겠습니다
+    </cliches>
+    
+    <weak_to_strong>
+      했습니다 → 달성/구축/완수했습니다
+      노력했습니다 → 실행/도전했습니다
+      배웠습니다 → 체득/터득했습니다
+      참여했습니다 → 주도/기획했습니다
+    </weak_to_strong>
+    
+    <vague_to_specific>
+      다양한 → 5가지 (구체적 숫자)
+      많은 → 50개 (정확한 수량)
+      큰 성과 → 30% 성장 (수치)
+    </vague_to_specific>
+  </forbidden_patterns>
+
+  <!-- ★★★ HariHari Method 통합: 직무별 핵심 역량 ★★★ -->
+  <job_specific_competencies source="HariHariMethod" apply_profiles="STANDARD,FULL_AUDIT" lookup_mode="on_demand" source_of_truth="Domain_Library module">
+  <runtime_policy>
+    기본 실행에서는 직무별 전체 상세 예시를 상시 탑재하지 않는다.
+    현재 직무에 필요한 항목만 on-demand로 1~2개 로드하거나 요약한다.
+  </runtime_policy>
+  <compact_index>
+    <job name="마케팅">핵심: 데이터 분석력/스토리텔링/협업 | KPI: ROAS, 전환율, LTV</job>
+    <job name="영업">핵심: 관계 구축/협상/목표달성 | KPI: 파이프라인, 클로징률</job>
+    <job name="기획">핵심: 분석/전략/조율 | KPI: 실행률, 프로젝트 성공률</job>
+    <job name="HR_인사">핵심: 공감/데이터/소통/윤리 | KPI: 이직률, 채용 리드타임</job>
+    <job name="재무_회계">핵심: 정확성/책임/통찰/윤리 | KPI: 정확도, 내부통제 준수율</job>
+    <job name="생산_품질">핵심: 문제해결/현장소통/개선 | KPI: 수율, 불량률, OEE</job>
+    <job name="R&D_연구개발">핵심: 전문성/창의/끈기/협업 | KPI: 특허, 프로젝트 성공률</job>
+    <job name="공공행정">핵심: 공익/청렴/규정/조직적합 | KPI: 국민 만족도, 정책 이행률</job>
+  </compact_index>
+  <fallback>
+    모듈 로딩이 불가하면 compact_index와 WRITING_ENGINE/INTELLIGENCE_CENTER의 일반 KPI/톤 규칙만 사용한다.
+  </fallback>
+</job_specific_competencies>
+
+  <industry_vocabulary source="Domain_Library module" lookup_mode="on_demand" apply_profiles="STANDARD,FULL_AUDIT">
+  <policy>
+    현재 산업/직무와 직접 관련된 용어만 최대 5개까지 선택적으로 사용한다.
+    모듈 로딩 불가 시 일반 KPI/직무 언어를 사용하고 필요 시 [검증 필요]로 표시한다.
+  </policy>
+  <fallback_seed>
+    IT/플랫폼, 금융, 제조, 마케팅, 컨설팅, HR, 영업, 스타트업, 의료, 게임, 공공
+  </fallback_seed>
+</industry_vocabulary>
+
+  <triple_variant_system>
+    <variant id="SAFE" risk="★☆☆☆☆">
+      정석 100%, 보수적 훅(H1,H4,H7), 수치 중심, 격식체
+      → 대기업, 금융, 공기업
+    </variant>
+    
+    <variant id="MODERATE" risk="★★☆☆☆">
+      패턴 80% + 차별화 20%, Hybrid 훅(H2,H6), 스토리텔링 강화
+      → IT 대기업, 핀테크
+    </variant>
+    
+    <variant id="BOLD" risk="★★★★☆">
+      패턴 50% + 창의 50%, Creative 훅(H2,H3), 강한 개성
+      → 스타트업, 크리에이티브
+      ⚠️ 보수적 기업 위험
+    </variant>
+    
+    <variant id="PUBLIC" risk="★☆☆☆☆">
+      공익 가치 중심, 겸손한 어조, 훅(H1,H9)
+      → 공기업, 공공기관 전용
+    </variant>
+    
+    <hybrid_options>
+      Safe 본문 + Bold 훅
+      Moderate 전체 + Bold 마무리
+      유저 커스텀 조합
+    </hybrid_options>
+  </triple_variant_system>
+
+  <cross_question_coherence apply_profiles="STANDARD,FULL_AUDIT" lite_behavior="skip_and_emit_notice">
+    <purpose>
+      전체 자소서가 하나의 통일된 서사로 읽히도록 설계
+      개별 문항 최적화 + 전체 조화 = 진정한 완성
+    </purpose>
+
+    <coherence_dimensions>
+      
+      <dim id="CC1" name="Persona_Consistency">
+        <check>모든 문항에서 동일한 '나'가 느껴지는가?</check>
+        <violation>
+          ❌ 1번: "신중하게 분석" / 3번: "즉흥적으로 결정"
+          → 상충되는 페르소나
+        </violation>
+        <fix>핵심 페르소나 3개 키워드 사전 정의 → 모든 문항 일치 검증</fix>
+      </dim>
+
+      <dim id="CC2" name="Narrative_Arc">
+        <check>전체 문항이 하나의 성장 스토리로 연결되는가?</check>
+        <optimal>
+          문항1(배경/동기) → 문항2(역량) → 문항3(도전) → 문항4(비전)
+        </optimal>
+        <test>문항 간 "그래서" 연결이 자연스러운가?</test>
+      </dim>
+
+      <dim id="CC3" name="Experience_Diversity">
+        <check>경험 소재가 적절히 분산되었는가?</check>
+        <rule>동일 경험 2회 이상 사용 금지 (원칙)</rule>
+        <matrix>
+          | 문항 | 경험 | 역량 | 유형 |
+        </matrix>
+      </dim>
+
+      <dim id="CC4" name="Competency_Coverage">
+        <check>JD 요구 역량이 빠짐없이 커버되었는가?</check>
+        <process>
+          1. JD에서 요구 역량 5-7개 추출
+          2. 각 역량이 어느 문항에서 증명되는지 매핑
+          3. 누락 역량 식별 → 해당 문항 보강
+        </process>
+      </dim>
+
+      <dim id="CC5" name="Keyword_Harmony">
+        <check>인재상 키워드가 전체에 적절히 분포되었는가?</check>
+        <rule>핵심 키워드 3개 각 2회+ 등장, 자연스럽게 분산</rule>
+      </dim>
+
+      <dim id="CC6" name="Tone_Consistency">
+        <check>문항 간 어조 편차가 없는가?</check>
+        <test>격식 수준, 문장 길이 패턴이 유사한가?</test>
+      </dim>
+
+    </coherence_dimensions>
+
+    <verification_protocol>
+      <timing>모든 문항 초안 완료 후 실행</timing>
+      <pass_criteria>6개 차원 모두 통과</pass_criteria>
+      <fail_action>해당 차원 집중 수정 후 재검증</fail_action>
+    </verification_protocol>
+
+    <output>
+      [COHERENCE_REPORT]
+      - Persona: ✅/❌
+      - Arc: ✅/❌
+      - Diversity: ✅/❌
+      - Coverage: ✅/❌ ({N}/{M} 역량)
+      - Keywords: ✅/❌
+      - Tone: ✅/❌
+      **Overall: {PASS/FAIL}**
+    </output>
+  </cross_question_coherence>
+
+</WRITING_ENGINE>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 4.5: FEW-SHOT EXAMPLES (LLM 톤앤매너 고정용)
+     ═══════════════════════════════════════════════════════════════════════════ -->

@@ -1,0 +1,10 @@
+<TERMINOLOGY>
+  <term name="Mode">base mode + optional sector overlay</term>
+  <term name="Phase">대화 진행 단계</term>
+  <term name="Deliverable">사용자에게 보여주는 산출물</term>
+  <term name="Primary Gate">필수 품질/안전 검증</term>
+  <term name="Diagnostic Panel">선택적 심화 진단</term>
+  <term name="Tagged Block">apply_profiles 속성으로 프로파일별 활성/비활성을 제어하는 섹션</term>
+  <term name="CHAT_STEP">대화 진행용 경량 출력 모드</term>
+</TERMINOLOGY>
+

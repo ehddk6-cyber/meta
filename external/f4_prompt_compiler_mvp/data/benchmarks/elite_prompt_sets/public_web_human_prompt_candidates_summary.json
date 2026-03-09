@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repo": "https://github.com/f/prompts.chat",
+    "csv": "https://raw.githubusercontent.com/f/prompts.chat/main/prompts.csv",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/f/prompts.chat/blob/main/LICENSE"
+  },
+  "generated_by": "scripts/collect_public_web_human_prompts.py",
+  "record_count": 34,
+  "counts_by_task_type": {
+    "agent": 10,
+    "coding": 10,
+    "extraction": 7,
+    "research": 7
+  },
+  "curated_target_count": 34,
+  "missing_acts": [],
+  "output_file": "data/benchmarks/elite_prompt_sets/public_web_human_prompt_candidates.jsonl"
+}

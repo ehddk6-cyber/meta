@@ -1,0 +1,20 @@
+[
+  {
+    "artifact_path": "/root/meta_prompt_factory_hub/artifacts/final_mipro_4.json",
+    "optimizer": "mipro",
+    "train_size": 2,
+    "dev_size": 2,
+    "metric_score": null,
+    "used_model": "ollama_chat/llama3.2:3b",
+    "created_at_utc": "2026-03-01T14:04:26Z"
+  },
+  {
+    "artifact_path": "/root/meta_prompt_factory_hub/artifacts/final_gepa_4.json",
+    "optimizer": "gepa",
+    "train_size": 2,
+    "dev_size": 2,
+    "metric_score": null,
+    "used_model": "ollama_chat/llama3.2:3b",
+    "created_at_utc": "2026-03-01T14:15:32Z"
+  }
+]

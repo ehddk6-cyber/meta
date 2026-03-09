@@ -1,0 +1,114 @@
+# Python 프로그래밍 기초
+
+## Python이란?
+
+Python은 1991년 귀도 반 로섬(Guido van Rossum)이 개발한 고급 프로그래밍 언어이다. 간결하고 읽기 쉬운 문법, 풍부한 표준 라이브러리, 강력한 생태계로 데이터 과학, 웹 개발, 자동화, AI/ML 등 다양한 분야에서 널리 사용된다.
+
+## 기본 자료형
+
+### 숫자형
+- int: 정수 (예: 42, -7)
+- float: 부동소수점 (예: 3.14, -0.5)
+- complex: 복소수 (예: 2+3j)
+
+### 문자열 (str)
+작은따옴표 또는 큰따옴표로 감싼다. f-string으로 변수를 삽입할 수 있다.
+```python
+name = "Python"
+print(f"Hello, {name}!")
+```
+
+### 불리언 (bool)
+True / False 두 값만 가진다. 조건문에서 활용된다.
+
+### 컬렉션
+- list: 순서 있는 가변 시퀀스 [1, 2, 3]
+- tuple: 순서 있는 불변 시퀀스 (1, 2, 3)
+- dict: 키-값 쌍 {"key": "value"}
+- set: 중복 없는 집합 {1, 2, 3}
+
+## 제어 흐름
+
+### 조건문
+```python
+if x > 0:
+    print("양수")
+elif x == 0:
+    print("영")
+else:
+    print("음수")
+```
+
+### 반복문
+```python
+for i in range(5):
+    print(i)
+
+while condition:
+    do_something()
+```
+
+## 함수
+
+```python
+def greet(name: str, greeting: str = "Hello") -> str:
+    return f"{greeting}, {name}!"
+```
+
+Python 3.5+에서는 타입 힌트(Type Hints)를 지원하며, mypy 등 도구로 정적 분석이 가능하다.
+
+## 클래스와 객체지향
+
+```python
+class Animal:
+    def __init__(self, name: str):
+        self.name = name
+
+    def speak(self) -> str:
+        raise NotImplementedError
+
+class Dog(Animal):
+    def speak(self) -> str:
+        return f"{self.name}: 왈왈!"
+```
+
+Python은 다중 상속을 지원하며 MRO(Method Resolution Order)를 C3 선형화로 결정한다.
+
+## 표준 라이브러리 주요 모듈
+
+- os, pathlib: 파일 시스템 조작
+- json: JSON 직렬화/역직렬화
+- re: 정규 표현식
+- datetime: 날짜/시간 처리
+- collections: Counter, defaultdict, deque 등 유용한 자료구조
+- math: 수학 함수 (log, sqrt, pi 등)
+- itertools: 반복자 조합 유틸리티
+
+## 패키지 관리
+
+pip(Package Installer for Python)으로 외부 패키지를 설치한다.
+```
+pip install requests numpy pandas
+```
+
+가상환경(venv)으로 프로젝트별 의존성을 격리한다.
+```
+python -m venv .venv
+.venv\Scripts\activate  # Windows
+source .venv/bin/activate  # Linux/Mac
+```
+
+## Python 버전
+
+- Python 2: 2020년 1월 1일부로 공식 지원 종료(EOL).
+- Python 3.11+: 성능이 크게 향상됨 (CPython 속도 최적화).
+- Python 3.13: 실험적 GIL 제거(free-threaded) 모드 도입.
+
+## 응용 분야
+
+- 데이터 과학: pandas, numpy, scikit-learn, matplotlib
+- 딥러닝/AI: PyTorch, TensorFlow, JAX
+- 웹 개발: Django, FastAPI, Flask
+- 자동화: Selenium, Playwright, Airflow
+- CLI 도구: argparse, click, typer
+- RAG/LLM: LangChain, LlamaIndex, OpenAI SDK

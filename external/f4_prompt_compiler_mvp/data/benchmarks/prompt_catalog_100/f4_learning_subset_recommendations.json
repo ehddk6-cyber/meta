@@ -1,0 +1,1358 @@
+{
+  "schema_version": 1,
+  "selection_goal": "F4 learning subsets for coding/research/agent/extraction (P-ID based)",
+  "task_types": {
+    "coding": {
+      "recommended_pids": [
+        "P038",
+        "P005",
+        "P039",
+        "P029",
+        "P034",
+        "P036",
+        "P037",
+        "P066"
+      ],
+      "recommended_rows": [
+        {
+          "id": "P038",
+          "group_id": "G06",
+          "score": 37.13,
+          "category": "코딩/테스트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "output contract",
+            "coding execution/output spec",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P005",
+          "group_id": "G07",
+          "score": 29.42,
+          "category": "코딩/생성",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "coding",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P039",
+          "group_id": "G06",
+          "score": 28.72,
+          "category": "코딩/테스트",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "output contract",
+            "coding execution/output spec",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P029",
+          "group_id": "G06",
+          "score": 28.11,
+          "category": "문서/수식",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P034",
+          "group_id": "G06",
+          "score": 27.73,
+          "category": "코딩/테스트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "초급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "coding execution/output spec",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P036",
+          "group_id": "G06",
+          "score": 23.35,
+          "category": "코딩/테스트",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "coding execution/output spec",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P037",
+          "group_id": "G06",
+          "score": 19.47,
+          "category": "코딩/테스트",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "coding",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P066",
+          "group_id": "G03",
+          "score": 18.78,
+          "category": "가드레일/감사",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "github",
+          "level": "중급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "agentic coding workflow pattern",
+            "grounding/verification",
+            "match:adjacent"
+          ]
+        }
+      ],
+      "priority_bundles": [
+        {
+          "group_id": "G07",
+          "bundle_task_type": "coding",
+          "bundle_compare_ready": true,
+          "score": 19.13,
+          "pids": [
+            "P005",
+            "P006",
+            "P015",
+            "P018",
+            "P019",
+            "P020",
+            "P021",
+            "P022",
+            "P023",
+            "P024",
+            "P025",
+            "P026",
+            "P027",
+            "P028",
+            "P030",
+            "P031",
+            "P077",
+            "P078",
+            "P080",
+            "P082",
+            "P083",
+            "P084",
+            "P100"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G06",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 18.41,
+          "pids": [
+            "P011",
+            "P029",
+            "P032",
+            "P033",
+            "P034",
+            "P035",
+            "P036",
+            "P037",
+            "P038",
+            "P039",
+            "P040",
+            "P041",
+            "P042",
+            "P043",
+            "P044",
+            "P058",
+            "P059",
+            "P060",
+            "P079",
+            "P092",
+            "P093",
+            "P094",
+            "P095",
+            "P098"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G04",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 16.38,
+          "pids": [
+            "P010",
+            "P045",
+            "P046",
+            "P047",
+            "P048",
+            "P049",
+            "P050",
+            "P096"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G03",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 15.62,
+          "pids": [
+            "P016",
+            "P051",
+            "P052",
+            "P053",
+            "P064",
+            "P065",
+            "P066",
+            "P067",
+            "P071",
+            "P097"
+          ],
+          "compare_request_strategy": "assemble_system_plus_input_example"
+        },
+        {
+          "group_id": "G08",
+          "bundle_task_type": "general",
+          "bundle_compare_ready": false,
+          "score": 14.11,
+          "pids": [
+            "P017"
+          ],
+          "compare_request_strategy": "direct_standalone"
+        },
+        {
+          "group_id": "G01",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "score": 12.51,
+          "pids": [
+            "P007",
+            "P008",
+            "P009",
+            "P054",
+            "P055",
+            "P056",
+            "P057",
+            "P062",
+            "P063",
+            "P068",
+            "P069",
+            "P070",
+            "P090",
+            "P099"
+          ],
+          "compare_request_strategy": "assemble_core_plus_policy_plus_contract"
+        }
+      ]
+    },
+    "research": {
+      "recommended_pids": [
+        "P040",
+        "P054",
+        "P043",
+        "P097",
+        "P056",
+        "P041",
+        "P007",
+        "P009",
+        "P042",
+        "P044",
+        "P064",
+        "P053"
+      ],
+      "recommended_rows": [
+        {
+          "id": "P040",
+          "group_id": "G06",
+          "score": 41.62,
+          "category": "리서치/에이전트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "grounding/verification",
+            "citation/context grounding",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P054",
+          "group_id": "G01",
+          "score": 38.9,
+          "category": "RAG/근거답변",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "초급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "output contract",
+            "grounding/verification",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P043",
+          "group_id": "G06",
+          "score": 36.53,
+          "category": "리서치/에이전트",
+          "record_role": "policy_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "reusable fragment for bundling",
+            "grounding/verification",
+            "citation/context grounding",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P097",
+          "group_id": "G03",
+          "score": 35.98,
+          "category": "증거 판정",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "paper",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "grounding/verification",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P056",
+          "group_id": "G01",
+          "score": 35.55,
+          "category": "RAG/근거답변",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "blog",
+          "level": "중급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "grounding/verification",
+            "citation/context grounding",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P041",
+          "group_id": "G06",
+          "score": 33.55,
+          "category": "리서치/에이전트",
+          "record_role": "policy_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "reusable fragment for bundling",
+            "grounding/verification",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P007",
+          "group_id": "G01",
+          "score": 29.75,
+          "category": "RAG/근거답변",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P009",
+          "group_id": "G01",
+          "score": 29.57,
+          "category": "RAG/근거답변",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "output contract",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P042",
+          "group_id": "G06",
+          "score": 29.3,
+          "category": "리서치/에이전트",
+          "record_role": "policy_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "reusable fragment for bundling",
+            "grounding/verification",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P044",
+          "group_id": "G06",
+          "score": 19.44,
+          "category": "리서치/에이전트",
+          "record_role": "template_stub",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P064",
+          "group_id": "G03",
+          "score": 40.85,
+          "category": "가드레일/판정",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "github",
+          "level": "고급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "research-adjacent judge/grounding pattern",
+            "core prompt",
+            "output contract",
+            "grounding/verification",
+            "match:adjacent"
+          ]
+        },
+        {
+          "id": "P053",
+          "group_id": "G03",
+          "score": 35.01,
+          "category": "팩트체크",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "research-adjacent judge/grounding pattern",
+            "core prompt",
+            "grounding/verification",
+            "citation/context grounding",
+            "match:adjacent"
+          ]
+        }
+      ],
+      "priority_bundles": [
+        {
+          "group_id": "G01",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "score": 24.51,
+          "pids": [
+            "P007",
+            "P008",
+            "P009",
+            "P054",
+            "P055",
+            "P056",
+            "P057",
+            "P062",
+            "P063",
+            "P068",
+            "P069",
+            "P070",
+            "P090",
+            "P099"
+          ],
+          "compare_request_strategy": "assemble_core_plus_policy_plus_contract"
+        },
+        {
+          "group_id": "G06",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 18.41,
+          "pids": [
+            "P011",
+            "P029",
+            "P032",
+            "P033",
+            "P034",
+            "P035",
+            "P036",
+            "P037",
+            "P038",
+            "P039",
+            "P040",
+            "P041",
+            "P042",
+            "P043",
+            "P044",
+            "P058",
+            "P059",
+            "P060",
+            "P079",
+            "P092",
+            "P093",
+            "P094",
+            "P095",
+            "P098"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G03",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 17.62,
+          "pids": [
+            "P016",
+            "P051",
+            "P052",
+            "P053",
+            "P064",
+            "P065",
+            "P066",
+            "P067",
+            "P071",
+            "P097"
+          ],
+          "compare_request_strategy": "assemble_system_plus_input_example"
+        },
+        {
+          "group_id": "G04",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 16.38,
+          "pids": [
+            "P010",
+            "P045",
+            "P046",
+            "P047",
+            "P048",
+            "P049",
+            "P050",
+            "P096"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G08",
+          "bundle_task_type": "general",
+          "bundle_compare_ready": false,
+          "score": 14.11,
+          "pids": [
+            "P017"
+          ],
+          "compare_request_strategy": "direct_standalone"
+        },
+        {
+          "group_id": "G05",
+          "bundle_task_type": "general",
+          "bundle_compare_ready": false,
+          "score": 11.59,
+          "pids": [
+            "P001",
+            "P002",
+            "P072",
+            "P073",
+            "P074",
+            "P075",
+            "P076"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        }
+      ]
+    },
+    "agent": {
+      "recommended_pids": [
+        "P033",
+        "P058",
+        "P059",
+        "P032",
+        "P095",
+        "P092",
+        "P016",
+        "P066"
+      ],
+      "recommended_rows": [
+        {
+          "id": "P033",
+          "group_id": "G06",
+          "score": 38.7,
+          "category": "에이전트/도구",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "grounding/verification",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P058",
+          "group_id": "G06",
+          "score": 36.83,
+          "category": "코딩/에이전트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P059",
+          "group_id": "G06",
+          "score": 35.67,
+          "category": "코딩/에이전트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P032",
+          "group_id": "G06",
+          "score": 33.74,
+          "category": "에이전트/지속",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P095",
+          "group_id": "G06",
+          "score": 33.49,
+          "category": "에이전트/계획",
+          "record_role": "policy_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "reusable fragment for bundling",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P092",
+          "group_id": "G06",
+          "score": 26.33,
+          "category": "도구/리테일",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "tool/agent ops guidance",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P016",
+          "group_id": "G03",
+          "score": 25.23,
+          "category": "절차/설명",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "초급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P066",
+          "group_id": "G03",
+          "score": 24.78,
+          "category": "가드레일/감사",
+          "record_role": "supporting_instruction_fragment",
+          "rep": "N",
+          "source_type": "github",
+          "level": "중급",
+          "catalog_task_type": "agent",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "grounding/verification",
+            "match:exact"
+          ]
+        }
+      ],
+      "priority_bundles": [
+        {
+          "group_id": "G06",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 18.91,
+          "pids": [
+            "P011",
+            "P029",
+            "P032",
+            "P033",
+            "P034",
+            "P035",
+            "P036",
+            "P037",
+            "P038",
+            "P039",
+            "P040",
+            "P041",
+            "P042",
+            "P043",
+            "P044",
+            "P058",
+            "P059",
+            "P060",
+            "P079",
+            "P092",
+            "P093",
+            "P094",
+            "P095",
+            "P098"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G04",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 16.38,
+          "pids": [
+            "P010",
+            "P045",
+            "P046",
+            "P047",
+            "P048",
+            "P049",
+            "P050",
+            "P096"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G03",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 15.62,
+          "pids": [
+            "P016",
+            "P051",
+            "P052",
+            "P053",
+            "P064",
+            "P065",
+            "P066",
+            "P067",
+            "P071",
+            "P097"
+          ],
+          "compare_request_strategy": "assemble_system_plus_input_example"
+        },
+        {
+          "group_id": "G08",
+          "bundle_task_type": "general",
+          "bundle_compare_ready": false,
+          "score": 14.11,
+          "pids": [
+            "P017"
+          ],
+          "compare_request_strategy": "direct_standalone"
+        },
+        {
+          "group_id": "G01",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "score": 12.51,
+          "pids": [
+            "P007",
+            "P008",
+            "P009",
+            "P054",
+            "P055",
+            "P056",
+            "P057",
+            "P062",
+            "P063",
+            "P068",
+            "P069",
+            "P070",
+            "P090",
+            "P099"
+          ],
+          "compare_request_strategy": "assemble_core_plus_policy_plus_contract"
+        },
+        {
+          "group_id": "G02",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 11.23,
+          "pids": [
+            "P012",
+            "P013",
+            "P014",
+            "P061",
+            "P081",
+            "P091"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        }
+      ]
+    },
+    "extraction": {
+      "recommended_pids": [
+        "P064",
+        "P053",
+        "P051",
+        "P061",
+        "P067",
+        "P091",
+        "P012",
+        "P010",
+        "P014",
+        "P040",
+        "P054",
+        "P041"
+      ],
+      "recommended_rows": [
+        {
+          "id": "P064",
+          "group_id": "G03",
+          "score": 41.85,
+          "category": "가드레일/판정",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "github",
+          "level": "고급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "output contract",
+            "grounding/verification",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P053",
+          "group_id": "G03",
+          "score": 39.01,
+          "category": "팩트체크",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "grounding/verification",
+            "strict structured output",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P051",
+          "group_id": "G03",
+          "score": 35.31,
+          "category": "정보추출",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "strict structured output",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P061",
+          "group_id": "G02",
+          "score": 34.94,
+          "category": "구조화(JSON)",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "초급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "output contract",
+            "strict structured output",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P067",
+          "group_id": "G03",
+          "score": 33.37,
+          "category": "평가/루브릭",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "github",
+          "level": "중급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "output contract",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P091",
+          "group_id": "G02",
+          "score": 30.26,
+          "category": "구조화(JSON)",
+          "record_role": "format_contract_fragment",
+          "rep": "N",
+          "source_type": "official_forum",
+          "level": "초급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "reusable fragment for bundling",
+            "output contract",
+            "strict structured output",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P012",
+          "group_id": "G02",
+          "score": 29.58,
+          "category": "구조화(JSON)",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P010",
+          "group_id": "G04",
+          "score": 29.26,
+          "category": "분류/리뷰",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "task_type match",
+            "core prompt",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P014",
+          "group_id": "G02",
+          "score": 23.46,
+          "category": "구조화(JSON)",
+          "record_role": "example_output",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "중급",
+          "catalog_task_type": "extraction",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "why": [
+            "task_type match",
+            "example/template support",
+            "match:exact"
+          ]
+        },
+        {
+          "id": "P040",
+          "group_id": "G06",
+          "score": 32.62,
+          "category": "리서치/에이전트",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "retrieval/grounding pattern useful for extraction QA",
+            "core prompt",
+            "grounding/verification",
+            "match:adjacent"
+          ]
+        },
+        {
+          "id": "P054",
+          "group_id": "G01",
+          "score": 29.9,
+          "category": "RAG/근거답변",
+          "record_role": "core_prompt",
+          "rep": "Y",
+          "source_type": "official_docs",
+          "level": "초급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "why": [
+            "retrieval/grounding pattern useful for extraction QA",
+            "core prompt",
+            "output contract",
+            "grounding/verification",
+            "match:adjacent"
+          ]
+        },
+        {
+          "id": "P041",
+          "group_id": "G06",
+          "score": 27.55,
+          "category": "리서치/에이전트",
+          "record_role": "policy_fragment",
+          "rep": "N",
+          "source_type": "official_docs",
+          "level": "고급",
+          "catalog_task_type": "research",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "why": [
+            "retrieval/grounding pattern useful for extraction QA",
+            "reusable fragment for bundling",
+            "grounding/verification",
+            "match:adjacent"
+          ]
+        }
+      ],
+      "priority_bundles": [
+        {
+          "group_id": "G03",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 27.62,
+          "pids": [
+            "P016",
+            "P051",
+            "P052",
+            "P053",
+            "P064",
+            "P065",
+            "P066",
+            "P067",
+            "P071",
+            "P097"
+          ],
+          "compare_request_strategy": "assemble_system_plus_input_example"
+        },
+        {
+          "group_id": "G02",
+          "bundle_task_type": "extraction",
+          "bundle_compare_ready": true,
+          "score": 23.23,
+          "pids": [
+            "P012",
+            "P013",
+            "P014",
+            "P061",
+            "P081",
+            "P091"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G06",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 18.41,
+          "pids": [
+            "P011",
+            "P029",
+            "P032",
+            "P033",
+            "P034",
+            "P035",
+            "P036",
+            "P037",
+            "P038",
+            "P039",
+            "P040",
+            "P041",
+            "P042",
+            "P043",
+            "P044",
+            "P058",
+            "P059",
+            "P060",
+            "P079",
+            "P092",
+            "P093",
+            "P094",
+            "P095",
+            "P098"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G04",
+          "bundle_task_type": "mixed",
+          "bundle_compare_ready": false,
+          "score": 18.38,
+          "pids": [
+            "P010",
+            "P045",
+            "P046",
+            "P047",
+            "P048",
+            "P049",
+            "P050",
+            "P096"
+          ],
+          "compare_request_strategy": "bundle_assembly_required"
+        },
+        {
+          "group_id": "G01",
+          "bundle_task_type": "research",
+          "bundle_compare_ready": true,
+          "score": 14.51,
+          "pids": [
+            "P007",
+            "P008",
+            "P009",
+            "P054",
+            "P055",
+            "P056",
+            "P057",
+            "P062",
+            "P063",
+            "P068",
+            "P069",
+            "P070",
+            "P090",
+            "P099"
+          ],
+          "compare_request_strategy": "assemble_core_plus_policy_plus_contract"
+        },
+        {
+          "group_id": "G08",
+          "bundle_task_type": "general",
+          "bundle_compare_ready": false,
+          "score": 14.11,
+          "pids": [
+            "P017"
+          ],
+          "compare_request_strategy": "direct_standalone"
+        }
+      ]
+    }
+  },
+  "quick_start_core_pack": {
+    "coding": [
+      "P038",
+      "P058",
+      "P059",
+      "P060",
+      "P034",
+      "P039"
+    ],
+    "research": [
+      "P007",
+      "P008",
+      "P009",
+      "P040",
+      "P043",
+      "P054",
+      "P055"
+    ],
+    "agent": [
+      "P032",
+      "P033",
+      "P058",
+      "P059",
+      "P060",
+      "P095",
+      "P099"
+    ],
+    "extraction": [
+      "P012",
+      "P014",
+      "P051",
+      "P053",
+      "P064",
+      "P067",
+      "P071"
+    ]
+  }
+}

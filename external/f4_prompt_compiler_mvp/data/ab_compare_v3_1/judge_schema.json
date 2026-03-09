@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "sample_id": {"type": "string"},
+    "scores": {
+      "type": "object",
+      "properties": {
+        "A": {
+          "type": "object",
+          "properties": {
+            "question_fidelity": {"type": "number"},
+            "fact_integrity": {"type": "number"},
+            "differentiation": {"type": "number"},
+            "defensibility": {"type": "number"},
+            "clarity": {"type": "number"},
+            "total": {"type": "number"}
+          },
+          "required": ["question_fidelity","fact_integrity","differentiation","defensibility","clarity","total"],
+          "additionalProperties": false
+        },
+        "B": {
+          "type": "object",
+          "properties": {
+            "question_fidelity": {"type": "number"},
+            "fact_integrity": {"type": "number"},
+            "differentiation": {"type": "number"},
+            "defensibility": {"type": "number"},
+            "clarity": {"type": "number"},
+            "total": {"type": "number"}
+          },
+          "required": ["question_fidelity","fact_integrity","differentiation","defensibility","clarity","total"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["A", "B"],
+      "additionalProperties": false
+    },
+    "winner": {"type": "string", "enum": ["A", "B", "Tie"]},
+    "winner_reason": {"type": "string"},
+    "critical_findings": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 6}
+  },
+  "required": ["sample_id", "scores", "winner", "winner_reason", "critical_findings"],
+  "additionalProperties": false
+}

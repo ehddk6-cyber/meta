@@ -1,0 +1,123 @@
+{
+  "version": "v2.2",
+  "source": {
+    "derived_from": [
+      "LEAN_APEX_CAREER_STRATEGIST_V2.5.3_MONOLITHIC_SLIM_CORE_ARCHSTYLE",
+      "F4 prompt compiler design principles (task shaping, failure prevention, writer-first)"
+    ],
+    "derivation_type": "manual_f4_aligned_split_distillation"
+  },
+  "artifacts": [
+    {
+      "id": "lean_apex_coach_lite_v1",
+      "path": "LEAN_APEX_COACH_LITE_v1.txt",
+      "role": "coach",
+      "mode": "multi_turn",
+      "recommended_use": [
+        "experience mining",
+        "strategy",
+        "question mapping",
+        "interview prep"
+      ],
+      "not_for": [
+        "one-shot final drafting benchmark"
+      ]
+    },
+    {
+      "id": "lean_apex_coach_lite_v2",
+      "path": "LEAN_APEX_COACH_LITE_v2.txt",
+      "role": "coach",
+      "mode": "multi_turn",
+      "recommended_use": [
+        "experience mining",
+        "strategy",
+        "question mapping",
+        "writer handoff for coach->writer chain"
+      ],
+      "delta_from_v1": [
+        "WRITER_HANDOFF_ONLY mode added",
+        "Exact handoff marker enforcement ([WRITER_HANDOFF_BEGIN]/[WRITER_HANDOFF_END])",
+        "Chain-friendly output contract tightening"
+      ],
+      "not_for": [
+        "one-shot final drafting benchmark"
+      ]
+    },
+    {
+      "id": "lean_apex_coach_lite_v2_1",
+      "path": "LEAN_APEX_COACH_LITE_v2_1.txt",
+      "role": "coach",
+      "mode": "multi_turn",
+      "recommended_use": [
+        "experience mining",
+        "strategy",
+        "question mapping",
+        "writer handoff with anti-hallucination guard"
+      ],
+      "delta_from_v2": [
+        "handoff에 NO_INVENTION_GUARD 요구 추가",
+        "DATA 외 신규 사건/횟수/반응 추가 금지 명시",
+        "체인 성공 조건에 사실대조 항목 추가"
+      ],
+      "not_for": [
+        "one-shot final drafting benchmark"
+      ]
+    },
+    {
+      "id": "lean_apex_writer_lite_v1",
+      "path": "LEAN_APEX_WRITER_LITE_v1.txt",
+      "role": "writer",
+      "mode": "one_shot",
+      "recommended_use": [
+        "structured cover letter draft generation",
+        "one-shot benchmark baseline"
+      ]
+    },
+    {
+      "id": "lean_apex_writer_lite_v2",
+      "path": "LEAN_APEX_WRITER_LITE_v2.txt",
+      "role": "writer",
+      "mode": "one_shot",
+      "recommended_use": [
+        "structured cover letter draft generation",
+        "Q4 self-reflection strengthened rematch"
+      ],
+      "delta_from_v1": [
+        "Q4 성장/학습 문항 자기인식 강화",
+        "약점/한계 -> 개선 루프 명시 규칙 추가"
+      ]
+    },
+    {
+      "id": "lean_apex_writer_lite_v2_1",
+      "path": "LEAN_APEX_WRITER_LITE_v2_1.txt",
+      "role": "writer",
+      "mode": "one_shot",
+      "recommended_use": [
+        "structured cover letter draft generation",
+        "safe-length submission-ready output",
+        "Q1 spoiler-minimized composition"
+      ],
+      "delta_from_v2": [
+        "문항별 글자수 안전 마진(90~95%) 규칙 추가",
+        "DRAFT 본문 메타 태그([NEEDS_VERIFICATION]) 비노출 강제",
+        "Q1에서 Q2~Q4 경험 스포일러 최소화 규칙 추가"
+      ]
+    },
+    {
+      "id": "lean_apex_writer_lite_v2_2",
+      "path": "LEAN_APEX_WRITER_LITE_v2_2.txt",
+      "role": "writer",
+      "mode": "one_shot",
+      "recommended_use": [
+        "structured cover letter draft generation",
+        "strict anti-hallucination submission",
+        "safe-length and verification-aligned output"
+      ],
+      "delta_from_v2_1": [
+        "DATA 외 신규 사실/세부 사건 추가 금지 규칙 강화",
+        "글자수 목표 범위 충족 실패 시 SELF-CHECK 실패 표기 강제",
+        "최종 사실대조 단계(Task Shaping) 추가"
+      ]
+    }
+  ]
+}

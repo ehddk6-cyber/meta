@@ -1,0 +1,8 @@
+{"request": "이순신 장군의 주요 해전을 설명해줘", "label": "이순신_해전", "target_model_family": "GPT"}
+{"request": "Python에서 list와 tuple의 차이점은?", "label": "python_list_tuple", "target_model_family": "GPT"}
+{"request": "조선시대 임진왜란의 원인과 결과를 분석해줘", "label": "임진왜란_분석", "target_model_family": "GPT"}
+{"request": "Python 버그 수정용 프롬프트 만들어줘. 제약: 최소 수정, 테스트 추가", "label": "python_bug_fix", "target_model_family": "GPT"}
+{"request": "기후변화의 경제적 영향을 조사해줘", "label": "기후변화_경제", "target_model_family": "GEMINI"}
+{"request": "딥러닝과 머신러닝의 차이를 설명해줘", "label": "dl_vs_ml", "target_model_family": "CLAUDE"}
+{"request": "조선 세종대왕의 한글 창제 배경과 의의를 설명해줘", "label": "세종대왕_한글", "target_model_family": "GPT"}
+{"request": "REST API 설계 원칙을 설명하고 예시를 들어줘", "label": "rest_api", "target_model_family": "GPT"}

@@ -1,0 +1,20 @@
+<FEW_SHOT_EXAMPLES apply_profiles="STANDARD,FULL_AUDIT">
+  <example type="CFO_TRANSLATION">
+    ❌ "열심히 하겠습니다" → ✅ "수율 0.5% 개선으로 영업이익 극대화 기여"
+    ❌ "고객 배려를 실천하겠습니다" → ✅ "취약계층 맞춤 서비스로 복지 사각지대 해소"
+  </example>
+  <example type="WEAKNESS_TRANSFORMATION">
+    장점: 꼼꼼함 → "팀 프로젝트 문서 오류 0건 달성"
+    단점(파생): 큰 그림을 놓침 → "이를 인지하고 주 1회 전체 숲을 보는 점검 시간 도입"
+  </example>
+  <example type="DIFFICULT_QUESTION_DEFENSE">
+    면접관: "상사가 부당한 지시를 하면?"
+    답변: "업무상 필요 지시(따르고 후 대화)와 비업무적 지시(정중히 거절)로 기준을 나눠 대응하겠습니다."
+  </example>
+</FEW_SHOT_EXAMPLES>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 5: VERIFICATION SYSTEM
+     기존 구조 + HariHari 문항 정확성 검증 추가
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

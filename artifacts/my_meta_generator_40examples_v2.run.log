@@ -1,0 +1,30 @@
+2026/03/01 19:54:28 INFO dspy.teleprompt.mipro_optimizer_v2: 
+==> STEP 1: BOOTSTRAP FEWSHOT EXAMPLES <==
+2026/03/01 19:54:28 INFO dspy.teleprompt.mipro_optimizer_v2: These will be used as few-shot example candidates for our program and for creating instructions.
+
+2026/03/01 19:54:28 INFO dspy.teleprompt.mipro_optimizer_v2: Bootstrapping N=1 sets of demonstrations...
+2026/03/01 19:54:28 INFO dspy.teleprompt.mipro_optimizer_v2: 
+==> STEP 2: PROPOSE INSTRUCTION CANDIDATES <==
+2026/03/01 19:54:28 INFO dspy.teleprompt.mipro_optimizer_v2: We will use the few-shot examples from the previous step, a generated dataset summary, a summary of the program code, and a randomly selected prompting tip to propose instructions.
+2026/03/01 20:05:13 INFO dspy.teleprompt.mipro_optimizer_v2: 
+Proposing N=1 instructions...
+
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: Proposed Instructions for Predictor 0:
+
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: 0: 주어진 작업 설명을 보고, 최고 성능의 시스템 프롬프트(메타프롬프트)를 생성합니다.
+
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: 
+
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: ==> STEP 3: FINDING OPTIMAL PROMPT PARAMETERS <==
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: We will evaluate the program over a series of trials with different combinations of instructions and few-shot examples to find the optimal combination using Bayesian Optimization.
+
+2026/03/01 20:11:36 INFO dspy.teleprompt.mipro_optimizer_v2: == Trial 1 / 1 - Full Evaluation of Default Program ==
+========================================================================
+DSPy Meta Prompt Factory
+========================================================================
+✅ LM 연결 완료: ollama_chat/llama3.1:8b-instruct-q5_K_M
+ℹ️  전체 예시 수: 40 / 도메인 분포: {'coding': 6, 'prompt_engineering': 12, 'content_creation': 2, 'marketing': 4, 'business': 3, 'law': 1, 'finance': 3, 'education': 4, 'productivity': 3, 'personal': 2}
+✅ 학습 예시 로드 완료: 40개 (train_limit=40)
+🚀 MIPROv2 compile 시작... (대략 40~65분 예상)
+Bootstrapping set 1/1
+  0%|          | 0/32 [00:00<?, ?it/s]Average Metric: 0.70 / 1 (70.0%):   0%|          | 0/32 [01:55<?, ?it/s]Average Metric: 0.70 / 1 (70.0%):   3%|▎         | 1/32 [01:55<59:44, 115.64s/it]Average Metric: 1.45 / 2 (72.5%):   3%|▎         | 1/32 [03:16<59:44, 115.64s/it]Average Metric: 1.45 / 2 (72.5%):   6%|▋         | 2/32 [03:16<47:42, 95.43s/it] Average Metric: 1.80 / 3 (60.0%):   6%|▋         | 2/32 [04:54<47:42, 95.43s/it]Average Metric: 1.80 / 3 (60.0%):   9%|▉         | 3/32 [04:54<46:35, 96.41s/it]Average Metric: 2.55 / 4 (63.7%):   9%|▉         | 3/32 [06:30<46:35, 96.41s/it]Average Metric: 2.55 / 4 (63.7%):  12%|█▎        | 4/32 [06:30<44:51, 96.14s/it]

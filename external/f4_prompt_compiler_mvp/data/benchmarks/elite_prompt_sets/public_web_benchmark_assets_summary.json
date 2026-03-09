@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "inputs": {
+    "replacement_queue": "data/benchmarks/elite_prompt_sets/replacement_queue.jsonl",
+    "public_candidates": "data/benchmarks/elite_prompt_sets/public_web_human_prompt_candidates.jsonl"
+  },
+  "outputs": {
+    "scored_candidates": "data/benchmarks/elite_prompt_sets/public_web_human_prompt_candidates_scored.jsonl",
+    "replacement_mapping_proposal": "data/benchmarks/elite_prompt_sets/public_web_replacement_mapping_proposal.jsonl",
+    "benchmark_ready_pairs": "data/benchmarks/elite_prompt_sets/public_web_benchmark_ready_pairs.jsonl"
+  },
+  "counts": {
+    "replacement_slots": 20,
+    "public_candidates": 34,
+    "scored_candidates": 34,
+    "bench_ready_pairs": 7
+  },
+  "counts_by_task_type": {
+    "agent": 10,
+    "coding": 10,
+    "extraction": 7,
+    "research": 7
+  },
+  "readiness_counts": {
+    "low_priority": 25,
+    "niche_or_needs_adaptation": 2,
+    "reviewable_public_candidate": 7
+  },
+  "bench_ready_by_task_type": {
+    "agent": 4,
+    "coding": 2,
+    "extraction": 1
+  },
+  "top_candidates_by_task_type": {
+    "agent": [
+      {
+        "label": "public_web_agent_mcp_builder_1008",
+        "title": "MCP Builder",
+        "contributor": "f",
+        "score": 79.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_agent_context_migration_946",
+        "title": "Context Migration",
+        "contributor": "joembolinas",
+        "score": 73.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_agent_documentation_update_automation_1305",
+        "title": "Documentation Update Automation",
+        "contributor": "AgileInnov8tor",
+        "score": 73.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_agent_context7_documentation_expert_agent_931",
+        "title": "Context7 Documentation Expert Agent",
+        "contributor": "joembolinas",
+        "score": 68.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_agent_vscode_codetour_expert_agent_928",
+        "title": "VSCode CodeTour Expert Agent",
+        "contributor": "joembolinas",
+        "score": 55.0,
+        "grade": "C"
+      }
+    ],
+    "coding": [
+      {
+        "label": "public_web_coding_php_microscope_forensic_codebase_autopsy_protocol_1111",
+        "title": "PHP Microscope: Forensic Codebase Autopsy Protocol",
+        "contributor": "ersinkoc",
+        "score": 79.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_coding_the_ultimate_typescript_code_review_1110",
+        "title": "The Ultimate TypeScript Code Review",
+        "contributor": "ersinkoc",
+        "score": 73.8,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_coding_bug_risk_analysis_298",
+        "title": "bug-risk-analysis",
+        "contributor": "wkaandemir",
+        "score": 42.5,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_coding_refactoring_expert_301",
+        "title": "refactoring-expert",
+        "contributor": "wkaandemir",
+        "score": 42.5,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_coding_sentry_bug_fixer_959",
+        "title": "Sentry Bug Fixer",
+        "contributor": "f",
+        "score": 40.0,
+        "grade": "D"
+      }
+    ],
+    "extraction": [
+      {
+        "label": "public_web_extraction_transcript_to_notes_889",
+        "title": "transcript_to_notes",
+        "contributor": "joembolinas",
+        "score": 68.0,
+        "grade": "B"
+      },
+      {
+        "label": "public_web_extraction_video_analysis_expert_307",
+        "title": "video-analysis-expert",
+        "contributor": "wkaandemir",
+        "score": 54.8,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_extraction_repo_indexer_302",
+        "title": "repo-indexer",
+        "contributor": "wkaandemir",
+        "score": 48.0,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_extraction_convert_pdf_to_markdown_926",
+        "title": "Convert PDF to Markdown",
+        "contributor": "joembolinas",
+        "score": 45.8,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_extraction_json_525",
+        "title": "提取查询 json 中的查询条件",
+        "contributor": "zhiqiang95",
+        "score": 35.0,
+        "grade": "D"
+      }
+    ],
+    "research": [
+      {
+        "label": "public_web_research_sales_research_1189",
+        "title": "Sales Research",
+        "contributor": "TomsTools11",
+        "score": 58.2,
+        "grade": "C"
+      },
+      {
+        "label": "public_web_research_research_weapon_1096",
+        "title": "Research Weapon",
+        "contributor": "ersinyilmaz",
+        "score": 48.0,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_research_deep_research_agent_297",
+        "title": "deep-research-agent",
+        "contributor": "wkaandemir",
+        "score": 33.0,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_research_act_as_a_senior_research_paper_evaluator_435",
+        "title": "Act as a Senior Research Paper Evaluator",
+        "contributor": "Fisehazion",
+        "score": 29.2,
+        "grade": "D"
+      },
+      {
+        "label": "public_web_research_journal_reviewer_77",
+        "title": "Journal Reviewer",
+        "contributor": "devisasari",
+        "score": 24.0,
+        "grade": "D"
+      }
+    ]
+  },
+  "notes": [
+    "elite_review_v0 is heuristic, not human-verified.",
+    "public_web_replacement_mapping_proposal is a suggestion list; do human review before replacing elite slots.",
+    "public_web_benchmark_ready_pairs uses synthetic request pairing for compare compatibility."
+  ]
+}

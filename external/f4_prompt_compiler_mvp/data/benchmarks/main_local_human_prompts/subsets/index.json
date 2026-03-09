@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "subsets": {
+    "writing": {
+      "record_count": 7,
+      "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/writing.jsonl",
+      "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/writing.index.json",
+      "top_paths": [
+        "고양이프롬프트/메타 프롬프트 Ver1",
+        "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+        "글쓰기용프롬프트/실험용 11",
+        "글쓰기용프롬프트/프롬프트 실험용 12",
+        "글쓰기용프롬프트/대화형 글쓰기 도우미",
+        "퇴고용 프롬프트/글 퇴고용 프롬프트",
+        "글쓰기용프롬프트/문체분석기1"
+      ]
+    },
+    "research": {
+      "record_count": 4,
+      "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/research.jsonl",
+      "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/research.index.json",
+      "top_paths": [
+        "글쓰기용프롬프트/딥리서치용 프롬프트/공학 연구용 프롬프트",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/연구주제 프롬프트",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/EX)사용 프롬프트",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/리뷰논문용"
+      ]
+    },
+    "agent": {
+      "record_count": 3,
+      "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/agent.jsonl",
+      "index_json": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/agent.index.json",
+      "top_paths": [
+        "고양이프롬프트/메타 프롬프트 Ver1",
+        "글쓰기용프롬프트/면접봇 만들기/면접봇 실전",
+        "프롬프트 체인/프롬프트 체인 지침"
+      ]
+    },
+    "f4_strict_high_value": {
+      "record_count": 10,
+      "jsonl": "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/subsets/f4_strict_high_value.jsonl",
+      "top_paths": [
+        "고양이프롬프트/메타 프롬프트 Ver1",
+        "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+        "글쓰기용프롬프트/실험용 11",
+        "글쓰기용프롬프트/프롬프트 실험용 12",
+        "글쓰기용프롬프트/면접봇 만들기/면접봇 실전",
+        "글쓰기용프롬프트/대화형 글쓰기 도우미",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/공학 연구용 프롬프트",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/연구주제 프롬프트",
+        "글쓰기용프롬프트/딥리서치용 프롬프트/EX)사용 프롬프트",
+        "퇴고용 프롬프트/글 퇴고용 프롬프트"
+      ]
+    }
+  }
+}

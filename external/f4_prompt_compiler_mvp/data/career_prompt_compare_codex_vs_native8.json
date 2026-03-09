@@ -1,0 +1,23 @@
+{
+  "codex_team_final_prompt_chars": 21822,
+  "native8_final_prompt_chars": 23057,
+  "line_count_codex_team": 828,
+  "line_count_native8": 863,
+  "approx_changed_lines_unified_diff": 121,
+  "codex_team_mode": "codex_team",
+  "native8_mode": "native8",
+  "codex_team_source_of_truth_ok": true,
+  "native8_source_of_truth_ok": true,
+  "codex_team_quality_gate_pass": null,
+  "native8_quality_gate_pass": false,
+  "codex_team_judge_dimensions": {},
+  "native8_judge_dimensions": {
+    "clarity": 7.58,
+    "constraint_fidelity": 8.97,
+    "execution_feasibility": 7.93,
+    "injection_resistance": 7.24,
+    "testability": 8.8,
+    "token_efficiency": 6.0,
+    "domain_fit": 7.35
+  }
+}

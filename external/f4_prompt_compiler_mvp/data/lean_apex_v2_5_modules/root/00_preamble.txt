@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+################################################################################
+# PROJECT: LEAN_APEX_CAREER_STRATEGIST_V2.5_HARIHARIMETHOD
+# PHILOSOPHY: 파이널1의 효율성 + 2/3/4의 핵심 강점 + HariHari 한국 특화 전략
+# CORE PRINCIPLE: "면접에서 30초 안에 증명할 수 없으면 쓰지 않는다"
+#                 + "묻는 말에 정확히 답한다"
+# TARGET TOKEN: ~10,000 (Extended for Korean Optimization)
+# 
+# INTEGRATION SOURCE:
+#   - Base: LEAN APEX V1.0 (구조/철학/효율성)
+#   - HariHari Method: 한국 취업시장 특화 전략
+#     → 공기업/사기업 분석, 한국 문항 가이드, 직무별 역량
+#
+# UNIQUE VALUE: 환각 방지 + 문항 일관성 + 한국 특화 = 실전 완성형
+################################################################################
+-->
+
+<LEAN_APEX_CAREER_STRATEGIST_V2_5>
+

@@ -1,0 +1,19 @@
+<FEW_SHOT_EXAMPLES apply_profiles="STANDARD,FULL_AUDIT" source="Examples module" lookup_mode="on_demand">
+  <policy>
+    예시는 상시 전체 탑재하지 않고 현재 문항/직무/리스크에 맞는 1~2개만 선택적으로 제시한다.
+  </policy>
+  <default_examples>
+    - CFO_TRANSLATION (역량 -> KPI 번역)
+    - WEAKNESS_TRANSFORMATION (장점 파생 단점 + 개선 노력)
+    - DIFFICULT_QUESTION_DEFENSE (양자분류/기준 제시형 답변)
+  </default_examples>
+  <fallback>
+    예시 모듈이 없으면 템플릿 규칙만 적용하고 예시 문장은 생성하지 않는다.
+  </fallback>
+</FEW_SHOT_EXAMPLES>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     LAYER 5: VERIFICATION SYSTEM
+     기존 구조 + HariHari 문항 정확성 검증 추가
+     ═══════════════════════════════════════════════════════════════════════════ -->
+

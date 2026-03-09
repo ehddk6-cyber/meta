@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "source_path": "글쓰기용프롬프트/고양이 글쓰기 프롬프트 ver.2",
+      "direct_parse": {
+        "status": "invalid_json_fragment",
+        "error": "Invalid control character at",
+        "line": 320,
+        "col": 37,
+        "pos": 13310,
+        "snippet": [
+          {
+            "line": 318,
+            "text": "        \"focus\": \"다양한 관점 통합, 균형 잡힌 평가\",",
+            "marker": ""
+          },
+          {
+            "line": 319,
+            "text": "        \"structure\": \"다차원적 평가 기준, 비교 분석\",",
+            "marker": ""
+          },
+          {
+            "line": 320,
+            "text": "        \"expression\": \"균형 잡힌 어조, 다각적",
+            "marker": " <--"
+          },
+          {
+            "line": 321,
+            "text": "{",
+            "marker": ""
+          },
+          {
+            "line": 322,
+            "text": "  \"style_purpose_matrix\": {",
+            "marker": ""
+          }
+        ]
+      },
+      "recovered": true,
+      "strategy": "suffix_object_salvage",
+      "outputs": [
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/ver.2.recovered_suffix_object.json",
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/ver.2.break_snippet.md"
+      ],
+      "notes": [
+        "original root object remains broken; recovered only appended valid suffix object"
+      ],
+      "suffix_object_start_line": 321,
+      "recovered_primary_keys": [
+        "style_purpose_matrix",
+        "instructions",
+        "no_sample_fallback"
+      ],
+      "break_snippet": [
+        {
+          "line": 318,
+          "text": "        \"focus\": \"다양한 관점 통합, 균형 잡힌 평가\",",
+          "marker": ""
+        },
+        {
+          "line": 319,
+          "text": "        \"structure\": \"다차원적 평가 기준, 비교 분석\",",
+          "marker": ""
+        },
+        {
+          "line": 320,
+          "text": "        \"expression\": \"균형 잡힌 어조, 다각적",
+          "marker": " <--"
+        },
+        {
+          "line": 321,
+          "text": "{",
+          "marker": ""
+        },
+        {
+          "line": 322,
+          "text": "  \"style_purpose_matrix\": {",
+          "marker": ""
+        }
+      ]
+    },
+    {
+      "source_path": "글쓰기용프롬프트/실험용 11",
+      "direct_parse": {
+        "status": "invalid_json_fragment",
+        "error": "Extra data",
+        "line": 1,
+        "col": 20,
+        "pos": 19,
+        "snippet": [
+          {
+            "line": 1,
+            "text": "\"user_input_format\": {",
+            "marker": " <--"
+          },
+          {
+            "line": 2,
+            "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+            "marker": ""
+          },
+          {
+            "line": 3,
+            "text": "    \"examples\": [",
+            "marker": ""
+          }
+        ]
+      },
+      "recovered": true,
+      "strategy": "top_level_fragment_split",
+      "outputs": [
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.fragment_recovery.json",
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.recovered_primary.json",
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/11.recovery_diff.txt"
+      ],
+      "notes": [
+        "top-level sequence split recovered one or more JSON fragments"
+      ],
+      "fragment_analysis": [
+        {
+          "index": 1,
+          "parse_mode": "wrapped_key_value",
+          "chars": 285,
+          "preview": "\"user_input_format\": {",
+          "parsed": true,
+          "top_level_keys": [
+            "user_input_format"
+          ]
+        },
+        {
+          "index": 2,
+          "parse_mode": "direct",
+          "chars": 6011,
+          "preview": "{",
+          "parsed": true,
+          "top_level_keys": [
+            "system_role",
+            "user_input_format",
+            "output_format"
+          ]
+        }
+      ],
+      "recovered_primary_keys": [
+        "system_role",
+        "user_input_format",
+        "output_format"
+      ]
+    },
+    {
+      "source_path": "글쓰기용프롬프트/프롬프트 실험용 12",
+      "direct_parse": {
+        "status": "invalid_json_fragment",
+        "error": "Extra data",
+        "line": 1,
+        "col": 20,
+        "pos": 19,
+        "snippet": [
+          {
+            "line": 1,
+            "text": "\"user_input_format\": {",
+            "marker": " <--"
+          },
+          {
+            "line": 2,
+            "text": "    \"initial_input\": \"사용자는 글의 주제만 제공하면 됩니다.\",",
+            "marker": ""
+          },
+          {
+            "line": 3,
+            "text": "    \"examples\": [",
+            "marker": ""
+          }
+        ]
+      },
+      "recovered": true,
+      "strategy": "top_level_fragment_split",
+      "outputs": [
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.fragment_recovery.json",
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.recovered_primary.json",
+        "/root/work/f4_prompt_compiler_mvp/data/benchmarks/main_local_human_prompts/recovery/12.recovery_diff.txt"
+      ],
+      "notes": [
+        "top-level sequence split recovered one or more JSON fragments"
+      ],
+      "fragment_analysis": [
+        {
+          "index": 1,
+          "parse_mode": "wrapped_key_value",
+          "chars": 285,
+          "preview": "\"user_input_format\": {",
+          "parsed": true,
+          "top_level_keys": [
+            "user_input_format"
+          ]
+        },
+        {
+          "index": 2,
+          "parse_mode": "direct",
+          "chars": 6962,
+          "preview": "{",
+          "parsed": true,
+          "top_level_keys": [
+            "system_role",
+            "user_input_format",
+            "output_format"
+          ]
+        }
+      ],
+      "recovered_primary_keys": [
+        "system_role",
+        "user_input_format",
+        "output_format"
+      ]
+    }
+  ]
+}
