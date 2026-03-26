@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+# PromptBench Meta Prompt Factory - Quick Evaluation
+description: "PromptBench Quick Test"
+
+prompts:
+  - |
+    You are an AI assistant specialized in {{domain}}.
+    Task: {{task_description}}
+    
+    Generate a structured response with:
+    1. Mission statement
+    2. Input protocol
+    3. Rules and constraints
+    4. Step-by-step procedure
+    5. Self-check mechanism
+    6. Output format specification
+
+providers:
+  - id: openai:chat:local-model
+    config:
+      apiBaseUrl: http://host.docker.internal:5001/v1
+      apiKey: not-needed
+      temperature: 0.7
+      max_tokens: 1500
+
+tests:
+  - vars:
+      domain: content_creation
+      task_description: "Generate YouTube video scripts"
+    assert:
+      - type: icontains
+        value: mission
+      - type: icontains
+        value: procedure
+      - type: javascript
+        value: output.length > 200
+
+  - vars:
+      domain: customer_support
+      task_description: "Handle customer complaints"
+    assert:
+      - type: icontains-any
+        value: [customer, complaint, resolution]
+      - type: javascript
+        value: output.length > 200
+
+  - vars:
+      domain: software_development
+      task_description: "Review code for security"
+    assert:
+      - type: icontains-any
+        value: [security, code, vulnerability]
+      - type: javascript
+        value: output.length > 200

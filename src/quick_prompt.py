@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+"""Instant prompt loader (<1 min)."""
 
 import argparse
 from pathlib import Path
 
-BASE = Path('/root/meta_prompt_factory_hub/artifacts')
+try:
+    from lm_utils import HUB_ROOT
+except ImportError:
+    HUB_ROOT = Path(__file__).resolve().parent.parent
+
+ARTIFACTS_DIR = HUB_ROOT / "artifacts"
 MAP = {
-    'coach': BASE / 'lean_apex_coach_lite_v2_2_production.txt',
-    'writer': BASE / 'lean_apex_writer_lite_v2_3_production.txt',
-    'evaluator': BASE / 'lean_apex_evaluator_v1.txt',
+    'coach': ARTIFACTS_DIR / 'lean_apex_coach_lite_v2_2_production.txt',
+    'writer': ARTIFACTS_DIR / 'lean_apex_writer_lite_v2_3_production.txt',
+    'evaluator': ARTIFACTS_DIR / 'lean_apex_evaluator_v1.txt',
 }
 
 

@@ -5,10 +5,14 @@ import argparse
 import json
 import os
 import re
+import time
 from datetime import datetime
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, replace
 from typing import Callable, Dict, List, Optional, Tuple
+
+from .exceptions import safe_execute, ErrorCategory, MetaPromptException, retry_on_transient
+from .logger import get_logger, LogLevel
 
 
 @dataclass
@@ -36,6 +40,7 @@ class InferenceConfig:
     third_model: str = ""
     third_api_base: Optional[str] = None
     third_api_key: Optional[str] = None
+    offline_mode: bool = False  # Run without LM connection
 
 
 @dataclass
@@ -48,6 +53,7 @@ class InferenceResult:
     selected_variant: str = "V1_MINIMAL"
     self_test_issues: List[str] = None
     prompt_ir: Dict = None
+    offline_mode: bool = False  # True if run in offline mode
 
 
 class QualityScorer:
@@ -126,7 +132,10 @@ class LeanVariant(VariantStrategy):
 def default_program_loader(config: InferenceConfig, model: str):
     # Lazy import keeps tests lightweight and avoids requiring DSPy at import time.
     import dspy
-    from meta_prompt_factory import MetaPromptGenerator
+    try:
+        from signatures import MetaPromptGenerator
+    except ImportError:
+        from .signatures import MetaPromptGenerator
 
     lm = dspy.LM(
         model,
@@ -137,7 +146,7 @@ def default_program_loader(config: InferenceConfig, model: str):
         max_tokens=config.max_tokens,
     )
     dspy.configure(lm=lm)
-    program = dspy.ChainOfThought(MetaPromptGenerator)
+    program = dspy.TypedChainOfThought(MetaPromptGenerator)
     program.load(config.compiled_path)
     return program
 
@@ -306,6 +315,18 @@ def run_inference(
     config: InferenceConfig,
     program_loader: Callable[[InferenceConfig, str], Callable] = default_program_loader,
 ) -> InferenceResult:
+    """Run inference with model chain and quality validation."""
+    logger = get_logger("inference_runner")
+    start_time = time.time()
+
+    # Check offline mode
+    if config.offline_mode:
+        logger.info("offline_mode", "Running in offline mode (no LM connection)")
+        return _run_offline_inference(task_description, domain, config)
+
+    logger.info("run_inference", f"Starting inference for domain={domain}",
+                details={"task_len": len(task_description), "model": config.primary_model})
+    
     scorer = QualityScorer(config)
     chain = _model_chain(config)
     if config.disable_fallback:
@@ -318,12 +339,15 @@ def run_inference(
         is_last = idx == len(chain) - 1
         runtime_cfg = _config_with_runtime(config, api_base=api_base, api_key=api_key)
         try:
+            logger.debug("model_attempt", f"Attempting {lane} with model={model}")
             program = program_loader(runtime_cfg, model)
             pred = program(task_description=task_description, domain=domain)
             prompt = str(getattr(pred, "optimized_system_prompt", "") or "")
             reasoning = str(getattr(pred, "reasoning", "") or "")
 
-            hard_issues, soft_issues, _ = scorer.evaluate(prompt, reasoning)
+            hard_issues, soft_issues, score = scorer.evaluate(prompt, reasoning)
+            logger.debug("quality_check", f"Score={score:.2f}, hard={len(hard_issues)}, soft={len(soft_issues)}")
+            
             should_try_next = bool(hard_issues)
             if soft_issues:
                 if not is_last and config.fallback_on_soft_issues:
@@ -334,11 +358,13 @@ def run_inference(
             if should_try_next:
                 issue_blob = ",".join(hard_issues + soft_issues) or "quality_issue"
                 failure_reasons.append(f"{lane}_quality:{issue_blob}")
+                logger.warning("quality_failed", f"{lane} failed quality check: {issue_blob}")
                 continue
 
             reason = "primary_ok"
             if idx > 0:
                 reason = f"{lane}_ok;fallback_due_to:{';'.join(failure_reasons)}"
+            
             result = InferenceResult(
                 used_model=model,
                 fell_back=idx > 0,
@@ -346,13 +372,28 @@ def run_inference(
                 optimized_system_prompt=prompt,
                 reasoning=reasoning,
             )
+            
+            elapsed_ms = (time.time() - start_time) * 1000
+            logger.info("inference_success", f"Success with {model} in {elapsed_ms:.1f}ms",
+                       details={"model": model, "fell_back": idx > 0, "elapsed_ms": elapsed_ms})
+            
             return _postprocess_result(task_description, domain, config, result)
         except Exception as e:
             last_error = e
-            failure_reasons.append(f"{lane}_exception:{type(e).__name__}")
+            error_msg = f"{lane}_exception:{type(e).__name__}:{str(e)[:100]}"
+            failure_reasons.append(error_msg)
+            logger.error("model_exception", f"{lane} failed: {error_msg}", error=str(e))
+            
+            # Categorize error for better error handling
+            if "APIConnectionError" in str(e) or "Connection refused" in str(e):
+                logger.warning("transient_error", "Transient connection error, trying fallback")
             continue
 
     joined = ";".join(failure_reasons) or "unknown_failure"
+    elapsed_ms = (time.time() - start_time) * 1000
+    logger.error("inference_failed", f"All models failed after {elapsed_ms:.1f}ms: {joined}",
+                error=joined)
+    
     if config.disable_fallback:
         raise RuntimeError(
             f"primary_failed_and_fallback_disabled(primary={config.primary_model}, reason={joined})"
@@ -368,7 +409,7 @@ def run_inference(
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Inference runner with ordered model chain policy")
-    p.add_argument("--compiled-path", default="/root/meta_prompt_factory_hub/artifacts/my_meta_generator_40examples.json")
+    p.add_argument("--compiled-path", default="")
     p.add_argument("--task", required=False, default="")
     p.add_argument("--task-file", required=False, default="", help="Path to file containing task description")
     p.add_argument("--domain", required=True)
@@ -421,6 +462,12 @@ def build_parser() -> argparse.ArgumentParser:
         default=False,
         help="Disable fallback model call entirely (fastest path)",
     )
+    p.add_argument(
+        "--offline-mode",
+        action="store_true",
+        default=False,
+        help="Run in offline mode (no LM connection, just load compiled prompt)",
+    )
     p.add_argument("--enable-portfolio", action=argparse.BooleanOptionalAction, default=True)
     p.add_argument("--max-portfolio-variants", type=int, default=4)
     p.add_argument("--enable-adversarial-self-test", action=argparse.BooleanOptionalAction, default=True)
@@ -431,6 +478,51 @@ def build_parser() -> argparse.ArgumentParser:
         choices=["STRUCTURED_4BLOCK", "RAW_PROMPT"],
     )
     return p
+
+
+def _run_offline_inference(
+    task_description: str,
+    domain: str,
+    config: InferenceConfig,
+) -> InferenceResult:
+    """Run inference in offline mode (no LM connection, just load and test compiled prompt)."""
+    logger = get_logger("inference_runner")
+    logger.info("offline_inference", f"Loading compiled program from {config.compiled_path}")
+    
+    try:
+        # Load compiled program without LM
+        import dspy
+        compiled = dspy.Program.load(config.compiled_path)
+        
+        # Try to run (will work if program is already compiled)
+        test_result = compiled(
+            task_description=task_description,
+            domain=domain,
+        )
+        
+        out = getattr(test_result, "output", None)
+        prompt = getattr(out, "optimized_system_prompt", "") if out else ""
+        reasoning = getattr(out, "reasoning", "") if out else ""
+        
+        logger.info("offline_success", f"Loaded prompt successfully ({len(prompt)} chars)")
+        
+        result = InferenceResult(
+            used_model="offline",
+            fell_back=False,
+            reason="offline_mode",
+            optimized_system_prompt=prompt,
+            reasoning=reasoning,
+            offline_mode=True,
+        )
+        
+        return _postprocess_result(task_description, domain, config, result)
+        
+    except FileNotFoundError as e:
+        logger.error("offline_file_not_found", f"Compiled program not found: {config.compiled_path}")
+        raise RuntimeError(f"Compiled program not found: {config.compiled_path}") from e
+    except Exception as e:
+        logger.error("offline_failed", f"Offline inference failed: {e}")
+        raise RuntimeError(f"Offline inference failed: {e}") from e
 
 
 def _postprocess_result(
@@ -494,6 +586,7 @@ def main():
         third_model=args.third_model,
         third_api_base=args.third_api_base,
         third_api_key=args.third_api_key,
+        offline_mode=args.offline_mode,
     )
     task_desc = args.task
     if args.task_file:

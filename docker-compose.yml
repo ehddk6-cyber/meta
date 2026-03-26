@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  # Main API server
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: promptbench-api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_DIR=/app/logs
+      - ARTIFACTS_DIR=/app/artifacts
+      # Model configuration
+      - PRIMARY_MODEL=${PRIMARY_MODEL:-gemini-3.1-flash-lite-preview}
+      - FALLBACK_MODEL=${FALLBACK_MODEL:-ollama_chat/qwen3.5:4b}
+      # API endpoints
+      - PRIMARY_API_BASE=${PRIMARY_API_BASE:-https://generativelanguage.googleapis.com/v1beta/openai/}
+      - PRIMARY_API_KEY=${PRIMARY_API_KEY}
+      - FALLBACK_API_BASE=${FALLBACK_API_BASE:-http://localhost:11434}
+      - FALLBACK_API_KEY=${FALLBACK_API_KEY}
+      # Optional third model
+      - THIRD_MODEL=${THIRD_MODEL:-ollama_chat/llama3.1:8b}
+      - THIRD_API_BASE=${THIRD_API_BASE:-http://localhost:11434}
+      - THIRD_API_KEY=${THIRD_API_KEY}
+      # Logging
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - promptbench-network
+
+  # Optional: Ollama for local models
+  ollama:
+    image: ollama/ollama:latest
+    container_name: promptbench-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    profiles:
+      - with-ollama
+    networks:
+      - promptbench-network
+
+  # Optional: UI frontend (if you have a Next.js app)
+  # ui:
+  #   build:
+  #     context: ./promptbench-ui
+  #     dockerfile: Dockerfile
+  #   container_name: promptbench-ui
+  #   ports:
+  #     - "3000:3000"
+  #   environment:
+  #     - NEXT_PUBLIC_API_URL=http://api:8000
+  #   depends_on:
+  #     - api
+  #   restart: unless-stopped
+  #   networks:
+  #     - promptbench-network
+
+volumes:
+  ollama_data:
+
+networks:
+  promptbench-network:
+    driver: bridge

@@ -7,7 +7,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from golden_examples import get_train_dev_split
-from meta_prompt_factory import ArtifactRecord, PromptRegistry
+from registry import ArtifactRecord, PromptRegistry
 
 
 class TestDatasetAndRegistry(unittest.TestCase):

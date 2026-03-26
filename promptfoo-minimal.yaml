@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+# PromptBench Meta Prompt Factory - Minimal Test
+description: "PromptBench Minimal Test"
+
+prompts:
+  - "Write a short guide for {{domain}}: {{task_description}}"
+
+providers:
+  # Ollama Qwen3.5 9B (로컬 GPU 가속)
+  - id: ollama:chat:qwen3.5:9b
+    config:
+      temperature: 0.7
+      max_tokens: 300
+      timeout: 120000  # 2 분 타임아웃
+
+tests:
+  - vars:
+      domain: testing
+      task_description: "create a test plan"
+    assert:
+      - type: javascript
+        value: output.length > 50
+      - type: icontains
+        value: test
+
+# Metrics and evaluation settings
+defaultTest:
+  options:
+    maxConcurrency: 1  # 한 번에 1 개씩 (안정성 우선)
+    showProgressBar: true

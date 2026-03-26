@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: "PromptBench Ollama Test"
+
+prompts:
+  - "Write a short guide for {{domain}}: {{task_description}}"
+
+providers:
+  - id: ollama:chat:qwen3.5:9b
+    config:
+      temperature: 0.7
+      max_tokens: 500
+      timeout: 120000
+
+tests:
+  - vars:
+      domain: customer_support
+      task_description: "Handle customer complaints"
+    assert:
+      - type: icontains-any
+        value: [customer, complaint, resolution]
+      - type: javascript
+        value: output.length > 100
+
+  - vars:
+      domain: education
+      task_description: "Create lesson plans"
+    assert:
+      - type: icontains-any
+        value: [lesson, objective, assessment]
+      - type: javascript
+        value: output.length > 100
+
+  - vars:
+      domain: healthcare
+      task_description: "Medical triage guidance"
+    assert:
+      - type: icontains-any
+        value: [emergency, urgent, medical]
+      - type: javascript
+        value: output.length > 100

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+
+# PromptBench - Groq API (매우 빠름)
+description: "PromptBench Groq API Test"
+
+prompts:
+  - "Write a short guide for {{domain}}: {{task_description}}"
+
+providers:
+  # Groq API - 매우 빠름 (LPU 가속)
+  - id: groq:llama-3.3-70b-versatile
+    config:
+      temperature: 0.7
+      max_tokens: 500
+      timeout: 30000
+
+tests:
+  - vars:
+      domain: testing
+      task_description: "create a test plan"
+    assert:
+      - type: javascript
+        value: output.length > 50
+      - type: icontains
+        value: test
+
+  - vars:
+      domain: content_creation
+      task_description: "Generate YouTube video scripts"
+    assert:
+      - type: icontains
+        value: mission
+      - type: javascript
+        value: output.length > 100
+
+  - vars:
+      domain: customer_support
+      task_description: "Handle customer complaints"
+    assert:
+      - type: icontains-any
+        value: [customer, complaint, resolution]
+      - type: javascript
+        value: output.length > 100

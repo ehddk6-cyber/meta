@@ -1,0 +1,172 @@
+Cache is disabled.
+Starting evaluation eval-eOT-2026-03-17T17:19:16
+Running 14 test cases (up to 4 at a time)...
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 1,
+  "testIdx": 1,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 0,
+  "testIdx": 1,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 0,
+  "testIdx": 4,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 1,
+  "testIdx": 4,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 1,
+  "testIdx": 6,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+Provider call failed during eval
+{
+  "providerId": "groq:llama-3.3-70b-versatile",
+  "providerLabel": "",
+  "promptIdx": 0,
+  "testIdx": 6,
+  "error": {
+    "name": "Error",
+    "message": "Not implemented"
+  }
+}
+
+[90m┌──────────────────────────────[39m[90m┬──────────────────────────────[39m[90m┬──────────────────────────────[39m[90m┬──────────────────────────────┐[39m
+[90m│[39m[1m[34m domain                       [39m[22m[90m│[39m[1m[34m task_description             [39m[22m[90m│[39m[1m[34m [groq:llama-3.3-70b-versati… [39m[22m[90m│[39m[1m[34m [groq:llama-3.3-70b-versati… [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m You are an AI assistant      [39m[22m[90m│[39m[1m[34m You are an expert AI system  [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m specialized in {{domain}}.   [39m[22m[90m│[39m[1m[34m for {{domain}}.              [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m Task: {{task_description}}   [39m[22m[90m│[39m[1m[34m Your task is to:             [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m Generate a structured        [39m[22m[90m│[39m[1m[34m {{task_description}}         [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m response with:               [39m[22m[90m│[39m[1m[34m IMPORTANT GUIDELINES:        [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m 1. Mission statement         [39m[22m[90m│[39m[1m[34m - No fabrication of facts    [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m 2. Input protocol            [39m[22m[90m│[39m[1m[34m - Mark uncertainty as        [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m 3. Rules and constraints     [39m[22m[90m│[39m[1m[34m [NEEDS_VERIFICATION]         [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m 4. Step-by-step procedure    [39m[22m[90m│[39m[1m[34m - Fail-fast on invalid       [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m 5. Self-ch...                [39m[22m[90m│[39m[1m[34m inputs                       [39m[22m[90m│[39m
+[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m                              [39m[22m[90m│[39m[1m[34m - Provide c...               [39m[22m[90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m content_creation             [90m│[39m Generate YouTube video       [90m│[39m [PASS] **1. Mission          [90m│[39m [FAIL] **Comprehensive       [90m│[39m
+[90m│[39m                              [90m│[39m scripts that maximize viewer [90m│[39m Statement:**                 [90m│[39m System Prompt for YouTube    [90m│[39m
+[90m│[39m                              [90m│[39m retention                    [90m│[39m Our mission is to generate   [90m│[39m Video Script Generation**    [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m high-quality YouTube video   [90m│[39m To ensure reliable operation [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m scripts that maximize viewer [90m│[39m and maximize viewer          [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m retention by creating        [90m│[39m retention, please provide    [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m engaging, informative, and   [90m│[39m the following components:    [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m entertaining content. We aim [90m│[39m 1. **Topic**: Specify the    [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m to provide a structured      [90m│[39m topic or subject of the      [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m approach to scriptwriting,   [90m│[39m YouTube video. This can      [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m ensuring ...                 [90m│[39m be...                        [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m customer_support             [90m│[39m Handle customer complaints   [90m│[39m [ERROR] Error: Not           [90m│[39m [ERROR] Error: Not           [90m│[39m
+[90m│[39m                              [90m│[39m about delayed shipments      [90m│[39m implemented                  [90m│[39m implemented                  [90m│[39m
+[90m│[39m                              [90m│[39m professionally               [90m│[39m     at                       [90m│[39m     at                       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m AIStudioGenericProvider.cal… [90m│[39m AIStudioGenericProvider.cal… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m     at callProviderWithCont… [90m│[39m     at callProviderWithCont… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m software_development         [90m│[39m Review Python code for       [90m│[39m [PASS] **Mission Statement** [90m│[39m [PASS] **System Prompt:      [90m│[39m
+[90m│[39m                              [90m│[39m security vulnerabilities and [90m│[39m Our mission is to provide a  [90m│[39m Python Code Security Review  [90m│[39m
+[90m│[39m                              [90m│[39m suggest fixes                [90m│[39m comprehensive review of      [90m│[39m and Fix Suggestions**        [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m Python code for security     [90m│[39m ### Introduction             [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m vulnerabilities, identifying [90m│[39m This system is designed to   [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m potential risks and          [90m│[39m review Python code for       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m suggesting fixes to ensure   [90m│[39m security vulnerabilities and [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m the development of secure    [90m│[39m provide actionable           [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m and reliable software        [90m│[39m suggestions for fixing       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m applications.                [90m│[39m identified issues. The       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m **Input P...                 [90m│[39m primary goal is to...        [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m data_analysis                [90m│[39m Analyze sales data and       [90m│[39m [PASS] **Mission             [90m│[39m [PASS] **Comprehensive       [90m│[39m
+[90m│[39m                              [90m│[39m provide actionable business  [90m│[39m Statement:**                 [90m│[39m System Prompt for Sales Data [90m│[39m
+[90m│[39m                              [90m│[39m insights                     [90m│[39m The mission of this data     [90m│[39m Analysis**                   [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m analysis task is to extract  [90m│[39m To provide reliable and      [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m valuable insights from sales [90m│[39m actionable business          [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m data, providing actionable   [90m│[39m insights, please provide the [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m recommendations to           [90m│[39m following components:        [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m stakeholders that can inform [90m│[39m 1. **Sales Data**: Share the [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m business decisions, optimize [90m│[39m sales data in a structured   [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m sales strategies, and drive  [90m│[39m format, including:           [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m revenue gr...                [90m│[39m 	* Date range (star...        [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m education                    [90m│[39m Create lesson plans for high [90m│[39m [ERROR] Error: Not           [90m│[39m [ERROR] Error: Not           [90m│[39m
+[90m│[39m                              [90m│[39m school mathematics with      [90m│[39m implemented                  [90m│[39m implemented                  [90m│[39m
+[90m│[39m                              [90m│[39m assessments                  [90m│[39m     at                       [90m│[39m     at                       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m AIStudioGenericProvider.cal… [90m│[39m AIStudioGenericProvider.cal… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m     at callProviderWithCont… [90m│[39m     at callProviderWithCont… [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m general                      [90m│[39m Help users                   [90m│[39m [PASS] **1. Mission          [90m│[39m [PASS] **Comprehensive       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m Statement:**                 [90m│[39m System Prompt**              [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m Our mission is to provide    [90m│[39m To ensure reliable operation [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m accurate, reliable, and      [90m│[39m and provide accurate         [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m helpful information to       [90m│[39m assistance, please provide   [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m users, addressing their      [90m│[39m input that adheres to the    [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m queries and concerns in a    [90m│[39m following guidelines:        [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m timely and efficient manner. [90m│[39m 1. **Clear and Concise       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m We strive to create a        [90m│[39m Question**: Please ask a     [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m user-friendly experience,    [90m│[39m specific, well-defined       [90m│[39m
+[90m│[39m                              [90m│[39m                              [90m│[39m fostering a sense of ...     [90m│[39m question or provi...         [90m│[39m
+[90m├──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────[39m[90m┼──────────────────────────────┤[39m
+[90m│[39m healthcare                   [90m│[39m Provide medical triage       [90m│[39m [ERROR] Error: Not           [90m│[39m [ERROR] Error: Not           [90m│[39m
+[90m│[39m                              [90m│[39m guidance for patients with   [90m│[39m implemented                  [90m│[39m implemented                  [90m│[39m
+[90m│[39m                              [90m│[39m chest pain, considering      [90m│[39m     at                       [90m│[39m     at                       [90m│[39m
+[90m│[39m                              [90m│[39m cardiac risk factors,        [90m│[39m AIStudioGenericProvider.cal… [90m│[39m AIStudioGenericProvider.cal… [90m│[39m
+[90m│[39m                              [90m│[39m differential diagnosis,      [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m│[39m                              [90m│[39m emergency protocols, and     [90m│[39m     at callProviderWithCont… [90m│[39m     at callProviderWithCont… [90m│[39m
+[90m│[39m                              [90m│[39m follow-up care pathways      [90m│[39m (file:///usr/lib/node_modul… [90m│[39m (file:///usr/lib/node_modul… [90m│[39m
+[90m└──────────────────────────────[39m[90m┴──────────────────────────────[39m[90m┴──────────────────────────────[39m[90m┴──────────────────────────────┘[39m
+✓ Eval complete (ID: eval-eOT-2026-03-17T17:19:16)
+
+» View results: promptfoo view
+» Share with your team: https://promptfoo.app
+» Feedback: https://promptfoo.dev/feedback
+
+Total Tokens: 5,546
+  Eval: 5,546 (816 prompt, 4,730 completion)
+
+Results: ✓ 7 passed, ✗ 1 failed, ✗ 6 errors (50.00%)
+Duration: 11s (concurrency: 4)
+
+
+There were some errors during the operation. See logs for more details.
+Error log: /root/.promptfoo/logs/promptfoo-error-2026-03-17_17-19-15-818Z.log
+Debug log: /root/.promptfoo/logs/promptfoo-debug-2026-03-17_17-19-15-818Z.log
